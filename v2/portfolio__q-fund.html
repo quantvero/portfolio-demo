@@ -1,0 +1,653 @@
+
+<!doctype html>
+<html data-demo-static="1" data-demo-root=".." lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Portfolio · Quantvero Portfolio</title>
+  <link rel="stylesheet" href="../static/app.css">
+  <link rel="stylesheet" href="../static/v2.css">
+  
+  <link rel="stylesheet" href="../static/v3_exec.css">
+  <link rel="stylesheet" href="../static/driver.css">
+  <link rel="stylesheet" href="../static/demo.css">
+  <link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
+</head>
+
+
+
+
+
+<body class="v2 v3 v3-light">
+<div class="v2-shell">
+  
+  <aside class="v2-side">
+    <a class="v2-brand" href="../v3/index.html" data-tour="brand"><span class="mark">Q</span>Quantvero Portfolio</a>
+    <nav class="v2-nav" aria-label="Primary">
+      <div class="v2-nav-label">Core desk</div>
+      <a href="../v3/index.html" data-tour="nav-overview" class=""><span class="ico">◔</span>Overview &amp; alpha</a>
+      <a href="portfolio.html" data-tour="nav-holdings" class="on"><span class="ico">▦</span>Holdings explorer</a>
+
+      <div class="v2-nav-label">Intelligence</div>
+      <a href="exposure__view-stock.html" class=""><span class="ico">⌬</span>Risk &amp; look-through</a>
+      <div class="v2-subnav">
+        <a href="exposure__view-stock.html" class="">By stock &amp; sector</a>
+        <a href="../lookthrough.html" class="">Overlap &amp; managers</a>
+        <a href="../allocation.html" class="">Allocation &amp; IPS</a>
+        <a href="advisors.html" class="">Advisor scorecard</a>
+      </div>
+
+      <a href="reports.html" data-tour="nav-reports" class=""><span class="ico">▤</span>Tax &amp; reports</a>
+      <div class="v2-subnav">
+        <a href="../tax.html" class="">Tax harvesting</a>
+        <a href="reports/cg_summary.html">Capital gains</a>
+        <a href="reports/xirr.html">XIRR &amp; cashflows</a>
+        <a href="reports/income.html">Income &amp; dividends</a>
+        <a href="payouts.html" class="">Payouts</a>
+        <a href="../history.html" class="">Net worth history</a>
+        <a href="../redemptions.html" class="">Redemptions</a>
+        <a href="alternates.html" class="">Alternates &amp; statements</a>
+      </div>
+
+      <div class="v2-nav-label">Back office</div>
+      <a href="../review.html" data-tour="nav-hygiene" class="">
+        <span class="ico">✓</span>Data hygiene
+        <span class="count" title="3 item(s) need your input">3</span>
+      </a>
+      <div class="v2-subnav">
+        <a href="../transactions.html" class="">Transactions</a>
+        <a href="../import.html" class="">Import &amp; reconcile</a>
+        <a href="../nps.html" class="">NPS Tier I</a>
+        <a href="../advisory-fee.html" class="">Advisory fee</a>
+        <a href="../due-dates.html" class="">Due dates</a>
+        <a href="../assist.html" class="">Assist</a>
+        <a href="../settings.html" data-tour="nav-settings" class="">Settings &amp; health</a>
+      </div>
+    </nav>
+    
+    
+    <div class="v2-ticker" data-ticker>
+      
+      <div class="tick" data-tick title="BSE Sensex: 26 Nov 2026">
+        <div><div class="name">BSE Sensex</div><span class="asof">26 Nov 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty 50 TRI: 26 Nov 2026">
+        <div><div class="name">Nifty 50 TRI</div><span class="asof">26 Nov 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty 500 TRI: 26 Nov 2026">
+        <div><div class="name">Nifty 500 TRI</div><span class="asof">26 Nov 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty Midcap 150 TRI: 26 Nov 2026">
+        <div><div class="name">Nifty Midcap 150 TRI</div><span class="asof">26 Nov 2026</span></div>
+        <span class="pill neg">▼ 0.84%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty Smallcap 250 TRI: 26 Nov 2026">
+        <div><div class="name">Nifty Smallcap 250 TRI</div><span class="asof">26 Nov 2026</span></div>
+        <span class="pill neg">▼ 1.82%</span>
+      </div>
+      
+      <div class="nav"><button type="button" data-tick-step="-1" aria-label="Previous index">‹</button><button type="button" data-tick-step="1" aria-label="Next index">›</button></div>
+    </div>
+    
+    <div class="v2-side-foot">
+      <span>Demo viewer</span>
+      <div>
+        <a href="../account.html">Account</a>
+      </div>
+    </div>
+  </aside>
+  <div class="v2-main">
+    <header class="v2-top">
+      <form class="search-box desk-search" method="get" action="portfolio.html" data-demo-action="/v2/portfolio" role="search" data-desk-search>
+        <label class="sr-only" for="desk-search-q">Search your book</label>
+        <input id="desk-search-q" type="search" name="q" value="fund"
+               placeholder="Search name, ISIN, code, entity…"
+               aria-label="Search holdings, ISINs, codes or entities"
+               aria-autocomplete="list" aria-controls="desk-search-results" aria-expanded="false"
+               autocomplete="off" spellcheck="false" data-desk-search-input>
+        <div id="desk-search-results" class="desk-search-results" role="listbox" hidden></div>
+        <kbd class="desk-search-hint" aria-hidden="true">/</kbd>
+      </form>
+      <button type="button" class="btn tour-header-btn no-print" data-tour-start title="Product walkthrough">Take the 60-second tour</button>
+      <div class="spacer"></div>
+      
+      <a class="hygiene-pill" href="../review.html" title="3 item(s) need your input">
+        <span>⚠ 3 need review</span>
+        <span class="go">→</span>
+      </a>
+      
+      
+      <a class="price-strip is-late" href="../settings.html#prices" title="Every day at 07:30 and 23:15 IST. 23:15: the day&#39;s mutual fund NAVs (AMFI publishes them by about 23:00) and NSE / BSE closing prices; 07:30: catches anything published late. Weekends and holidays keep the last price.">
+        <span class="dot-inline red"></span>NAV 26 Nov 2026 · next today 23:15</a>
+      
+      <form method="post" action="../self-hosted.html" data-demo-action="/v2/prefs" class="no-print">
+        <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="next" value="/v2/portfolio?q=fund">
+        <input type="hidden" name="privacy" value="1">
+        <button class="btn" type="submit" title="Hide rupee amounts for screen sharing">Hide ₹</button>
+      </form>
+      <details class="v2-pick no-print">
+        <summary class="btn primary">+ Add</summary>
+        <div class="menu wide">
+          <a href="../holdings/new.html">+ New holding</a>
+          <a href="../transactions.html#add">⇄ Record transaction / CSV</a>
+          <a href="../import.html">⇩ Import sheet</a>
+          <a href="../export.xlsx">📊 Export workbook</a>
+        </div>
+      </details>
+      <form method="post" action="../self-hosted.html" data-demo-action="/v2/prefs" class="no-print">
+  <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="next" value="/v2/portfolio?q=fund">
+  <input type="hidden" name="detail" value="1">
+  <button class="v2-pick" type="submit" title="Show codes, sources, ratios and the notes under each name">Details</button>
+</form>
+      <a class="avatar" href="../account.html" title="Account &amp; security">D</a>
+    </header>
+    <main class="v2-content v2-record">
+      <div class="demo-ribbon no-print" role="note">
+  <span class="demo-tag">Demo</span>
+  <span>A made-up family portfolio. Names, prices and index levels are simulated, rebuilt 27 Nov 2026. Read-only: changes are not saved.</span>
+  <a href="https://github.com/quantvero/portfolio-demo#self-hosting" rel="noopener">Get the self-hosted version →</a>
+</div>
+      
+        
+      
+      
+      
+
+<div class="v2-card flush pt-term">
+  <div class="pt-bar">
+    <div class="pt-title"><span class="pt-ico" aria-hidden="true">▦</span>Portfolio: <strong>Family (all entities)</strong>
+      
+      <a class="v2-tag soft" href="portfolio.html" title="Clear the search">“fund” ✕</a></div>
+    <div class="pt-tools no-print">
+      <form method="get" action="portfolio.html" data-demo-action="/v2/portfolio" class="pt-search" role="search">
+        
+        
+        <input type="search" name="q" value="fund" placeholder="Search assets" aria-label="Search assets">
+      </form>
+      <a class="pt-plus" href="../holdings/new.html" title="Add a holding">+</a>
+      <a class="pt-chip" href="../v3/index.html" title="XIRR of the current holdings, all to date: periods and benchmarks on Performance">XIRR <b class="pos">12.1%</b></a>
+      <details class="v2-pick v2-menu">
+        <summary>Actions</summary>
+        <div class="menu">
+          <a href="../holdings/new.html">Add a holding</a>
+          <a href="../transactions.html#add">Add transactions (one, or a CSV / Excel file)</a>
+          <a href="../import.html">Import a holdings sheet</a>
+          <a href="../review.html">Review what needs your input (3)</a>
+          <a href="../export.xlsx">Export Excel</a>
+        </div>
+      </details>
+      <details class="v2-pick v2-menu">
+        <summary>Reports</summary>
+        <div class="menu">
+          <a href="../performance.html">Benchmark, holding by holding</a>
+          <a href="../tax.html">Tax harvesting</a>
+          <a href="../redemptions.html">Redemptions</a>
+          <a href="../history.html">Net worth history</a>
+          <a href="../due-dates.html">Due dates</a>
+          <a href="../allocation.html">Allocation &amp; IPS</a>
+        </div>
+      </details>
+      <details class="v2-pick v2-menu">
+        <summary>Preferences</summary>
+        <form method="post" action="../self-hosted.html" data-demo-action="/v2/prefs" class="menu">
+          <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="next" value="/v2/portfolio?q=fund">
+          <button type="submit" name="bench_col" value="1">Show the “vs benchmark” column</button>
+          <button type="submit" name="alts" value="without">Leave out alternates</button>
+          <button type="submit" name="privacy" value="1">Hide amounts</button>
+        </form>
+      </details>
+    </div>
+  </div>
+
+  
+  
+  <section class="pt-glance" aria-label="Holdings summary">
+    <div class="pt-glance-cell hero">
+      <div class="pt-g-label">Shown value</div>
+      <div class="pt-g-value">₹13.52 Cr</div>
+      <div class="pt-g-meta">21 holdings · Family</div>
+    </div>
+    <div class="pt-glance-cell">
+      <div class="pt-g-label">Invested</div>
+      <div class="pt-g-value">₹10.05 Cr</div>
+      <div class="pt-g-meta">Cost of what you still hold</div>
+    </div>
+    <div class="pt-glance-cell">
+      <div class="pt-g-label">Unrealised</div>
+      <div class="pt-g-value pos">₹3.47 Cr</div>
+      <div class="pt-g-meta">+34.5% on cost</div>
+    </div>
+    <div class="pt-glance-cell">
+      <div class="pt-g-label">XIRR</div>
+      <div class="pt-g-value pos">12.1%</div>
+      <div class="pt-g-meta">All open holdings · all to date</div>
+    </div>
+    <div class="pt-glance-cell">
+      <div class="pt-g-label">Today</div>
+      <div class="pt-g-value neg">−₹10.26 L</div>
+      <div class="pt-g-meta">−0.90% on listed book</div>
+    </div>
+  </section>
+  
+
+  
+  <nav class="pt-tabs no-print" aria-label="Asset types">
+    <a href="portfolio__q-fund.html" class="on"><span class="b">ALL</span>All assets</a>
+    
+    <a href="portfolio__t-mf-equity_q-fund.html" class=""><span class="b">MF</span>Mutual Funds (Equity)</a>
+    
+    <a href="portfolio__t-mf-debt_q-fund.html" class=""><span class="b">MF</span>Mutual Funds (Debt)</a>
+    
+    <a href="portfolio__t-debt_q-fund.html" class=""><span class="b">BND</span>Debt (other)</a>
+    
+    <a href="portfolio__t-pe_q-fund.html" class=""><span class="b">PE</span>AIF / PMS / Private Equity</a>
+    
+    <a href="portfolio__t-other_q-fund.html" class=""><span class="b">OTH</span>Other</a>
+    
+  </nav>
+  
+
+  
+  <div class="v2-table-wrap pt-grid">
+    <table class="v2t pt" id="pf-table">
+      <thead><tr><th><button class="pt-toggle no-print" type="button" data-expand-all="pf-table" data-open-label="⊕" data-close-label="⊖" title="Open or close every group">⊖</button>Assets</th>
+        <th class="num hide-sm">Qty.<span class="sub">Avg. pur. price</span></th><th class="num">Amt.<span class="sub">invested</span></th>
+        <th class="num hide-sm">Current<span class="sub">price</span></th><th class="num hide-sm">Today's<span class="sub">gain</span></th>
+        <th class="num">Unrealised<span class="sub">gain</span></th><th class="num pt-val-col">Current<span class="sub">value</span></th></tr></thead>
+      
+      <tbody>
+        <tr class="grp" data-expand="type-1" tabindex="0" aria-expanded="true" aria-controls="type-1">
+          <td><span class="caret" aria-hidden="true"></span><span class="pt-badge">MF</span>Mutual Funds (Equity)<span class="sub">12 holdings · 75.1%</span></td>
+          <td class="num hide-sm"></td><td class="num">₹5,65,50,000</td><td class="num hide-sm"></td>
+          <td class="num hide-sm"><span class="neg">−₹10,27,225</span><span class="gl neg">▼ 1.20%</span></td><td class="num"><span class="pos">₹2,82,37,017</span><span class="gl pos">▲ 49.93%</span></td>
+          <td class="num pt-val"><strong>₹8,47,87,017</strong></td></tr>
+      </tbody>
+      <tbody id="type-1">
+        
+        <tr class="member">
+          <td><a class="name" href="../holdings/5.html">Kaveri Nifty 50 Index Fund - Direct Plan - Growth</a>
+            <span class="acts no-print"><a href="../self-hosted.html#record" title="Record a purchase / SIP">Buy</a><a href="../self-hosted.html#record" title="Record a sale / redemption">Sell</a></span>
+            <span class="sub">Varma Family Trust · Self</span></td>
+          <td class="num hide-sm">84,355.796<span class="sub link-ish">118.55</span></td>
+          <td class="num">₹1,00,00,000</td>
+          <td class="num hide-sm">240.58<span class="sub">26 Nov 2026</span></td>
+          <td class="num hide-sm"><span class="neg">−₹2,68,614</span><span class="gl neg">▼ 1.31%</span></td>
+          <td class="num" title="XIRR, all to date: 15.16%"><span class="pos">₹1,02,94,495</span><span class="gl pos">▲ 102.94%</span><span class="sub pos">XIRR 15.2%</span></td>
+          <td class="num pt-val"><strong>₹2,02,94,495</strong></td>
+          
+        </tr>
+        
+        <tr class="member">
+          <td><a class="name" href="../holdings/1.html">Aravalli Flexi Cap Fund - Direct Plan - Growth</a>
+            <span class="acts no-print"><a href="../self-hosted.html#record" title="Record a purchase / SIP">Buy</a><a href="../self-hosted.html#record" title="Record a sale / redemption">Sell</a></span>
+            <span class="sub">Aditi Varma · Self</span></td>
+          <td class="num hide-sm">158,715.098<span class="sub link-ish">54.19</span></td>
+          <td class="num">₹86,00,000</td>
+          <td class="num hide-sm">102.00<span class="sub">26 Nov 2026</span></td>
+          <td class="num hide-sm"><span class="neg">−₹2,24,693</span><span class="gl neg">▼ 1.37%</span></td>
+          <td class="num" title="XIRR, all to date: 18.03%"><span class="pos">₹75,89,686</span><span class="gl pos">▲ 88.25%</span><span class="sub pos">XIRR 18.0%</span></td>
+          <td class="num pt-val"><strong>₹1,61,89,686</strong></td>
+          
+        </tr>
+        
+        <tr class="member">
+          <td><a class="name" href="../holdings/2.html">Sahyadri Large Cap Fund - Direct Plan - Growth</a>
+            <span class="acts no-print"><a href="../self-hosted.html#record" title="Record a purchase / SIP">Buy</a><a href="../self-hosted.html#record" title="Record a sale / redemption">Sell</a></span>
+            <span class="sub">Rohan Varma · Arcadia Wealth</span></td>
+          <td class="num hide-sm">105,615.357<span class="sub link-ish">71.01</span></td>
+          <td class="num">₹75,00,000</td>
+          <td class="num hide-sm">101.78<span class="sub">26 Nov 2026</span></td>
+          <td class="num hide-sm"><span class="neg">−₹1,17,592</span><span class="gl neg">▼ 1.08%</span></td>
+          <td class="num" title="XIRR, all to date: 9.42%"><span class="pos">₹32,49,742</span><span class="gl pos">▲ 43.33%</span><span class="sub pos">XIRR 9.4%</span></td>
+          <td class="num pt-val"><strong>₹1,07,49,742</strong></td>
+          
+        </tr>
+        
+        <tr class="member">
+          <td><a class="name" href="../holdings/7.html">Vindhya Value Fund - Direct Plan - Growth</a>
+            <span class="acts no-print"><a href="../self-hosted.html#record" title="Record a purchase / SIP">Buy</a><a href="../self-hosted.html#record" title="Record a sale / redemption">Sell</a></span>
+            <span class="sub">Varma Family Trust · Arcadia Wealth</span></td>
+          <td class="num hide-sm">58,377.684<span class="sub link-ish">102.78</span></td>
+          <td class="num">₹60,00,000</td>
+          <td class="num hide-sm">129.26<span class="sub">26 Nov 2026</span></td>
+          <td class="num hide-sm"><span class="neg">−₹85,710</span><span class="gl neg">▼ 1.12%</span></td>
+          <td class="num" title="XIRR, all to date: 7.90%"><span class="pos">₹15,45,666</span><span class="gl pos">▲ 25.76%</span><span class="sub pos">XIRR 7.9%</span></td>
+          <td class="num pt-val"><strong>₹75,45,666</strong></td>
+          
+        </tr>
+        
+        <tr class="member">
+          <td><a class="name" href="../holdings/3.html">Konark Mid Cap Fund - Direct Plan - Growth</a>
+            <span class="acts no-print"><a href="../self-hosted.html#record" title="Record a purchase / SIP">Buy</a><a href="../self-hosted.html#record" title="Record a sale / redemption">Sell</a></span>
+            <span class="sub">Varma HUF · Arcadia Wealth</span></td>
+          <td class="num hide-sm">41,376.475<span class="sub link-ish">125.68</span></td>
+          <td class="num">₹52,00,000</td>
+          <td class="num hide-sm">172.70<span class="sub">26 Nov 2026</span></td>
+          <td class="num hide-sm"><span class="neg">−₹95,340</span><span class="gl neg">▼ 1.32%</span></td>
+          <td class="num" title="XIRR, all to date: 12.58%"><span class="pos">₹19,45,663</span><span class="gl pos">▲ 37.42%</span><span class="sub pos">XIRR 12.6%</span></td>
+          <td class="num pt-val"><strong>₹71,45,663</strong></td>
+          
+        </tr>
+        
+        <tr class="member">
+          <td><a class="name" href="../holdings/9.html">Tapti Focused Equity Fund - Direct Plan - Growth</a>
+            <span class="acts no-print"><a href="../self-hosted.html#record" title="Record a purchase / SIP">Buy</a><a href="../self-hosted.html#record" title="Record a sale / redemption">Sell</a></span>
+            <span class="sub">Varma Ventures LLP · Self</span></td>
+          <td class="num hide-sm">49,333.358<span class="sub link-ish">101.35</span></td>
+          <td class="num">₹50,00,000</td>
+          <td class="num hide-sm">121.53<span class="sub">26 Nov 2026</span></td>
+          <td class="num hide-sm"><span class="neg">−₹63,176</span><span class="gl neg">▼ 1.04%</span></td>
+          <td class="num" title="XIRR, all to date: 12.90%"><span class="pos">₹9,95,256</span><span class="gl pos">▲ 19.91%</span><span class="sub pos">XIRR 12.9%</span></td>
+          <td class="num pt-val"><strong>₹59,95,256</strong></td>
+          
+        </tr>
+        
+        <tr class="member">
+          <td><a class="name" href="../holdings/22.html">Pacific US Equity Fund of Fund - Direct Plan - Growth</a>
+            <span class="acts no-print"><a href="../self-hosted.html#record" title="Record a purchase / SIP">Buy</a><a href="../self-hosted.html#record" title="Record a sale / redemption">Sell</a></span>
+            <span class="sub">Aditi Varma · Self</span></td>
+          <td class="num hide-sm">229,123.945<span class="sub link-ish">17.46</span></td>
+          <td class="num">₹40,00,000</td>
+          <td class="num hide-sm">23.32<span class="sub">26 Nov 2026</span></td>
+          <td class="num hide-sm"><span class="neg">−₹64,773</span><span class="gl neg">▼ 1.20%</span></td>
+          <td class="num" title="XIRR, all to date: 10.13%"><span class="pos">₹13,42,964</span><span class="gl pos">▲ 33.57%</span><span class="sub pos">XIRR 10.1%</span></td>
+          <td class="num pt-val"><strong>₹53,42,964</strong></td>
+          
+        </tr>
+        
+        <tr class="member">
+          <td><a class="name" href="../holdings/8.html">Godavari Multi Cap Fund - Direct Plan - Growth</a>
+            <span class="acts no-print"><a href="../self-hosted.html#record" title="Record a purchase / SIP">Buy</a><a href="../self-hosted.html#record" title="Record a sale / redemption">Sell</a></span>
+            <span class="sub">Varma HUF · Arcadia Wealth</span></td>
+          <td class="num hide-sm">69,020.462<span class="sub link-ish">50.71</span></td>
+          <td class="num">₹35,00,000</td>
+          <td class="num hide-sm">52.73<span class="sub">26 Nov 2026</span></td>
+          <td class="num hide-sm"><span class="neg">−₹46,844</span><span class="gl neg">▼ 1.27%</span></td>
+          <td class="num" title="XIRR, all to date: 1.98%"><span class="pos">₹1,39,794</span><span class="gl pos">▲ 3.99%</span><span class="sub pos">XIRR 2.0%</span></td>
+          <td class="num pt-val"><strong>₹36,39,794</strong></td>
+          
+        </tr>
+        
+        <tr class="member">
+          <td><a class="name" href="../holdings/4.html">Nilgiri Small Cap Fund - Direct Plan - Growth</a>
+            <span class="acts no-print"><a href="../self-hosted.html#record" title="Record a purchase / SIP">Buy</a><a href="../self-hosted.html#record" title="Record a sale / redemption">Sell</a></span>
+            <span class="sub">Aditi Varma · Self</span></td>
+          <td class="num hide-sm">15,436.951<span class="sub link-ish">194.34</span></td>
+          <td class="num">₹30,00,000</td>
+          <td class="num hide-sm">213.35<span class="sub">26 Nov 2026</span></td>
+          <td class="num hide-sm"><span class="neg">−₹55,655</span><span class="gl neg">▼ 1.66%</span></td>
+          <td class="num" title="XIRR, all to date: 3.81%"><span class="pos">₹2,93,463</span><span class="gl pos">▲ 9.78%</span><span class="sub pos">XIRR 3.8%</span></td>
+          <td class="num pt-val"><strong>₹32,93,463</strong></td>
+          
+        </tr>
+        
+        <tr class="member">
+          <td><a class="name" href="../holdings/23.html">Silk Route Emerging Markets Fund of Fund - Direct Growth</a>
+            <span class="acts no-print"><a href="../self-hosted.html#record" title="Record a purchase / SIP">Buy</a><a href="../self-hosted.html#record" title="Record a sale / redemption">Sell</a></span>
+            <span class="sub">Varma HUF · Arcadia Wealth</span></td>
+          <td class="num hide-sm">140,192.484<span class="sub link-ish">14.27</span></td>
+          <td class="num">₹20,00,000</td>
+          <td class="num hide-sm">16.34<span class="sub">26 Nov 2026</span></td>
+          <td class="num hide-sm"><span class="pos">₹26,566</span><span class="gl pos">▲ 1.17%</span></td>
+          <td class="num" title="XIRR, all to date: 5.08%"><span class="pos">₹2,91,026</span><span class="gl pos">▲ 14.55%</span><span class="sub pos">XIRR 5.1%</span></td>
+          <td class="num pt-val"><strong>₹22,91,026</strong></td>
+          
+        </tr>
+        
+        <tr class="member">
+          <td><a class="name" href="../holdings/10.html">Kaveri Nifty Next 50 Index Fund - Direct Plan - Growth</a>
+            <span class="acts no-print"><a href="../self-hosted.html#record" title="Record a purchase / SIP">Buy</a><a href="../self-hosted.html#record" title="Record a sale / redemption">Sell</a></span>
+            <span class="sub">Kiara Varma · Self</span></td>
+          <td class="num hide-sm">25,991.106<span class="sub link-ish">38.47</span></td>
+          <td class="num">₹10,00,000</td>
+          <td class="num hide-sm">44.78<span class="sub">26 Nov 2026</span></td>
+          <td class="num hide-sm"><span class="neg">−₹15,413</span><span class="gl neg">▼ 1.31%</span></td>
+          <td class="num" title="XIRR, all to date: 7.89%"><span class="pos">₹1,63,921</span><span class="gl pos">▲ 16.39%</span><span class="sub pos">XIRR 7.9%</span></td>
+          <td class="num pt-val"><strong>₹11,63,921</strong></td>
+          
+        </tr>
+        
+        <tr class="member">
+          <td><a class="name" href="../holdings/6.html">Ganga ELSS Tax Saver Fund - Direct Plan - Growth</a>
+            <span class="acts no-print"><a href="../self-hosted.html#record" title="Record a purchase / SIP">Buy</a><a href="../self-hosted.html#record" title="Record a sale / redemption">Sell</a></span>
+            <span class="sub">Rohan Varma · Self</span></td>
+          <td class="num hide-sm">5,402.118<span class="sub link-ish">138.83</span></td>
+          <td class="num">₹7,50,000</td>
+          <td class="num hide-sm">210.17<span class="sub">26 Nov 2026</span></td>
+          <td class="num hide-sm"><span class="neg">−₹15,981</span><span class="gl neg">▼ 1.39%</span></td>
+          <td class="num" title="XIRR, all to date: 14.61%"><span class="pos">₹3,85,342</span><span class="gl pos">▲ 51.38%</span><span class="sub pos">XIRR 14.6%</span></td>
+          <td class="num pt-val"><strong>₹11,35,342</strong></td>
+          
+        </tr>
+        
+      </tbody>
+      
+      <tbody>
+        <tr class="grp" data-expand="type-2" tabindex="0" aria-expanded="true" aria-controls="type-2">
+          <td><span class="caret" aria-hidden="true"></span><span class="pt-badge">MF</span>Mutual Funds (Debt)<span class="sub">3 holdings · 22.6%</span></td>
+          <td class="num hide-sm"></td><td class="num">₹2,20,00,000</td><td class="num hide-sm"></td>
+          <td class="num hide-sm"><span class="pos">₹812</span><span class="gl pos">▲ 0.00%</span></td><td class="num"><span class="pos">₹35,44,421</span><span class="gl pos">▲ 16.11%</span></td>
+          <td class="num pt-val"><strong>₹2,55,44,421</strong></td></tr>
+      </tbody>
+      <tbody id="type-2">
+        
+        <tr class="member">
+          <td><a class="name" href="../holdings/14.html">Narmada Corporate Bond Fund - Direct Plan - Growth</a>
+            <span class="acts no-print"><a href="../self-hosted.html#record" title="Record a purchase / SIP">Buy</a><a href="../self-hosted.html#record" title="Record a sale / redemption">Sell</a></span>
+            <span class="sub">Varma Family Trust · Arcadia Wealth</span></td>
+          <td class="num hide-sm">271,076.172<span class="sub link-ish">36.89</span></td>
+          <td class="num">₹1,00,00,000</td>
+          <td class="num hide-sm">45.28<span class="sub">26 Nov 2026</span></td>
+          <td class="num hide-sm"><span class="pos">₹19,843</span><span class="gl pos">▲ 0.16%</span></td>
+          <td class="num" title="XIRR, all to date: 7.07%"><span class="pos">₹22,75,440</span><span class="gl pos">▲ 22.75%</span><span class="sub pos">XIRR 7.1%</span></td>
+          <td class="num pt-val"><strong>₹1,22,75,440</strong></td>
+          
+        </tr>
+        
+        <tr class="member">
+          <td><a class="name" href="../holdings/20.html">Ganga Liquid Fund - Direct Plan - Growth</a>
+            <span class="acts no-print"><a href="../self-hosted.html#record" title="Record a purchase / SIP">Buy</a><a href="../self-hosted.html#record" title="Record a sale / redemption">Sell</a></span>
+            <span class="sub">Varma Ventures LLP · CAMS</span></td>
+          <td class="num hide-sm">1,855.409<span class="sub link-ish">4,311.72</span></td>
+          <td class="num">₹80,00,000</td>
+          <td class="num hide-sm">4,638.19<span class="sub">26 Nov 2026</span></td>
+          <td class="num hide-sm"><span class="neg">−₹2,198</span><span class="gl neg">▼ 0.03%</span></td>
+          <td class="num" title="XIRR, all to date: 6.89%"><span class="pos">₹6,05,749</span><span class="gl pos">▲ 7.57%</span><span class="sub pos">XIRR 6.9%</span></td>
+          <td class="num pt-val"><strong>₹86,05,749</strong></td>
+          
+        </tr>
+        
+        <tr class="member">
+          <td><a class="name" href="../holdings/15.html">Chambal Gilt Fund - Direct Plan - Growth</a>
+            <span class="acts no-print"><a href="../self-hosted.html#record" title="Record a purchase / SIP">Buy</a><a href="../self-hosted.html#record" title="Record a sale / redemption">Sell</a></span>
+            <span class="sub">Varma HUF · KFintech</span></td>
+          <td class="num hide-sm">46,614.179<span class="sub link-ish">85.81</span></td>
+          <td class="num">₹40,00,000</td>
+          <td class="num hide-sm">100.04<span class="sub">26 Nov 2026</span></td>
+          <td class="num hide-sm"><span class="neg">−₹16,832</span><span class="gl neg">▼ 0.36%</span></td>
+          <td class="num" title="XIRR, all to date: 7.65%"><span class="pos">₹6,63,231</span><span class="gl pos">▲ 16.58%</span><span class="sub pos">XIRR 7.6%</span></td>
+          <td class="num pt-val"><strong>₹46,63,231</strong></td>
+          
+        </tr>
+        
+      </tbody>
+      
+      <tbody>
+        <tr class="grp" data-expand="type-3" tabindex="0" aria-expanded="true" aria-controls="type-3">
+          <td><span class="caret" aria-hidden="true"></span><span class="pt-badge">BND</span>Debt (other)<span class="sub">2 holdings · 1.4%</span></td>
+          <td class="num hide-sm"></td><td class="num">₹12,00,000</td><td class="num hide-sm"></td>
+          <td class="num hide-sm"><span class="">₹0</span><span class="gl ">—</span></td><td class="num"><span class="pos">₹3,23,654</span><span class="gl pos">▲ 26.97%</span></td>
+          <td class="num pt-val"><strong>₹15,23,654</strong></td></tr>
+      </tbody>
+      <tbody id="type-3">
+        
+        <tr class="member">
+          <td><a class="name" href="../holdings/17.html">Public Provident Fund account</a>
+            <span class="acts no-print"><a href="../self-hosted.html#record" title="Record a purchase / SIP">Buy</a><a href="../self-hosted.html#record" title="Record a sale / redemption">Sell</a></span>
+            <span class="sub">Aditi Varma · Sahyadri Bank</span></td>
+          <td class="num hide-sm"><span class="muted">amount</span></td>
+          <td class="num">₹9,00,000</td>
+          <td class="num hide-sm"><span class="sub">manual value · 26 Nov 2026</span></td>
+          <td class="num hide-sm"><span class="muted">—</span></td>
+          <td class="num" title="XIRR, all to date: 7.09%"><span class="pos">₹2,51,998</span><span class="gl pos">▲ 28.00%</span><span class="sub pos">XIRR 7.1%</span></td>
+          <td class="num pt-val"><strong>₹11,51,998</strong></td>
+          
+        </tr>
+        
+        <tr class="member">
+          <td><a class="name" href="../holdings/31.html">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</a>
+            <span class="acts no-print"><a href="../self-hosted.html#record" title="Record a purchase / SIP">Buy</a><a href="../self-hosted.html#record" title="Record a sale / redemption">Sell</a></span>
+            <span class="sub">Aditi Varma · NPS (CRA)</span></td>
+          <td class="num hide-sm"><span class="muted">amount</span></td>
+          <td class="num">₹3,00,000</td>
+          <td class="num hide-sm"><span class="sub">manual value · 26 Nov 2026</span></td>
+          <td class="num hide-sm"><span class="muted">—</span></td>
+          <td class="num" title="XIRR, all to date: 8.49%"><span class="pos">₹71,656</span><span class="gl pos">▲ 23.89%</span><span class="sub pos">XIRR 8.5%</span></td>
+          <td class="num pt-val"><strong>₹3,71,656</strong></td>
+          
+        </tr>
+        
+      </tbody>
+      
+      <tbody>
+        <tr class="grp" data-expand="type-4" tabindex="0" aria-expanded="true" aria-controls="type-4">
+          <td><span class="caret" aria-hidden="true"></span><span class="pt-badge">OTH</span>Other<span class="sub">1 holding · 0.9%</span></td>
+          <td class="num hide-sm"></td><td class="num">₹7,50,000</td><td class="num hide-sm"></td>
+          <td class="num hide-sm"><span class="">₹0</span><span class="gl ">—</span></td><td class="num"><span class="pos">₹2,51,188</span><span class="gl pos">▲ 33.49%</span></td>
+          <td class="num pt-val"><strong>₹10,01,188</strong></td></tr>
+      </tbody>
+      <tbody id="type-4">
+        
+        <tr class="member">
+          <td><a class="name" href="../holdings/30.html">NPS Tier I · Scheme E (equity) · Demo Pension Fund</a>
+            <span class="acts no-print"><a href="../self-hosted.html#record" title="Record a purchase / SIP">Buy</a><a href="../self-hosted.html#record" title="Record a sale / redemption">Sell</a></span>
+            <span class="sub">Aditi Varma · NPS (CRA)</span></td>
+          <td class="num hide-sm"><span class="muted">amount</span></td>
+          <td class="num">₹7,50,000</td>
+          <td class="num hide-sm"><span class="sub">manual value · 26 Nov 2026</span></td>
+          <td class="num hide-sm"><span class="muted">—</span></td>
+          <td class="num" title="XIRR, all to date: 11.49%"><span class="pos">₹2,51,188</span><span class="gl pos">▲ 33.49%</span><span class="sub pos">XIRR 11.5%</span></td>
+          <td class="num pt-val"><strong>₹10,01,188</strong></td>
+          
+        </tr>
+        
+      </tbody>
+      
+      <tfoot class="pt-foot"><tr><td>Other assets<span class="sub">18 holdings</span></td>
+        <td class="num hide-sm"></td><td class="num">₹8,05,00,000</td><td class="num hide-sm"></td>
+        <td class="num hide-sm"><span class="neg">−₹10,26,413</span><span class="gl neg">▼ 0.90%</span></td><td class="num"><span class="pos">₹3,23,56,279</span><span class="gl pos">▲ 40.19%</span></td>
+        <td class="num pt-val">₹11,28,56,279</td></tr></tfoot>
+    </table>
+  </div>
+  
+
+  
+  
+  <div id="alternates" class="v2-table-wrap pt-grid pt-alt">
+    <table class="v2t pt">
+      <thead><tr><th>Alternates<span class="sub">commitment, calls and the statement · <a href="alternates.html">full page</a></span></th>
+        <th class="num">Committed</th><th class="num">Called</th><th class="num">Pending<span class="sub">still to pay</span></th>
+        <th class="num">Latest value<span class="sub">from the statement</span></th><th class="num">Paid out</th>
+        <th class="num">XIRR</th></tr></thead>
+      
+      <tbody>
+        <tr class="grp">
+          <td><span class="pt-badge">PE</span>Private debt<span class="sub">1 fund</span></td>
+          <td class="num">₹1,00,00,000</td>
+          <td class="num">₹70,00,000<span class="sub">70% called</span></td>
+          <td class="num neg">₹30,00,000</td>
+          <td class="num"><strong>₹69,51,861</strong></td>
+          <td class="num">₹20,00,000</td>
+          <td class="num pos">12.0%</td>
+          </tr>
+        
+        <tr class="member">
+          <td><a class="name" href="../holdings/25.html">Himalaya Credit Opportunities Fund · Category II AIF</a>
+            <span class="acts no-print"><a href="../self-hosted.html#record" title="Record a capital call">Call</a><a href="../self-hosted.html#record" title="Record a payout">Payout</a><a href="../holdings/25.html#statement" title="Upload the fund's statement">Statement</a></span>
+            <span class="sub">Varma Family Trust · Arcadia Wealth</span></td>
+          <td class="num">₹1,00,00,000</td>
+          <td class="num">₹70,00,000<span class="sub">70% called</span></td>
+          <td class="num neg">₹30,00,000</td>
+          <td class="num"><strong>₹69,51,861</strong><span class="sub">26 Nov 2026</span></td>
+          <td class="num">₹20,00,000<span class="sub">DPI 0.29x</span></td>
+          <td class="num pos" title="Counts the money paid back, not only the change in the statement value">12.0%<span class="sub">TVPI 1.28x</span></td>
+          
+        </tr>
+        
+      </tbody>
+      
+      <tbody>
+        <tr class="grp">
+          <td><span class="pt-badge">PE</span>Private equity<span class="sub">2 funds</span></td>
+          <td class="num">₹1,50,00,000</td>
+          <td class="num">₹1,30,00,000<span class="sub">87% called</span></td>
+          <td class="num neg">₹20,00,000</td>
+          <td class="num"><strong>₹1,53,70,203</strong></td>
+          <td class="num">₹4,00,000</td>
+          <td class="num pos">10.2%</td>
+          </tr>
+        
+        <tr class="member">
+          <td><a class="name" href="../holdings/26.html">Indus Long-Short Fund · Category III AIF</a>
+            <span class="acts no-print"><a href="../self-hosted.html#record" title="Record a capital call">Call</a><a href="../self-hosted.html#record" title="Record a payout">Payout</a><a href="../holdings/26.html#statement" title="Upload the fund's statement">Statement</a></span>
+            <span class="sub">Aditi Varma · Arcadia Wealth</span></td>
+          <td class="num">₹1,00,00,000</td>
+          <td class="num">₹1,00,00,000<span class="sub">100% called</span></td>
+          <td class="num ">fully paid</td>
+          <td class="num"><strong>₹1,20,70,042</strong><span class="sub">26 Nov 2026</span></td>
+          <td class="num">₹0<span class="sub">DPI 0.00x</span></td>
+          <td class="num pos" title="Counts the money paid back, not only the change in the statement value">10.0%<span class="sub">TVPI 1.21x</span></td>
+          
+        </tr>
+        
+        <tr class="member">
+          <td><a class="name" href="../holdings/27.html">Aravalli Real Estate Fund · Category II AIF</a>
+            <span class="acts no-print"><a href="../self-hosted.html#record" title="Record a capital call">Call</a><a href="../self-hosted.html#record" title="Record a payout">Payout</a><a href="../holdings/27.html#statement" title="Upload the fund's statement">Statement</a></span>
+            <span class="sub">Varma Ventures LLP · Self</span></td>
+          <td class="num">₹50,00,000</td>
+          <td class="num">₹30,00,000<span class="sub">60% called</span></td>
+          <td class="num neg">₹20,00,000</td>
+          <td class="num"><strong>₹33,00,161</strong><span class="sub">26 Nov 2026</span></td>
+          <td class="num">₹4,00,000<span class="sub">DPI 0.13x</span></td>
+          <td class="num pos" title="Counts the money paid back, not only the change in the statement value">11.0%<span class="sub">TVPI 1.23x</span></td>
+          
+        </tr>
+        
+      </tbody>
+      
+      <tfoot class="pt-foot"><tr><td>Total<span class="sub">3 funds</span></td>
+        <td class="num">₹2,50,00,000</td>
+        <td class="num">₹2,00,00,000</td>
+        <td class="num">₹50,00,000</td>
+        <td class="num">₹2,23,22,063</td>
+        <td class="num">₹24,00,000</td>
+        <td class="num pos">10.9%</td>
+        </tr></tfoot>
+    </table>
+  </div>
+  
+
+  
+  
+</div>
+
+    </main>
+  </div>
+</div>
+
+
+<script src="../static/chart.umd.min.js"></script>
+<script src="../static/demo.js"></script>
+<script src="../static/app.js"></script>
+<script src="../static/driver.js"></script>
+<script src="../static/tour.js"></script>
+</body>
+</html>

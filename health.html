@@ -1,0 +1,247 @@
+
+<!doctype html>
+<html data-demo-static="1" data-demo-root="." lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Health check · Quantvero Portfolio</title>
+  <link rel="stylesheet" href="static/app.css">
+  <link rel="stylesheet" href="static/v2.css">
+  
+  <link rel="stylesheet" href="static/v3_exec.css">
+  <link rel="stylesheet" href="static/driver.css">
+  <link rel="stylesheet" href="static/demo.css">
+  <link rel="icon" href="static/favicon.svg" type="image/svg+xml">
+</head>
+
+
+
+
+
+<body class="v2 v3 v3-light">
+<div class="v2-shell">
+  
+  <aside class="v2-side">
+    <a class="v2-brand" href="v3/index.html" data-tour="brand"><span class="mark">Q</span>Quantvero Portfolio</a>
+    <nav class="v2-nav" aria-label="Primary">
+      <div class="v2-nav-label">Core desk</div>
+      <a href="v3/index.html" data-tour="nav-overview" class=""><span class="ico">◔</span>Overview &amp; alpha</a>
+      <a href="v2/portfolio.html" data-tour="nav-holdings" class=""><span class="ico">▦</span>Holdings explorer</a>
+
+      <div class="v2-nav-label">Intelligence</div>
+      <a href="v2/exposure__view-stock.html" class=""><span class="ico">⌬</span>Risk &amp; look-through</a>
+      <div class="v2-subnav">
+        <a href="v2/exposure__view-stock.html" class="">By stock &amp; sector</a>
+        <a href="lookthrough.html" class="">Overlap &amp; managers</a>
+        <a href="allocation.html" class="">Allocation &amp; IPS</a>
+        <a href="v2/advisors.html" class="">Advisor scorecard</a>
+      </div>
+
+      <a href="v2/reports.html" data-tour="nav-reports" class=""><span class="ico">▤</span>Tax &amp; reports</a>
+      <div class="v2-subnav">
+        <a href="tax.html" class="">Tax harvesting</a>
+        <a href="v2/reports/cg_summary.html">Capital gains</a>
+        <a href="v2/reports/xirr.html">XIRR &amp; cashflows</a>
+        <a href="v2/reports/income.html">Income &amp; dividends</a>
+        <a href="v2/payouts.html" class="">Payouts</a>
+        <a href="history.html" class="">Net worth history</a>
+        <a href="redemptions.html" class="">Redemptions</a>
+        <a href="v2/alternates.html" class="">Alternates &amp; statements</a>
+      </div>
+
+      <div class="v2-nav-label">Back office</div>
+      <a href="review.html" data-tour="nav-hygiene" class="">
+        <span class="ico">✓</span>Data hygiene
+        <span class="count" title="3 item(s) need your input">3</span>
+      </a>
+      <div class="v2-subnav">
+        <a href="transactions.html" class="">Transactions</a>
+        <a href="import.html" class="">Import &amp; reconcile</a>
+        <a href="nps.html" class="">NPS Tier I</a>
+        <a href="advisory-fee.html" class="">Advisory fee</a>
+        <a href="due-dates.html" class="">Due dates</a>
+        <a href="assist.html" class="">Assist</a>
+        <a href="settings.html" data-tour="nav-settings" class="">Settings &amp; health</a>
+      </div>
+    </nav>
+    
+    
+    <div class="v2-ticker" data-ticker>
+      
+      <div class="tick" data-tick title="BSE Sensex: 26 Nov 2026">
+        <div><div class="name">BSE Sensex</div><span class="asof">26 Nov 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty 50 TRI: 26 Nov 2026">
+        <div><div class="name">Nifty 50 TRI</div><span class="asof">26 Nov 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty 500 TRI: 26 Nov 2026">
+        <div><div class="name">Nifty 500 TRI</div><span class="asof">26 Nov 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty Midcap 150 TRI: 26 Nov 2026">
+        <div><div class="name">Nifty Midcap 150 TRI</div><span class="asof">26 Nov 2026</span></div>
+        <span class="pill neg">▼ 0.84%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty Smallcap 250 TRI: 26 Nov 2026">
+        <div><div class="name">Nifty Smallcap 250 TRI</div><span class="asof">26 Nov 2026</span></div>
+        <span class="pill neg">▼ 1.82%</span>
+      </div>
+      
+      <div class="nav"><button type="button" data-tick-step="-1" aria-label="Previous index">‹</button><button type="button" data-tick-step="1" aria-label="Next index">›</button></div>
+    </div>
+    
+    <div class="v2-side-foot">
+      <span>Demo viewer</span>
+      <div>
+        <a href="account.html">Account</a>
+      </div>
+    </div>
+  </aside>
+  <div class="v2-main">
+    <header class="v2-top">
+      <form class="search-box desk-search" method="get" action="v2/portfolio.html" data-demo-action="/v2/portfolio" role="search" data-desk-search>
+        <label class="sr-only" for="desk-search-q">Search your book</label>
+        <input id="desk-search-q" type="search" name="q" value=""
+               placeholder="Search name, ISIN, code, entity…"
+               aria-label="Search holdings, ISINs, codes or entities"
+               aria-autocomplete="list" aria-controls="desk-search-results" aria-expanded="false"
+               autocomplete="off" spellcheck="false" data-desk-search-input>
+        <div id="desk-search-results" class="desk-search-results" role="listbox" hidden></div>
+        <kbd class="desk-search-hint" aria-hidden="true">/</kbd>
+      </form>
+      <button type="button" class="btn tour-header-btn no-print" data-tour-start title="Product walkthrough">Take the 60-second tour</button>
+      <div class="spacer"></div>
+      
+      <a class="hygiene-pill" href="review.html" title="3 item(s) need your input">
+        <span>⚠ 3 need review</span>
+        <span class="go">→</span>
+      </a>
+      
+      
+      <a class="price-strip is-late" href="settings.html#prices" title="Every day at 07:30 and 23:15 IST. 23:15: the day&#39;s mutual fund NAVs (AMFI publishes them by about 23:00) and NSE / BSE closing prices; 07:30: catches anything published late. Weekends and holidays keep the last price.">
+        <span class="dot-inline red"></span>NAV 26 Nov 2026 · next today 23:15</a>
+      
+      <form method="post" action="self-hosted.html" data-demo-action="/v2/prefs" class="no-print">
+        <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="next" value="/health">
+        <input type="hidden" name="privacy" value="1">
+        <button class="btn" type="submit" title="Hide rupee amounts for screen sharing">Hide ₹</button>
+      </form>
+      <details class="v2-pick no-print">
+        <summary class="btn primary">+ Add</summary>
+        <div class="menu wide">
+          <a href="holdings/new.html">+ New holding</a>
+          <a href="transactions.html#add">⇄ Record transaction / CSV</a>
+          <a href="import.html">⇩ Import sheet</a>
+          <a href="export.xlsx">📊 Export workbook</a>
+        </div>
+      </details>
+      <form method="post" action="self-hosted.html" data-demo-action="/v2/prefs" class="no-print">
+  <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="next" value="/health">
+  <input type="hidden" name="detail" value="1">
+  <button class="v2-pick" type="submit" title="Show codes, sources, ratios and the notes under each name">Details</button>
+</form>
+      <a class="avatar" href="account.html" title="Account &amp; security">D</a>
+    </header>
+    <main class="v2-content v2-record">
+      <div class="demo-ribbon no-print" role="note">
+  <span class="demo-tag">Demo</span>
+  <span>A made-up family portfolio. Names, prices and index levels are simulated, rebuilt 27 Nov 2026. Read-only: changes are not saved.</span>
+  <a href="https://github.com/quantvero/portfolio-demo#self-hosting" rel="noopener">Get the self-hosted version →</a>
+</div>
+      
+        
+      
+      
+      
+<div class="page-head"><div><h1>Health check</h1><p>Data freshness, concentration, policy drift, benchmark laggards and deadlines, worst first.</p></div></div>
+<div class="card">
+  <div class="card-body flush">
+    
+      <div class="finding"><span class="dot amber"></span><div><div class="area">Review</div>
+        <div><a href="review.html">3 item(s) need your input or confirmation, including 3 decision(s) to confirm: fix them on the Review page.</a></div></div></div>
+    
+      <div class="finding"><span class="dot amber"></span><div><div class="area">Concentration</div>
+        <div><a href="holdings/5.html">Kaveri Nifty 50 Index Fund - Direct Plan - Growth is 10.5% of the portfolio (limit 10%).</a></div></div></div>
+    
+      <div class="finding"><span class="dot amber"></span><div><div class="area">Fund managers</div>
+        <div><a href="lookthrough.html">Index desk manages 11.1% of assets (limit 10%).</a></div></div></div>
+    
+      <div class="finding"><span class="dot amber"></span><div><div class="area">Allocation</div>
+        <div><a href="allocation.html">Indian Equity is 54.5% vs target 45.0% (band ±5%).</a></div></div></div>
+    
+      <div class="finding"><span class="dot amber"></span><div><div class="area">Allocation</div>
+        <div><a href="allocation.html">Debt is 14.6% vs target 20.0% (band ±5%).</a></div></div></div>
+    
+      <div class="finding"><span class="dot amber"></span><div><div class="area">Allocation</div>
+        <div><a href="allocation.html">Global Equity is 5.9% vs target 10.0% (band ±3%).</a></div></div></div>
+    
+      <div class="finding"><span class="dot amber"></span><div><div class="area">Benchmark</div>
+        <div><a href="performance__verdict-Underperforming.html">10 holding(s) are underperforming their benchmark: Savings account · Sahyadri Bank (-4.2%), Pacific US Equity Fund of Fund - Direct Plan - Growth (-1.3%), Silk Route Emerging Markets Fund of Fund - Direct Growth (-1.1%), Deccan Infotech Ltd (-1.4%), Godavari Multi Cap Fund - Direct Plan - Growth (-5.7%)</a></div></div></div>
+    
+  </div>
+</div>
+<div class="grid g-2 mt">
+  <div class="card">
+    <div class="card-head"><h2>Background jobs</h2><span class="sub">price refresh runs after the close and before the open (IST)</span></div>
+    <div class="card-body flush table-wrap">
+      <table class="data compact">
+        <thead><tr><th>Job</th><th>Started</th><th>Result</th></tr></thead>
+        <tbody><tr><td>lookthrough</td><td class="nowrap">2026-11-27 09:29:23</td>
+          <td><span class="badge green">ok</span>
+            <span class="sub keep">look-through: equity 116,809,949, 9% classified by estimate</span></td></tr><tr><td>autofill</td><td class="nowrap">2026-11-27 03:00:05</td>
+          <td><span class="badge green">ok</span>
+            <span class="sub keep">demo: nothing to fill</span></td></tr><tr><td>fund_portfolios</td><td class="nowrap">2026-11-27 02:59:10</td>
+          <td><span class="badge green">ok</span>
+            <span class="sub keep">demo: fund portfolios from the seed</span></td></tr><tr><td>price_refresh</td><td class="nowrap">2026-11-27 02:58:40</td>
+          <td><span class="badge green">ok</span>
+            <span class="sub keep">demo: simulated prices for every holding and benchmark</span></td></tr><tr><td>price_refresh</td><td class="nowrap">2026-11-26 23:15:12</td>
+          <td><span class="badge green">ok</span>
+            <span class="sub keep">demo: simulated prices for every holding and benchmark</span></td></tr></tbody>
+      </table>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-head"><h2>Price freshness</h2><span class="sub">oldest first</span></div>
+    <div class="card-body flush table-wrap">
+      <table class="data compact">
+        <thead><tr><th>Holding</th><th>Source</th><th>As of</th><th class="num">Age</th></tr></thead>
+        <tbody><tr><td><a href="holdings/27.html">Aravalli Real Estate Fund · Category II AIF</a></td><td>manual value</td><td>26 Nov 2026</td>
+          <td class="num">1 d</td></tr><tr><td><a href="holdings/25.html">Himalaya Credit Opportunities Fund · Category II AIF</a></td><td>manual value</td><td>26 Nov 2026</td>
+          <td class="num">1 d</td></tr><tr><td><a href="holdings/26.html">Indus Long-Short Fund · Category III AIF</a></td><td>manual value</td><td>26 Nov 2026</td>
+          <td class="num">1 d</td></tr><tr><td><a href="holdings/20.html">Ganga Liquid Fund - Direct Plan - Growth</a></td><td>AMFI</td><td>26 Nov 2026</td>
+          <td class="num">1 d</td></tr><tr><td><a href="holdings/21.html">Savings account · Sahyadri Bank</a></td><td>manual value</td><td>26 Nov 2026</td>
+          <td class="num">1 d</td></tr><tr><td><a href="holdings/15.html">Chambal Gilt Fund - Direct Plan - Growth</a></td><td>AMFI</td><td>26 Nov 2026</td>
+          <td class="num">1 d</td></tr><tr><td><a href="holdings/18.html">Coastal Infra Finance 7.00% Tax-free Bond 2031</a></td><td>manual value</td><td>26 Nov 2026</td>
+          <td class="num">1 d</td></tr><tr><td><a href="holdings/16.html">Fixed Deposit 7.25% 3Y · Malabar Co-operative Bank</a></td><td>manual value</td><td>26 Nov 2026</td>
+          <td class="num">1 d</td></tr><tr><td><a href="holdings/31.html">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</a></td><td>manual value</td><td>26 Nov 2026</td>
+          <td class="num">1 d</td></tr><tr><td><a href="holdings/14.html">Narmada Corporate Bond Fund - Direct Plan - Growth</a></td><td>AMFI</td><td>26 Nov 2026</td>
+          <td class="num">1 d</td></tr><tr><td><a href="holdings/17.html">Public Provident Fund account</a></td><td>manual value</td><td>26 Nov 2026</td>
+          <td class="num">1 d</td></tr><tr><td><a href="holdings/19.html">Sukanya Samriddhi account</a></td><td>manual value</td><td>26 Nov 2026</td>
+          <td class="num">1 d</td></tr><tr><td><a href="holdings/24.html">Atlas World Equity ETF (US listed)</a></td><td>YF (USD 114.51 × 93.81)</td><td>26 Nov 2026</td>
+          <td class="num">1 d</td></tr><tr><td><a href="holdings/22.html">Pacific US Equity Fund of Fund - Direct Plan - Growth</a></td><td>AMFI</td><td>26 Nov 2026</td>
+          <td class="num">1 d</td></tr><tr><td><a href="holdings/23.html">Silk Route Emerging Markets Fund of Fund - Direct Growth</a></td><td>AMFI</td><td>26 Nov 2026</td>
+          <td class="num">1 d</td></tr></tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+    </main>
+  </div>
+</div>
+
+
+<script src="static/chart.umd.min.js"></script>
+<script src="static/demo.js"></script>
+<script src="static/app.js"></script>
+<script src="static/driver.js"></script>
+<script src="static/tour.js"></script>
+</body>
+</html>

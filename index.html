@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Quantvero Portfolio demo: a family wealth tracker</title>
+  <meta name="description" content="Try the Quantvero Portfolio demo: a made-up Indian family's funds, shares, AIFs, NPS and gold, with XIRR, benchmarks, look-through and tax views.">
+  <link rel="canonical" href="https://quantvero.github.io/portfolio-demo/">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Quantvero">
+  <meta property="og:title" content="Quantvero Portfolio demo: a family wealth tracker">
+  <meta property="og:description" content="A read-only demo on a made-up family: every holding, XIRR against its own benchmark, look-through and tax views.">
+  <meta property="og:url" content="https://quantvero.github.io/portfolio-demo/">
+  <meta property="og:image" content="https://quantvero.github.io/portfolio-demo/img/share-1200x630.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Quantvero Portfolio overview: net worth, XIRR and allocation for a made-up family">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Quantvero Portfolio demo: a family wealth tracker">
+  <meta name="twitter:description" content="A read-only demo on a made-up family: holdings, XIRR, benchmarks, look-through and tax.">
+  <meta name="twitter:image" content="https://quantvero.github.io/portfolio-demo/img/share-1200x630.jpg">
+  <link rel="icon" href="static/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="static/fonts/SourceSans3-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="static/landing.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Quantvero Portfolio", "applicationCategory": "FinanceApplication", "operatingSystem": "Linux (self-hosted)", "description": "Self-hosted family wealth tracker: holdings, XIRR against own benchmarks, look-through, tax.", "url": "https://quantvero.github.io/portfolio-demo/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is any of this real money?", "acceptedAnswer": {"@type": "Answer", "text": "No. The family, every fund and company, every price and every index level are invented and simulated. The demo is rebuilt each night so its dates stay current."}}, {"@type": "Question", "name": "Can I add my own holdings to the demo?", "acceptedAnswer": {"@type": "Answer", "text": "No. The demo is read-only and saves nothing. To track your own portfolio, install the self-hosted version on your server; your data then never leaves it."}}, {"@type": "Question", "name": "Which investments does it track?", "acceptedAnswer": {"@type": "Answer", "text": "Mutual funds, listed shares, ETFs, sovereign gold bonds, AIFs, PMS, NPS, REITs and InvITs, bonds, fixed deposits, PPF and cash, for each family member, an HUF, a trust or a company."}}, {"@type": "Question", "name": "How is the return worked out?", "acceptedAnswer": {"@type": "Answer", "text": "As XIRR: the yearly return that accounts for the date and size of every purchase, sale and payout. Each holding is compared with its own benchmark, such as a mid-cap index for a mid-cap fund."}}, {"@type": "Question", "name": "Does it need an internet connection to my bank or broker?", "acceptedAnswer": {"@type": "Answer", "text": "No. You import statements and the tracker fetches public prices such as fund NAVs. It never asks for your bank or broker passwords."}}]}</script>
+  
+</head>
+<body>
+<header class="lp-top">
+  <a class="lp-brand" href="./"><span class="lp-mark">Q</span>Quantvero Portfolio</a>
+  <nav class="lp-nav" aria-label="Page">
+    <a href="#features">What it shows</a>
+    <a href="#safety">Your data</a>
+    <a href="#faq">Questions</a>
+    <a class="lp-link-strong" href="https://github.com/quantvero/portfolio-demo#self-hosting" rel="noopener">Self-host it</a>
+  </nav>
+</header>
+
+<main>
+  <section class="lp-hero">
+    <div class="lp-hero-copy">
+      <p class="lp-eyebrow">Live demo · made-up family · read-only</p>
+      <h1>See a whole family's wealth on one page</h1>
+      <p class="lp-lead">Quantvero Portfolio tracks every holding a family owns: mutual funds, listed shares, AIFs, PMS,
+        NPS, gold, deposits and cash, across each member, the HUF and the trust. It shows the true XIRR of each holding
+        against its own benchmark, so you know what is working. This demo runs on a made-up family.</p>
+      <div class="lp-cta">
+        <a class="lp-btn lp-btn-primary" href="v3/index.html">Open the live demo</a>
+        <p class="lp-cta-why">No sign-up, no email. Click anything; nothing is saved.</p>
+      </div>
+      <dl class="lp-stats" aria-label="The demo family at a glance">
+        <div><dt>Net worth</dt><dd>₹19.34 Cr</dd></div>
+        <div><dt>Holdings</dt><dd>41</dd></div>
+        <div><dt>Family accounts</dt><dd>6</dd></div>
+        <div><dt>History</dt><dd>6 years</dd></div>
+      </dl>
+      <p class="lp-note">Every name, price and index level in the demo is simulated and rebuilt each night (2026-11-26).</p>
+    </div>
+    <figure class="lp-hero-shot">
+      <img src="img/overview.jpg" width="1440" height="900" alt="Overview page: net worth, capital deployed, total gain and XIRR above the allocation chart" fetchpriority="high">
+    </figure>
+  </section>
+
+  <section id="features" class="lp-section">
+    <h2>What the demo shows</h2>
+    <div class="lp-grid">
+      <article class="lp-card">
+        <img src="img/holdings.jpg" width="1440" height="900" loading="lazy" alt="Holdings explorer grouped by asset class with invested amount, gain and weight">
+        <h3>Every holding, grouped your way</h3>
+        <p>Open the <a href="v2/portfolio.html">holdings explorer</a> by asset class, category, custodian or advisor.
+          Each row shows what you put in, what it is worth and its share of the family's money.</p>
+      </article>
+      <article class="lp-card">
+        <img src="img/performance.jpg" width="1440" height="900" loading="lazy" alt="Performance page comparing each holding's XIRR with its own benchmark">
+        <h3>Return against the right yardstick</h3>
+        <p>Each fund is measured against the index it should beat, not one index for everything. The
+          <a href="v3/index.html">overview</a> shows the family's XIRR since the first purchase and for each financial year.</p>
+      </article>
+      <article class="lp-card">
+        <img src="img/lookthrough.jpg" width="1440" height="900" loading="lazy" alt="Look-through page showing the companies and sectors held through all the funds">
+        <h3>What you really own</h3>
+        <p>The <a href="lookthrough.html">look-through</a> adds up the shares inside every fund, so you see your real
+          exposure to each company, sector and market-cap band, and where fund managers overlap.</p>
+      </article>
+    </div>
+    <ul class="lp-list">
+      <li><a href="v2/alternates.html">Alternates</a> judged on TVPI and IRR, with commitments and uncalled amounts.</li>
+      <li><a href="tax.html">Tax views</a>: capital gains by financial year and harvesting ideas before 31 March.</li>
+      <li><a href="allocation.html">Allocation</a> against the family's own targets, with the rupees needed to rebalance.</li>
+      <li><a href="due-dates.html">Due dates</a> for maturities, premiums and capital calls in one list.</li>
+      <li><a href="review.html">Data hygiene</a>: the tracker lists every record that needs a check before you trust a number.</li>
+    </ul>
+  </section>
+
+  <section id="safety" class="lp-section lp-split">
+    <div>
+      <h2>Your data stays on your server</h2>
+      <p>Quantvero Portfolio is self-hosted. You install it on a server you control, so your statements and holdings
+        never sit with us. Sign-in uses a password and a code from an authenticator app, and backups are encrypted
+        before they leave the machine.</p>
+      <p>This demo is a separate copy with invented data. It has no sign-in, cannot store anything and never
+        connects to a real portfolio.</p>
+    </div>
+    <div class="lp-panel">
+      <h3>On your own install you can</h3>
+      <ul>
+        <li>import CAS statements, broker sheets and AIF statements;</li>
+        <li>refresh fund NAVs and share prices every night;</li>
+        <li>record buys, sells, capital calls and payouts;</li>
+        <li>connect your own AI provider, or none at all.</li>
+      </ul>
+      <a class="lp-btn" href="https://github.com/quantvero/portfolio-demo#self-hosting" rel="noopener">Get the self-hosted version</a>
+    </div>
+  </section>
+
+  <section id="faq" class="lp-section">
+    <h2>Questions</h2>
+    
+    <details class="lp-faq" open>
+      <summary>Is any of this real money?</summary>
+      <p>No. The family, every fund and company, every price and every index level are invented and simulated. The demo is rebuilt each night so its dates stay current.</p>
+    </details>
+    
+    <details class="lp-faq">
+      <summary>Can I add my own holdings to the demo?</summary>
+      <p>No. The demo is read-only and saves nothing. To track your own portfolio, install the self-hosted version on your server; your data then never leaves it.</p>
+    </details>
+    
+    <details class="lp-faq">
+      <summary>Which investments does it track?</summary>
+      <p>Mutual funds, listed shares, ETFs, sovereign gold bonds, AIFs, PMS, NPS, REITs and InvITs, bonds, fixed deposits, PPF and cash, for each family member, an HUF, a trust or a company.</p>
+    </details>
+    
+    <details class="lp-faq">
+      <summary>How is the return worked out?</summary>
+      <p>As XIRR: the yearly return that accounts for the date and size of every purchase, sale and payout. Each holding is compared with its own benchmark, such as a mid-cap index for a mid-cap fund.</p>
+    </details>
+    
+    <details class="lp-faq">
+      <summary>Does it need an internet connection to my bank or broker?</summary>
+      <p>No. You import statements and the tracker fetches public prices such as fund NAVs. It never asks for your bank or broker passwords.</p>
+    </details>
+    
+    <div class="lp-ask">
+      <h3>Ask your question</h3>
+      <p>Something the demo does not answer? Open an issue on <a href="https://github.com/quantvero/portfolio-demo#self-hosting" rel="noopener">GitHub</a>
+        and we will reply there.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="lp-foot">
+  <p>Quantvero Portfolio · demo data is fictional · <a href="https://github.com/quantvero/portfolio-demo#self-hosting" rel="noopener">GitHub</a></p>
+</footer>
+</body>
+</html>

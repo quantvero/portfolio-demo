@@ -1,0 +1,4 @@
+entity,holding,isin,date,type,units,price,amount,charges,reason
+Aditi Varma,Aravalli Flexi Cap Fund - Direct Plan - Growth,INFZ01M01016,2026-11-27,BUY,100.5,49.75,5000,0.25,SIP
+Aditi Varma,Aravalli Flexi Cap Fund - Direct Plan - Growth,INFZ01M01016,2026-11-27,SELL,20,51.10,1022,0,rebalancing
+Rohan Varma,Sahyadri Large Cap Fund - Direct Plan - Growth,INFZ02M01014,2026-11-27,INCOME,,,1200,0,dividend

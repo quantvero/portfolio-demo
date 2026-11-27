@@ -1,0 +1,237 @@
+
+<!doctype html>
+<html data-demo-static="1" data-demo-root=".." lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Holdings · Quantvero Portfolio</title>
+  <link rel="stylesheet" href="../static/app.css">
+  <link rel="stylesheet" href="../static/v2.css">
+  
+  <link rel="stylesheet" href="../static/v3_exec.css">
+  <link rel="stylesheet" href="../static/driver.css">
+  <link rel="stylesheet" href="../static/demo.css">
+  <link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
+</head>
+
+
+
+
+
+<body class="v2 v3 v3-light">
+<div class="v2-shell">
+  
+  <aside class="v2-side">
+    <a class="v2-brand" href="../v3/index.html" data-tour="brand"><span class="mark">Q</span>Quantvero Portfolio</a>
+    <nav class="v2-nav" aria-label="Primary">
+      <div class="v2-nav-label">Core desk</div>
+      <a href="../v3/index.html" data-tour="nav-overview" class=""><span class="ico">◔</span>Overview &amp; alpha</a>
+      <a href="portfolio.html" data-tour="nav-holdings" class=""><span class="ico">▦</span>Holdings explorer</a>
+
+      <div class="v2-nav-label">Intelligence</div>
+      <a href="exposure__view-stock.html" class=""><span class="ico">⌬</span>Risk &amp; look-through</a>
+      <div class="v2-subnav">
+        <a href="exposure__view-stock.html" class="">By stock &amp; sector</a>
+        <a href="../lookthrough.html" class="">Overlap &amp; managers</a>
+        <a href="../allocation.html" class="">Allocation &amp; IPS</a>
+        <a href="advisors.html" class="">Advisor scorecard</a>
+      </div>
+
+      <a href="reports.html" data-tour="nav-reports" class=""><span class="ico">▤</span>Tax &amp; reports</a>
+      <div class="v2-subnav">
+        <a href="../tax.html" class="">Tax harvesting</a>
+        <a href="reports/cg_summary.html">Capital gains</a>
+        <a href="reports/xirr.html">XIRR &amp; cashflows</a>
+        <a href="reports/income.html">Income &amp; dividends</a>
+        <a href="payouts.html" class="">Payouts</a>
+        <a href="../history.html" class="">Net worth history</a>
+        <a href="../redemptions.html" class="">Redemptions</a>
+        <a href="alternates.html" class="">Alternates &amp; statements</a>
+      </div>
+
+      <div class="v2-nav-label">Back office</div>
+      <a href="../review.html" data-tour="nav-hygiene" class="">
+        <span class="ico">✓</span>Data hygiene
+        <span class="count" title="3 item(s) need your input">3</span>
+      </a>
+      <div class="v2-subnav">
+        <a href="../transactions.html" class="">Transactions</a>
+        <a href="../import.html" class="">Import &amp; reconcile</a>
+        <a href="../nps.html" class="">NPS Tier I</a>
+        <a href="../advisory-fee.html" class="">Advisory fee</a>
+        <a href="../due-dates.html" class="">Due dates</a>
+        <a href="../assist.html" class="">Assist</a>
+        <a href="../settings.html" data-tour="nav-settings" class="">Settings &amp; health</a>
+      </div>
+    </nav>
+    
+    
+    <div class="v2-ticker" data-ticker>
+      
+      <div class="tick" data-tick title="BSE Sensex: 26 Nov 2026">
+        <div><div class="name">BSE Sensex</div><span class="asof">26 Nov 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty 50 TRI: 26 Nov 2026">
+        <div><div class="name">Nifty 50 TRI</div><span class="asof">26 Nov 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty 500 TRI: 26 Nov 2026">
+        <div><div class="name">Nifty 500 TRI</div><span class="asof">26 Nov 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty Midcap 150 TRI: 26 Nov 2026">
+        <div><div class="name">Nifty Midcap 150 TRI</div><span class="asof">26 Nov 2026</span></div>
+        <span class="pill neg">▼ 0.84%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty Smallcap 250 TRI: 26 Nov 2026">
+        <div><div class="name">Nifty Smallcap 250 TRI</div><span class="asof">26 Nov 2026</span></div>
+        <span class="pill neg">▼ 1.82%</span>
+      </div>
+      
+      <div class="nav"><button type="button" data-tick-step="-1" aria-label="Previous index">‹</button><button type="button" data-tick-step="1" aria-label="Next index">›</button></div>
+    </div>
+    
+    <div class="v2-side-foot">
+      <span>Demo viewer</span>
+      <div>
+        <a href="../account.html">Account</a>
+      </div>
+    </div>
+  </aside>
+  <div class="v2-main">
+    <header class="v2-top">
+      <form class="search-box desk-search" method="get" action="portfolio.html" data-demo-action="/v2/portfolio" role="search" data-desk-search>
+        <label class="sr-only" for="desk-search-q">Search your book</label>
+        <input id="desk-search-q" type="search" name="q" value=""
+               placeholder="Search name, ISIN, code, entity…"
+               aria-label="Search holdings, ISINs, codes or entities"
+               aria-autocomplete="list" aria-controls="desk-search-results" aria-expanded="false"
+               autocomplete="off" spellcheck="false" data-desk-search-input>
+        <div id="desk-search-results" class="desk-search-results" role="listbox" hidden></div>
+        <kbd class="desk-search-hint" aria-hidden="true">/</kbd>
+      </form>
+      <button type="button" class="btn tour-header-btn no-print" data-tour-start title="Product walkthrough">Take the 60-second tour</button>
+      <div class="spacer"></div>
+      
+      <a class="hygiene-pill" href="../review.html" title="3 item(s) need your input">
+        <span>⚠ 3 need review</span>
+        <span class="go">→</span>
+      </a>
+      
+      
+      <a class="price-strip is-late" href="../settings.html#prices" title="Every day at 07:30 and 23:15 IST. 23:15: the day&#39;s mutual fund NAVs (AMFI publishes them by about 23:00) and NSE / BSE closing prices; 07:30: catches anything published late. Weekends and holidays keep the last price.">
+        <span class="dot-inline red"></span>NAV 26 Nov 2026 · next today 23:15</a>
+      
+      <form method="post" action="../self-hosted.html" data-demo-action="/v2/prefs" class="no-print">
+        <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="next" value="/v2/holdings?cat=Corporate+Bond">
+        <input type="hidden" name="privacy" value="1">
+        <button class="btn" type="submit" title="Hide rupee amounts for screen sharing">Hide ₹</button>
+      </form>
+      <details class="v2-pick no-print">
+        <summary class="btn primary">+ Add</summary>
+        <div class="menu wide">
+          <a href="../holdings/new.html">+ New holding</a>
+          <a href="../transactions.html#add">⇄ Record transaction / CSV</a>
+          <a href="../import.html">⇩ Import sheet</a>
+          <a href="../export.xlsx">📊 Export workbook</a>
+        </div>
+      </details>
+      <form method="post" action="../self-hosted.html" data-demo-action="/v2/prefs" class="no-print">
+  <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="next" value="/v2/holdings?cat=Corporate+Bond">
+  <input type="hidden" name="detail" value="1">
+  <button class="v2-pick" type="submit" title="Show codes, sources, ratios and the notes under each name">Details</button>
+</form>
+      <a class="avatar" href="../account.html" title="Account &amp; security">D</a>
+    </header>
+    <main class="v2-content v2-record">
+      <div class="demo-ribbon no-print" role="note">
+  <span class="demo-tag">Demo</span>
+  <span>A made-up family portfolio. Names, prices and index levels are simulated, rebuilt 27 Nov 2026. Read-only: changes are not saved.</span>
+  <a href="https://github.com/quantvero/portfolio-demo#self-hosting" rel="noopener">Get the self-hosted version →</a>
+</div>
+      
+        
+      
+      
+      
+<div class="v2-head">
+  
+<nav class="v2-crumb" aria-label="Breadcrumb"><a href="../v3/holdings.html" title="Back to the whole portfolio">←</a>
+  <a href="../v3/holdings.html">Family</a><span>/</span><span class="v2-tag soft">Corporate Bond</span></nav>
+
+<nav class="v2-tabs" aria-label="Dashboard">
+  <a href="performance__cat-Corporate-Bond.html" class="">Performance</a>
+  <a href="holdings__cat-Corporate-Bond.html" class="on">Holdings</a>
+  <a href="../v3/today.html" class="">Today</a>
+</nav>
+  <div class="v2-filters">
+    <label>View by</label>
+    <span class="v2-seg"><a href="../self-hosted.html" class="on">Asset class</a><a href="../self-hosted.html" class="">Category</a><a href="../self-hosted.html" class="">Portfolio</a><a href="../self-hosted.html" class="">Custodian</a><a href="../self-hosted.html" class="">Advisor</a></span>
+    <a class="btn sm no-print" href="advisors.html">Manage advisors</a>
+  </div>
+</div>
+
+<div class="v2-grid split">
+  <div class="v2-card">
+    <div class="v2-card-head"><div><h2>Portfolio allocation</h2><span class="sub">by asset class, current value · 26 Nov 2026</span></div>
+      <span class="v2-seg"><a href="../self-hosted.html" class="on">Current value</a><a href="../self-hosted.html" class="">Invested</a></span></div>
+    
+    <div class="v2-donut">
+      <div class="chart-box"><canvas data-chart="v2donut" data-src="alloc" aria-label="Portfolio allocation"></canvas></div>
+      <ul class="v2-legend"><li><span class="sw c0"></span><a href="#grp-1">Debt</a><span class="v">100.0%</span></li>
+        </ul>
+    </div>
+    
+  </div>
+  <div class="v2-grid c2">
+    <a class="v2-card v2-kpi" href="portfolio__cat-Corporate-Bond.html"><div class="label">Amount invested</div><div class="value sm">₹1.00 Cr</div><div class="meta">cost of the open holdings</div></a>
+    <a class="v2-card v2-kpi" href="portfolio__cat-Corporate-Bond.html"><div class="label">Current value</div><div class="value sm">₹1.23 Cr</div><div class="meta">1 holdings</div></a>
+    <a class="v2-card v2-kpi" href="performance__cat-Corporate-Bond.html"><div class="label">Unrealised gain</div><div class="value sm pos">₹22.75 L</div><div class="meta">value − cost</div></a>
+    <a class="v2-card v2-kpi" href="performance__cat-Corporate-Bond.html"><div class="label">Unrealised gain %</div><div class="value sm"><span class="pill pos">▲ 22.75%</span></div><div class="meta">on cost · XIRR 7.1%</div></a>
+  </div>
+</div>
+
+<div class="v2-card flush">
+  <div class="v2-card-head"><div><h2>Current holdings</h2><span class="sub">click a asset class to open its holdings</span></div>
+    <button class="btn sm no-print" type="button" data-expand-all="hold-table">Open all</button></div>
+  <div class="v2-table-wrap">
+    <table class="v2t" id="hold-table">
+      <thead><tr><th>Asset class</th><th class="num">Amount invested</th><th class="num">Unrealised gain</th><th class="num">Current value</th><th class="num">Holding</th></tr></thead>
+      
+      <tbody>
+        <tr class="grp" id="grp-1-row" data-expand="grp-1" tabindex="0" aria-expanded="false" aria-controls="grp-1">
+          <td><span class="caret" aria-hidden="true"></span>Debt<span class="sub">1 holding</span></td>
+          <td class="num">₹1,00,00,000</td><td class="num"><span class="pos">₹22,75,440</span><span class="gl pos">▲ 22.75%</span></td>
+          <td class="num"><strong>₹1,22,75,440</strong></td><td class="num">100.00%</td></tr>
+      </tbody>
+      <tbody id="grp-1" hidden>
+        
+        <tr class="member"><td><a class="name" href="../holdings/14.html">Narmada Corporate Bond Fund - Direct Plan - Growth</a><span class="sub">Varma Family Trust · CAMS · Arcadia Wealth</span></td>
+          <td class="num">₹1,00,00,000</td><td class="num"><span class="pos">₹22,75,440</span><span class="gl pos">▲ 22.75%</span></td>
+          <td class="num">₹1,22,75,440</td><td class="num">100.00%</td></tr>
+        
+      </tbody>
+      
+      <tfoot><tr><td>Total</td><td class="num">₹1,00,00,000</td><td class="num"><span class="pos">₹22,75,440</span><span class="gl pos">▲ 22.75%</span></td><td class="num">₹1,22,75,440</td><td class="num">100%</td></tr></tfoot>
+    </table>
+  </div>
+</div>
+
+    </main>
+  </div>
+</div>
+<script type="application/json" id="chart-data">{"alloc": {"labels": ["Debt"], "links": ["/v2/portfolio?cls=Debt"], "values": [12275440]}}</script>
+
+<script src="../static/chart.umd.min.js"></script>
+<script src="../static/demo.js"></script>
+<script src="../static/app.js"></script>
+<script src="../static/driver.js"></script>
+<script src="../static/tour.js"></script>
+</body>
+</html>

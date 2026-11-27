@@ -1,0 +1,298 @@
+
+<!doctype html>
+<html data-demo-static="1" data-demo-root=".." lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Alternates · Quantvero Portfolio</title>
+  <link rel="stylesheet" href="../static/app.css">
+  <link rel="stylesheet" href="../static/v2.css">
+  
+  <link rel="stylesheet" href="../static/v3_exec.css">
+  <link rel="stylesheet" href="../static/driver.css">
+  <link rel="stylesheet" href="../static/demo.css">
+  <link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
+</head>
+
+
+
+
+
+<body class="v2 v3 v3-light">
+<div class="v2-shell">
+  
+  <aside class="v2-side">
+    <a class="v2-brand" href="../v3/index.html" data-tour="brand"><span class="mark">Q</span>Quantvero Portfolio</a>
+    <nav class="v2-nav" aria-label="Primary">
+      <div class="v2-nav-label">Core desk</div>
+      <a href="../v3/index.html" data-tour="nav-overview" class=""><span class="ico">◔</span>Overview &amp; alpha</a>
+      <a href="portfolio.html" data-tour="nav-holdings" class=""><span class="ico">▦</span>Holdings explorer</a>
+
+      <div class="v2-nav-label">Intelligence</div>
+      <a href="exposure__view-stock.html" class=""><span class="ico">⌬</span>Risk &amp; look-through</a>
+      <div class="v2-subnav">
+        <a href="exposure__view-stock.html" class="">By stock &amp; sector</a>
+        <a href="../lookthrough.html" class="">Overlap &amp; managers</a>
+        <a href="../allocation.html" class="">Allocation &amp; IPS</a>
+        <a href="advisors.html" class="">Advisor scorecard</a>
+      </div>
+
+      <a href="reports.html" data-tour="nav-reports" class=""><span class="ico">▤</span>Tax &amp; reports</a>
+      <div class="v2-subnav">
+        <a href="../tax.html" class="">Tax harvesting</a>
+        <a href="reports/cg_summary.html">Capital gains</a>
+        <a href="reports/xirr.html">XIRR &amp; cashflows</a>
+        <a href="reports/income.html">Income &amp; dividends</a>
+        <a href="payouts.html" class="">Payouts</a>
+        <a href="../history.html" class="">Net worth history</a>
+        <a href="../redemptions.html" class="">Redemptions</a>
+        <a href="alternates.html" class="on">Alternates &amp; statements</a>
+      </div>
+
+      <div class="v2-nav-label">Back office</div>
+      <a href="../review.html" data-tour="nav-hygiene" class="">
+        <span class="ico">✓</span>Data hygiene
+        <span class="count" title="3 item(s) need your input">3</span>
+      </a>
+      <div class="v2-subnav">
+        <a href="../transactions.html" class="">Transactions</a>
+        <a href="../import.html" class="">Import &amp; reconcile</a>
+        <a href="../nps.html" class="">NPS Tier I</a>
+        <a href="../advisory-fee.html" class="">Advisory fee</a>
+        <a href="../due-dates.html" class="">Due dates</a>
+        <a href="../assist.html" class="">Assist</a>
+        <a href="../settings.html" data-tour="nav-settings" class="">Settings &amp; health</a>
+      </div>
+    </nav>
+    
+    
+    <div class="v2-ticker" data-ticker>
+      
+      <div class="tick" data-tick title="BSE Sensex: 26 Nov 2026">
+        <div><div class="name">BSE Sensex</div><span class="asof">26 Nov 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty 50 TRI: 26 Nov 2026">
+        <div><div class="name">Nifty 50 TRI</div><span class="asof">26 Nov 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty 500 TRI: 26 Nov 2026">
+        <div><div class="name">Nifty 500 TRI</div><span class="asof">26 Nov 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty Midcap 150 TRI: 26 Nov 2026">
+        <div><div class="name">Nifty Midcap 150 TRI</div><span class="asof">26 Nov 2026</span></div>
+        <span class="pill neg">▼ 0.84%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty Smallcap 250 TRI: 26 Nov 2026">
+        <div><div class="name">Nifty Smallcap 250 TRI</div><span class="asof">26 Nov 2026</span></div>
+        <span class="pill neg">▼ 1.82%</span>
+      </div>
+      
+      <div class="nav"><button type="button" data-tick-step="-1" aria-label="Previous index">‹</button><button type="button" data-tick-step="1" aria-label="Next index">›</button></div>
+    </div>
+    
+    <div class="v2-side-foot">
+      <span>Demo viewer</span>
+      <div>
+        <a href="../account.html">Account</a>
+      </div>
+    </div>
+  </aside>
+  <div class="v2-main">
+    <header class="v2-top">
+      <form class="search-box desk-search" method="get" action="portfolio.html" data-demo-action="/v2/portfolio" role="search" data-desk-search>
+        <label class="sr-only" for="desk-search-q">Search your book</label>
+        <input id="desk-search-q" type="search" name="q" value=""
+               placeholder="Search name, ISIN, code, entity…"
+               aria-label="Search holdings, ISINs, codes or entities"
+               aria-autocomplete="list" aria-controls="desk-search-results" aria-expanded="false"
+               autocomplete="off" spellcheck="false" data-desk-search-input>
+        <div id="desk-search-results" class="desk-search-results" role="listbox" hidden></div>
+        <kbd class="desk-search-hint" aria-hidden="true">/</kbd>
+      </form>
+      <button type="button" class="btn tour-header-btn no-print" data-tour-start title="Product walkthrough">Take the 60-second tour</button>
+      <div class="spacer"></div>
+      
+      <a class="hygiene-pill" href="../review.html" title="3 item(s) need your input">
+        <span>⚠ 3 need review</span>
+        <span class="go">→</span>
+      </a>
+      
+      
+      <a class="price-strip is-late" href="../settings.html#prices" title="Every day at 07:30 and 23:15 IST. 23:15: the day&#39;s mutual fund NAVs (AMFI publishes them by about 23:00) and NSE / BSE closing prices; 07:30: catches anything published late. Weekends and holidays keep the last price.">
+        <span class="dot-inline red"></span>NAV 26 Nov 2026 · next today 23:15</a>
+      
+      <form method="post" action="../self-hosted.html" data-demo-action="/v2/prefs" class="no-print">
+        <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="next" value="/v2/alternates">
+        <input type="hidden" name="privacy" value="1">
+        <button class="btn" type="submit" title="Hide rupee amounts for screen sharing">Hide ₹</button>
+      </form>
+      <details class="v2-pick no-print">
+        <summary class="btn primary">+ Add</summary>
+        <div class="menu wide">
+          <a href="../holdings/new.html">+ New holding</a>
+          <a href="../transactions.html#add">⇄ Record transaction / CSV</a>
+          <a href="../import.html">⇩ Import sheet</a>
+          <a href="../export.xlsx">📊 Export workbook</a>
+        </div>
+      </details>
+      <form method="post" action="../self-hosted.html" data-demo-action="/v2/prefs" class="no-print">
+  <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="next" value="/v2/alternates">
+  <input type="hidden" name="detail" value="1">
+  <button class="v2-pick" type="submit" title="Show codes, sources, ratios and the notes under each name">Details</button>
+</form>
+      <a class="avatar" href="../account.html" title="Account &amp; security">D</a>
+    </header>
+    <main class="v2-content v2-record">
+      <div class="demo-ribbon no-print" role="note">
+  <span class="demo-tag">Demo</span>
+  <span>A made-up family portfolio. Names, prices and index levels are simulated, rebuilt 27 Nov 2026. Read-only: changes are not saved.</span>
+  <a href="https://github.com/quantvero/portfolio-demo#self-hosting" rel="noopener">Get the self-hosted version →</a>
+</div>
+      
+        
+      
+      
+      
+<nav class="v2-crumb" aria-label="Breadcrumb"><a href="portfolio__t-pe.html" title="The portfolio grid's AIF / PMS / private tab">←</a>
+  <a href="portfolio__t-pe.html">Family</a><span>/</span><span class="v2-tag soft">Alternates</span></nav>
+<div class="v2-head"><div><h1>Alternates</h1>
+  <p>AIFs, PE, venture and private credit: what was committed, how much the fund has called, what is still to pay, the latest value from its statement and what it has paid out.
+    Their values are not public: upload each fund's statement every quarter, or type the latest value.</p></div></div>
+
+<div class="v2-grid c4">
+  <div class="v2-card v2-kpi"><div class="label">Committed</div><div class="value sm">₹2.50 Cr</div>
+    <div class="meta">3 funds</div></div>
+  <div class="v2-card v2-kpi"><div class="label">Called (paid in)</div><div class="value sm">₹2.00 Cr</div>
+    <div class="meta">80% of the commitment</div></div>
+  <div class="v2-card v2-kpi"><div class="label">Pending · still to pay</div><div class="value sm neg">₹50.00 L</div>
+    <div class="meta">future capital calls: keep this much liquid</div></div>
+  <div class="v2-card v2-kpi"><div class="label">Latest value</div><div class="value sm">₹2.23 Cr</div>
+    <div class="meta">paid out ₹24.00 L · TVPI 1.24x · XIRR 10.9%</div></div>
+</div>
+
+<div class="v2-card" id="statement">
+  <div class="v2-card-head"><div><h2>Upload a fund's statement</h2><span class="sub">fund SOA only (commitment, calls, NAV, payouts) — not broker contract notes or CAS; totals checked, saved only when you approve</span></div></div>
+  <div class="v2-filters pad">
+<form method="post" action="../self-hosted.html" data-demo-action="/alternates/statement" enctype="multipart/form-data"
+      class="inline-form" autocomplete="off"
+      data-upload-progress
+      data-upload-stages="Uploading PDF|Checking it is a fund SOA|Reading pages|Claude Opus / Ollama if needed|Checking totals|Preparing preview">
+  <input type="hidden" name="csrf_token" value="demo-readonly">
+  <select name="holding" aria-label="Which fund">
+    <option value="">Fund: found from the statement</option>
+    <option value="27">Aravalli Real Estate Fund · Category II AIF · Varma Ventures LLP</option><option value="25">Himalaya Credit Opportunities Fund · Category II AIF · Varma Family Trust</option><option value="26">Indus Long-Short Fund · Category III AIF · Aditi Varma</option>
+  </select>
+  <input type="file" name="file" accept=".pdf,application/pdf" required aria-label="The fund's statement (PDF)">
+  <input type="password" name="password" autocomplete="off" placeholder="PDF password (PAN, capitals)" aria-label="PDF password" class="w-auto" title="Often the investor's PAN in capitals. Leave blank only if the PDF is unlocked.">
+  <button class="btn primary" type="submit">Read the statement</button>
+</form>
+
+<div class="upload-progress" hidden data-upload-progress-ui role="status" aria-live="polite">
+  <div class="upload-progress-track"><div class="upload-progress-bar"></div></div>
+  <p class="upload-progress-label muted" data-upload-progress-label>Working…</p>
+</div>
+<p class="hint muted mt-sm">Upload the <strong>fund's statement of account</strong> (commitment, capital calls, NAV, payouts) — not a broker contract note, CAS, or random PDF. Locked? Password is usually the PAN in capitals. Known funds parse locally; other SOA layouts use Claude Opus → Ollama. Nothing is saved until you approve.</p></div>
+</div>
+
+<div class="v2-card flush">
+  <div class="v2-card-head"><h2>Funds</h2><span class="sub">value counts the whole commitment until 100% is called, then the latest value</span></div>
+  <div class="v2-table-wrap">
+    <table class="v2t">
+      <thead><tr><th>Fund</th><th class="num">Committed</th><th>Called</th><th class="num">Pending<span class="sub">to pay</span></th>
+        <th class="num">Latest value<span class="sub">as of</span></th><th class="num">Paid out<span class="sub">DPI</span></th>
+        <th class="num">Gain<span class="sub">TVPI</span></th><th class="num">XIRR</th><th class="no-print">Latest value</th></tr></thead>
+      <tbody>
+        <tr class="grp"><td>Private debt<span class="sub">1 fund</span></td>
+          <td class="num">₹1,00,00,000</td>
+          <td>₹70,00,000<span class="sub">70% called</span></td>
+          <td class="num">₹30,00,000</td>
+          <td class="num">₹69,51,861</td><td class="num">₹20,00,000</td>
+          
+          <td class="num">1.28x</td><td class="num pos">12.0%</td><td></td></tr>
+        
+        <tr><td><a class="name" href="../holdings/25.html">Himalaya Credit Opportunities Fund · Category II AIF</a>
+            <span class="sub">Varma Family Trust · Arcadia Wealth</span></td>
+          <td class="num">₹1,00,00,000</td>
+          <td><div class="inline-form" title="70% of ₹1.00 Cr called"><div class="bar green"><span data-w="70.0"></span></div><span class="muted">70%</span></div>
+            <span class="sub">₹70,00,000</span></td>
+          <td class="num neg">₹30,00,000</td>
+          <td class="num"><strong>₹69,51,861</strong><span class="sub">26 Nov 2026</span></td>
+          <td class="num">₹20,00,000<span class="sub">0.29x</span></td>
+          <td class="num"><span class="pos">₹19,51,861</span><span class="gl pos">▲ 27.88%</span><span class="sub">1.28x</span></td>
+          <td class="num pos">12.0%</td>
+          <td class="no-print">
+            <form method="post" action="../self-hosted.html" data-demo-action="/holdings/25/valuation" class="inline-form">
+              <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="back" value="alternates">
+              <input type="number" name="manual_value" step="0.01" min="0" required placeholder="₹ from the statement" aria-label="Latest value of Himalaya Credit Opportunities Fund · Category II AIF" class="w-auto">
+              <input type="date" name="as_of" value="2026-11-27" max="2026-11-27" required aria-label="Statement date for Himalaya Credit Opportunities Fund · Category II AIF" class="w-auto">
+              <button class="btn sm" type="submit">Save</button></form></td></tr>
+        
+      
+        <tr class="grp"><td>Private equity<span class="sub">2 funds</span></td>
+          <td class="num">₹1,50,00,000</td>
+          <td>₹1,30,00,000<span class="sub">87% called</span></td>
+          <td class="num">₹20,00,000</td>
+          <td class="num">₹1,53,70,203</td><td class="num">₹4,00,000</td>
+          
+          <td class="num">1.21x</td><td class="num pos">10.2%</td><td></td></tr>
+        
+        <tr><td><a class="name" href="../holdings/26.html">Indus Long-Short Fund · Category III AIF</a>
+            <span class="sub">Aditi Varma · Arcadia Wealth</span></td>
+          <td class="num">₹1,00,00,000</td>
+          <td><div class="inline-form" title="100% of ₹1.00 Cr called"><div class="bar green"><span data-w="100.0"></span></div><span class="muted">100%</span></div>
+            <span class="sub">₹1,00,00,000</span></td>
+          <td class="num ">fully paid</td>
+          <td class="num"><strong>₹1,20,70,042</strong><span class="sub">26 Nov 2026</span></td>
+          <td class="num">₹0<span class="sub">0.00x</span></td>
+          <td class="num"><span class="pos">₹20,70,042</span><span class="gl pos">▲ 20.70%</span><span class="sub">1.21x</span></td>
+          <td class="num pos">10.0%</td>
+          <td class="no-print">
+            <form method="post" action="../self-hosted.html" data-demo-action="/holdings/26/valuation" class="inline-form">
+              <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="back" value="alternates">
+              <input type="number" name="manual_value" step="0.01" min="0" required placeholder="₹ from the statement" aria-label="Latest value of Indus Long-Short Fund · Category III AIF" class="w-auto">
+              <input type="date" name="as_of" value="2026-11-27" max="2026-11-27" required aria-label="Statement date for Indus Long-Short Fund · Category III AIF" class="w-auto">
+              <button class="btn sm" type="submit">Save</button></form></td></tr>
+        
+        <tr><td><a class="name" href="../holdings/27.html">Aravalli Real Estate Fund · Category II AIF</a>
+            <span class="sub">Varma Ventures LLP · Self</span></td>
+          <td class="num">₹50,00,000</td>
+          <td><div class="inline-form" title="60% of ₹50.00 L called"><div class="bar green"><span data-w="60.0"></span></div><span class="muted">60%</span></div>
+            <span class="sub">₹30,00,000</span></td>
+          <td class="num neg">₹20,00,000</td>
+          <td class="num"><strong>₹33,00,161</strong><span class="sub">26 Nov 2026</span></td>
+          <td class="num">₹4,00,000<span class="sub">0.13x</span></td>
+          <td class="num"><span class="pos">₹7,00,161</span><span class="gl pos">▲ 23.34%</span><span class="sub">1.23x</span></td>
+          <td class="num pos">11.0%</td>
+          <td class="no-print">
+            <form method="post" action="../self-hosted.html" data-demo-action="/holdings/27/valuation" class="inline-form">
+              <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="back" value="alternates">
+              <input type="number" name="manual_value" step="0.01" min="0" required placeholder="₹ from the statement" aria-label="Latest value of Aravalli Real Estate Fund · Category II AIF" class="w-auto">
+              <input type="date" name="as_of" value="2026-11-27" max="2026-11-27" required aria-label="Statement date for Aravalli Real Estate Fund · Category II AIF" class="w-auto">
+              <button class="btn sm" type="submit">Save</button></form></td></tr>
+        
+      </tbody>
+      <tfoot class="pt-foot"><tr><td>Total</td><td class="num">₹2,50,00,000</td><td>₹2,00,00,000</td><td class="num">₹50,00,000</td>
+        <td class="num">₹2,23,22,063</td><td class="num">₹24,00,000</td><td class="num">1.24x</td><td class="num">10.9%</td><td></td></tr></tfoot>
+    </table>
+  </div>
+</div>
+
+    </main>
+  </div>
+</div>
+
+
+<script src="../static/chart.umd.min.js"></script>
+<script src="../static/demo.js"></script>
+<script src="../static/app.js"></script>
+<script src="../static/driver.js"></script>
+<script src="../static/tour.js"></script>
+</body>
+</html>

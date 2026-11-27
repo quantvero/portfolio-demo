@@ -1,0 +1,683 @@
+
+<!doctype html>
+<html data-demo-static="1" data-demo-root="../.." lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Unrealised capital gains · Quantvero Portfolio</title>
+  <link rel="stylesheet" href="../../static/app.css">
+  <link rel="stylesheet" href="../../static/v2.css">
+  
+  <link rel="stylesheet" href="../../static/v3_exec.css">
+  <link rel="stylesheet" href="../../static/driver.css">
+  <link rel="stylesheet" href="../../static/demo.css">
+  <link rel="icon" href="../../static/favicon.svg" type="image/svg+xml">
+</head>
+
+
+
+
+
+<body class="v2 v3 v3-light">
+<div class="v2-shell">
+  
+  <aside class="v2-side">
+    <a class="v2-brand" href="../../v3/index.html" data-tour="brand"><span class="mark">Q</span>Quantvero Portfolio</a>
+    <nav class="v2-nav" aria-label="Primary">
+      <div class="v2-nav-label">Core desk</div>
+      <a href="../../v3/index.html" data-tour="nav-overview" class=""><span class="ico">◔</span>Overview &amp; alpha</a>
+      <a href="../portfolio.html" data-tour="nav-holdings" class=""><span class="ico">▦</span>Holdings explorer</a>
+
+      <div class="v2-nav-label">Intelligence</div>
+      <a href="../exposure__view-stock.html" class=""><span class="ico">⌬</span>Risk &amp; look-through</a>
+      <div class="v2-subnav">
+        <a href="../exposure__view-stock.html" class="">By stock &amp; sector</a>
+        <a href="../../lookthrough.html" class="">Overlap &amp; managers</a>
+        <a href="../../allocation.html" class="">Allocation &amp; IPS</a>
+        <a href="../advisors.html" class="">Advisor scorecard</a>
+      </div>
+
+      <a href="../reports.html" data-tour="nav-reports" class="on"><span class="ico">▤</span>Tax &amp; reports</a>
+      <div class="v2-subnav">
+        <a href="../../tax.html" class="">Tax harvesting</a>
+        <a href="cg_summary.html">Capital gains</a>
+        <a href="xirr.html">XIRR &amp; cashflows</a>
+        <a href="income.html">Income &amp; dividends</a>
+        <a href="../payouts.html" class="">Payouts</a>
+        <a href="../../history.html" class="">Net worth history</a>
+        <a href="../../redemptions.html" class="">Redemptions</a>
+        <a href="../alternates.html" class="">Alternates &amp; statements</a>
+      </div>
+
+      <div class="v2-nav-label">Back office</div>
+      <a href="../../review.html" data-tour="nav-hygiene" class="">
+        <span class="ico">✓</span>Data hygiene
+        <span class="count" title="3 item(s) need your input">3</span>
+      </a>
+      <div class="v2-subnav">
+        <a href="../../transactions.html" class="">Transactions</a>
+        <a href="../../import.html" class="">Import &amp; reconcile</a>
+        <a href="../../nps.html" class="">NPS Tier I</a>
+        <a href="../../advisory-fee.html" class="">Advisory fee</a>
+        <a href="../../due-dates.html" class="">Due dates</a>
+        <a href="../../assist.html" class="">Assist</a>
+        <a href="../../settings.html" data-tour="nav-settings" class="">Settings &amp; health</a>
+      </div>
+    </nav>
+    
+    
+    <div class="v2-ticker" data-ticker>
+      
+      <div class="tick" data-tick title="BSE Sensex: 26 Nov 2026">
+        <div><div class="name">BSE Sensex</div><span class="asof">26 Nov 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty 50 TRI: 26 Nov 2026">
+        <div><div class="name">Nifty 50 TRI</div><span class="asof">26 Nov 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty 500 TRI: 26 Nov 2026">
+        <div><div class="name">Nifty 500 TRI</div><span class="asof">26 Nov 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty Midcap 150 TRI: 26 Nov 2026">
+        <div><div class="name">Nifty Midcap 150 TRI</div><span class="asof">26 Nov 2026</span></div>
+        <span class="pill neg">▼ 0.84%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty Smallcap 250 TRI: 26 Nov 2026">
+        <div><div class="name">Nifty Smallcap 250 TRI</div><span class="asof">26 Nov 2026</span></div>
+        <span class="pill neg">▼ 1.82%</span>
+      </div>
+      
+      <div class="nav"><button type="button" data-tick-step="-1" aria-label="Previous index">‹</button><button type="button" data-tick-step="1" aria-label="Next index">›</button></div>
+    </div>
+    
+    <div class="v2-side-foot">
+      <span>Demo viewer</span>
+      <div>
+        <a href="../../account.html">Account</a>
+      </div>
+    </div>
+  </aside>
+  <div class="v2-main">
+    <header class="v2-top">
+      <form class="search-box desk-search" method="get" action="../portfolio.html" data-demo-action="/v2/portfolio" role="search" data-desk-search>
+        <label class="sr-only" for="desk-search-q">Search your book</label>
+        <input id="desk-search-q" type="search" name="q" value=""
+               placeholder="Search name, ISIN, code, entity…"
+               aria-label="Search holdings, ISINs, codes or entities"
+               aria-autocomplete="list" aria-controls="desk-search-results" aria-expanded="false"
+               autocomplete="off" spellcheck="false" data-desk-search-input>
+        <div id="desk-search-results" class="desk-search-results" role="listbox" hidden></div>
+        <kbd class="desk-search-hint" aria-hidden="true">/</kbd>
+      </form>
+      <button type="button" class="btn tour-header-btn no-print" data-tour-start title="Product walkthrough">Take the 60-second tour</button>
+      <div class="spacer"></div>
+      
+      <a class="hygiene-pill" href="../../review.html" title="3 item(s) need your input">
+        <span>⚠ 3 need review</span>
+        <span class="go">→</span>
+      </a>
+      
+      
+      <a class="price-strip is-late" href="../../settings.html#prices" title="Every day at 07:30 and 23:15 IST. 23:15: the day&#39;s mutual fund NAVs (AMFI publishes them by about 23:00) and NSE / BSE closing prices; 07:30: catches anything published late. Weekends and holidays keep the last price.">
+        <span class="dot-inline red"></span>NAV 26 Nov 2026 · next today 23:15</a>
+      
+      <form method="post" action="../../self-hosted.html" data-demo-action="/v2/prefs" class="no-print">
+        <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="next" value="/v2/reports/unrealised">
+        <input type="hidden" name="privacy" value="1">
+        <button class="btn" type="submit" title="Hide rupee amounts for screen sharing">Hide ₹</button>
+      </form>
+      <details class="v2-pick no-print">
+        <summary class="btn primary">+ Add</summary>
+        <div class="menu wide">
+          <a href="../../holdings/new.html">+ New holding</a>
+          <a href="../../transactions.html#add">⇄ Record transaction / CSV</a>
+          <a href="../../import.html">⇩ Import sheet</a>
+          <a href="../../export.xlsx">📊 Export workbook</a>
+        </div>
+      </details>
+      <form method="post" action="../../self-hosted.html" data-demo-action="/v2/prefs" class="no-print">
+  <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="next" value="/v2/reports/unrealised">
+  <input type="hidden" name="detail" value="1">
+  <button class="v2-pick" type="submit" title="Show codes, sources, ratios and the notes under each name">Details</button>
+</form>
+      <a class="avatar" href="../../account.html" title="Account &amp; security">D</a>
+    </header>
+    <main class="v2-content v2-record">
+      <div class="demo-ribbon no-print" role="note">
+  <span class="demo-tag">Demo</span>
+  <span>A made-up family portfolio. Names, prices and index levels are simulated, rebuilt 27 Nov 2026. Read-only: changes are not saved.</span>
+  <a href="https://github.com/quantvero/portfolio-demo#self-hosting" rel="noopener">Get the self-hosted version →</a>
+</div>
+      
+        
+      
+      
+      
+<nav class="v2-crumb no-print" aria-label="Breadcrumb"><a href="../reports.html" title="All reports">←</a>
+  <a href="../reports.html">Reports</a><span>/</span><span class="v2-tag soft">Capital gains</span></nav>
+<div class="v2-head">
+  <div><h1>Unrealised capital gains</h1><p>Family · Open lots as on 27 Nov 2026</p></div>
+  <form method="get" class="v2-filters no-print">
+    
+    
+    <button class="btn sm" type="button" data-print title="Print, or save as PDF from the print dialog">Print / PDF</button>
+    <a class="btn sm primary" href="unrealised.xlsx">Excel</a>
+  </form>
+</div>
+
+
+<div class="v2-card flush report-sec">
+  <div class="v2-card-head"><div><h2>Short term</h2><span class="sub">67 rows</span></div></div>
+  <div class="v2-table-wrap">
+    <table class="v2t report">
+      <thead><tr><th class="">Holding</th><th class="">Portfolio</th><th class="">Tax type</th><th class="">Bought</th><th class="num">Units</th><th class="num">Cost</th><th class="num">Value</th><th class="num">Notional gain</th><th class="">Long term from</th></tr></thead>
+      <tbody>
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">23 Dec 2025</td><td class="num">1,061.874</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,08,316</span></td><td class="num"><span class="">₹8,316</span></td><td class="nowrap">23 Dec 2026</td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">22 Jan 2026</td><td class="num">1,079.266</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,10,090</span></td><td class="num"><span class="">₹10,090</span></td><td class="nowrap">22 Jan 2027</td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">20 Feb 2026</td><td class="num">1,025.191</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,04,574</span></td><td class="num"><span class="">₹4,574</span></td><td class="nowrap">20 Feb 2027</td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">24 Mar 2026</td><td class="num">1,007.249</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,02,744</span></td><td class="num"><span class="">₹2,744</span></td><td class="nowrap">24 Mar 2027</td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">23 Apr 2026</td><td class="num">970.067</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹98,951</span></td><td class="num"><span class="neg">−₹1,049</span></td><td class="nowrap">23 Apr 2027</td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">22 May 2026</td><td class="num">954.077</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹97,320</span></td><td class="num"><span class="neg">−₹2,680</span></td><td class="nowrap">22 May 2027</td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">23 Jun 2026</td><td class="num">894.571</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹91,250</span></td><td class="num"><span class="neg">−₹8,750</span></td><td class="nowrap">23 Jun 2027</td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">24 Jul 2026</td><td class="num">917.527</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹93,592</span></td><td class="num"><span class="neg">−₹6,408</span></td><td class="nowrap">24 Jul 2027</td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">21 Aug 2026</td><td class="num">941.187</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹96,006</span></td><td class="num"><span class="neg">−₹3,994</span></td><td class="nowrap">21 Aug 2027</td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">22 Sep 2026</td><td class="num">920.058</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹93,850</span></td><td class="num"><span class="neg">−₹6,150</span></td><td class="nowrap">22 Sep 2027</td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">23 Oct 2026</td><td class="num">1,005.822</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,02,599</span></td><td class="num"><span class="">₹2,599</span></td><td class="nowrap">23 Oct 2027</td></tr>
+      
+        <tr><td class="">Aravalli Real Estate Fund · Category II AIF</td><td class="">Varma Ventures LLP</td><td class="">Unlisted / alternate / property</td><td class="nowrap">03 Sep 2025</td><td class="num">1,000,000.000</td><td class="num"><span class="">₹10,00,000</span></td><td class="num"><span class="">₹11,00,054</span></td><td class="num"><span class="">₹1,00,054</span></td><td class="nowrap">03 Sep 2027</td></tr>
+      
+        <tr><td class="">Chambal Gilt Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Debt MF bought after 1-Apr-2023 (Sec 50AA)</td><td class="nowrap">28 Oct 2024</td><td class="num">46,614.179</td><td class="num"><span class="">₹40,00,000</span></td><td class="num"><span class="">₹46,63,231</span></td><td class="num"><span class="">₹6,63,231</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Coastal Infra Finance 7.00% Tax-free Bond 2031</td><td class="">Varma Family Trust</td><td class="">Deposit / bond held to maturity (interest at slab)</td><td class="nowrap">05 May 2023</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹25,00,000</span></td><td class="num"><span class="">₹31,81,880</span></td><td class="num"><span class="">₹6,81,880</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Fixed Deposit 7.25% 3Y · Malabar Co-operative Bank</td><td class="">Rohan Varma</td><td class="">Deposit / bond held to maturity (interest at slab)</td><td class="nowrap">19 Aug 2024</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹50,00,000</span></td><td class="num"><span class="">₹58,61,993</span></td><td class="num"><span class="">₹8,61,993</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Ganga ELSS Tax Saver Fund - Direct Plan - Growth</td><td class="">Rohan Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">01 Jan 2026</td><td class="num">765.672</td><td class="num"><span class="">₹1,50,000</span></td><td class="num"><span class="">₹1,60,918</span></td><td class="num"><span class="">₹10,918</span></td><td class="nowrap">01 Jan 2027</td></tr>
+      
+        <tr><td class="">Ganga Liquid Fund - Direct Plan - Growth</td><td class="">Varma Ventures LLP</td><td class="">Cash</td><td class="nowrap">23 Oct 2025</td><td class="num">1,855.409</td><td class="num"><span class="">₹80,00,000</span></td><td class="num"><span class="">₹86,05,749</span></td><td class="num"><span class="">₹6,05,749</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Himalaya Credit Opportunities Fund · Category II AIF</td><td class="">Varma Family Trust</td><td class="">Unlisted / alternate / property</td><td class="nowrap">12 Nov 2025</td><td class="num">1,000,000.000</td><td class="num"><span class="">₹10,00,000</span></td><td class="num"><span class="">₹9,93,123</span></td><td class="num"><span class="neg">−₹6,877</span></td><td class="nowrap">12 Nov 2027</td></tr>
+      
+        <tr><td class="">Indus Long-Short Fund · Category III AIF</td><td class="">Aditi Varma</td><td class="">Unlisted / alternate / property</td><td class="nowrap">06 Dec 2024</td><td class="num">10,000,000.000</td><td class="num"><span class="">₹1,00,00,000</span></td><td class="num"><span class="">₹1,20,70,042</span></td><td class="num"><span class="">₹20,70,042</span></td><td class="nowrap">06 Dec 2026</td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">09 Dec 2025</td><td class="num">311.049</td><td class="num"><span class="">₹50,000</span></td><td class="num"><span class="">₹53,718</span></td><td class="num"><span class="">₹3,718</span></td><td class="nowrap">09 Dec 2026</td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">09 Jan 2026</td><td class="num">312.251</td><td class="num"><span class="">₹50,000</span></td><td class="num"><span class="">₹53,925</span></td><td class="num"><span class="">₹3,925</span></td><td class="nowrap">09 Jan 2027</td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">06 Feb 2026</td><td class="num">313.355</td><td class="num"><span class="">₹50,000</span></td><td class="num"><span class="">₹54,116</span></td><td class="num"><span class="">₹4,116</span></td><td class="nowrap">06 Feb 2027</td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">11 Mar 2026</td><td class="num">292.798</td><td class="num"><span class="">₹50,000</span></td><td class="num"><span class="">₹50,566</span></td><td class="num"><span class="">₹566</span></td><td class="nowrap">11 Mar 2027</td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">10 Apr 2026</td><td class="num">320.437</td><td class="num"><span class="">₹50,000</span></td><td class="num"><span class="">₹55,339</span></td><td class="num"><span class="">₹5,339</span></td><td class="nowrap">10 Apr 2027</td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">11 May 2026</td><td class="num">310.552</td><td class="num"><span class="">₹50,000</span></td><td class="num"><span class="">₹53,632</span></td><td class="num"><span class="">₹3,632</span></td><td class="nowrap">11 May 2027</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">27 Nov 2024</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap">27 Nov 2026</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">27 Dec 2024</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap">27 Dec 2026</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">27 Jan 2025</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap">27 Jan 2027</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">27 Feb 2025</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap">27 Feb 2027</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">28 Mar 2025</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap">28 Mar 2027</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">29 Apr 2025</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap">29 Apr 2027</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">29 May 2025</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap">29 May 2027</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">27 Jun 2025</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap">27 Jun 2027</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">29 Jul 2025</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap">29 Jul 2027</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">28 Aug 2025</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap">28 Aug 2027</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">26 Sep 2025</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap">26 Sep 2027</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">28 Oct 2025</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap">28 Oct 2027</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">28 Nov 2025</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap">28 Nov 2027</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">26 Dec 2025</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap">26 Dec 2027</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">28 Jan 2026</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap">28 Jan 2028</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">27 Feb 2026</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap">27 Feb 2028</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">27 Mar 2026</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap">27 Mar 2028</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">29 Apr 2026</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap">29 Apr 2028</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">29 May 2026</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap">29 May 2028</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">29 Jun 2026</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap">29 Jun 2028</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">29 Jul 2026</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap">29 Jul 2028</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">28 Aug 2026</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap">28 Aug 2028</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">28 Sep 2026</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap">28 Sep 2028</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">28 Oct 2026</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap">28 Oct 2028</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">28 Nov 2025</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap">28 Nov 2026</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">26 Dec 2025</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap">26 Dec 2026</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">28 Jan 2026</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap">28 Jan 2027</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">27 Feb 2026</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap">27 Feb 2027</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">27 Mar 2026</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap">27 Mar 2027</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">29 Apr 2026</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap">29 Apr 2027</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">29 May 2026</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap">29 May 2027</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">29 Jun 2026</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap">29 Jun 2027</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">29 Jul 2026</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap">29 Jul 2027</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">28 Aug 2026</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap">28 Aug 2027</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">28 Sep 2026</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap">28 Sep 2027</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">28 Oct 2026</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap">28 Oct 2027</td></tr>
+      
+        <tr><td class="">Narmada Corporate Bond Fund - Direct Plan - Growth</td><td class="">Varma Family Trust</td><td class="">Debt MF bought after 1-Apr-2023 (Sec 50AA)</td><td class="nowrap">28 Nov 2023</td><td class="num">271,076.172</td><td class="num"><span class="">₹1,00,00,000</span></td><td class="num"><span class="">₹1,22,75,440</span></td><td class="num"><span class="">₹22,75,440</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Public Provident Fund account</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">27 Nov 2024</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹1,50,000</span></td><td class="num"><span class="">₹1,92,000</span></td><td class="num"><span class="">₹42,000</span></td><td class="nowrap">27 Nov 2026</td></tr>
+      
+        <tr><td class="">Public Provident Fund account</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">27 Nov 2025</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹1,50,000</span></td><td class="num"><span class="">₹1,92,000</span></td><td class="num"><span class="">₹42,000</span></td><td class="nowrap">27 Nov 2027</td></tr>
+      
+        <tr><td class="">Savings account · Sahyadri Bank</td><td class="">Aditi Varma</td><td class="">Cash</td><td class="nowrap">11 May 2026</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,00,000</span></td><td class="num"><span class="">₹12,19,581</span></td><td class="num"><span class="">₹19,581</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Sukanya Samriddhi account</td><td class="">Kiara Varma</td><td class="">Debt</td><td class="nowrap">06 Dec 2024</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹1,50,000</span></td><td class="num"><span class="">₹1,82,983</span></td><td class="num"><span class="">₹32,983</span></td><td class="nowrap">06 Dec 2026</td></tr>
+      
+        <tr><td class="">Sukanya Samriddhi account</td><td class="">Kiara Varma</td><td class="">Debt</td><td class="nowrap">05 Dec 2025</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹1,50,000</span></td><td class="num"><span class="">₹1,82,983</span></td><td class="num"><span class="">₹32,983</span></td><td class="nowrap">05 Dec 2027</td></tr>
+      </tbody>
+      <tfoot><tr><td class="">Total short term</td><td class=""></td><td class=""></td><td class=""></td><td class="num"></td><td class="num"><span class="">₹4,51,20,000</span></td><td class="num"><span class="">₹5,26,51,465</span></td><td class="num"><span class="">₹75,31,465</span></td><td class=""></td></tr></tfoot>
+    </table>
+  </div>
+</div>
+
+<div class="v2-card flush report-sec">
+  <div class="v2-card-head"><div><h2>Long term</h2><span class="sub">169 rows</span></div></div>
+  <div class="v2-table-wrap">
+    <table class="v2t report">
+      <thead><tr><th class="">Holding</th><th class="">Portfolio</th><th class="">Tax type</th><th class="">Bought</th><th class="num">Units</th><th class="num">Cost</th><th class="num">Value</th><th class="num">Notional gain</th><th class="">Long term from</th></tr></thead>
+      <tbody>
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">23 Nov 2021</td><td class="num">117,886.438</td><td class="num"><span class="">₹50,00,000</span></td><td class="num"><span class="">₹1,20,24,971</span></td><td class="num"><span class="">₹70,24,971</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">23 Nov 2023</td><td class="num">1,448.262</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,47,729</span></td><td class="num"><span class="">₹47,729</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">22 Dec 2023</td><td class="num">1,544.518</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,57,548</span></td><td class="num"><span class="">₹57,548</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">22 Jan 2024</td><td class="num">1,469.585</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,49,905</span></td><td class="num"><span class="">₹49,905</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">22 Feb 2024</td><td class="num">1,352.340</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,37,945</span></td><td class="num"><span class="">₹37,945</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">22 Mar 2024</td><td class="num">1,224.920</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,24,948</span></td><td class="num"><span class="">₹24,948</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">23 Apr 2024</td><td class="num">1,154.698</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,17,785</span></td><td class="num"><span class="">₹17,785</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">23 May 2024</td><td class="num">1,163.747</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,18,708</span></td><td class="num"><span class="">₹18,708</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">21 Jun 2024</td><td class="num">1,138.956</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,16,179</span></td><td class="num"><span class="">₹16,179</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">23 Jul 2024</td><td class="num">1,140.944</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,16,382</span></td><td class="num"><span class="">₹16,382</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">22 Aug 2024</td><td class="num">1,164.831</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,18,818</span></td><td class="num"><span class="">₹18,818</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">20 Sep 2024</td><td class="num">1,168.055</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,19,147</span></td><td class="num"><span class="">₹19,147</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">22 Oct 2024</td><td class="num">1,218.956</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,24,339</span></td><td class="num"><span class="">₹24,339</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">22 Nov 2024</td><td class="num">1,226.506</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,25,109</span></td><td class="num"><span class="">₹25,109</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">20 Dec 2024</td><td class="num">1,218.548</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,24,298</span></td><td class="num"><span class="">₹24,298</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">22 Jan 2025</td><td class="num">1,194.763</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,21,871</span></td><td class="num"><span class="">₹21,871</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">21 Feb 2025</td><td class="num">1,156.932</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,18,013</span></td><td class="num"><span class="">₹18,013</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">24 Mar 2025</td><td class="num">1,145.033</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,16,799</span></td><td class="num"><span class="">₹16,799</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">23 Apr 2025</td><td class="num">1,113.546</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,13,587</span></td><td class="num"><span class="">₹13,587</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">23 May 2025</td><td class="num">1,151.356</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,17,444</span></td><td class="num"><span class="">₹17,444</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">23 Jun 2025</td><td class="num">1,158.863</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,18,209</span></td><td class="num"><span class="">₹18,209</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">23 Jul 2025</td><td class="num">1,080.979</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,10,265</span></td><td class="num"><span class="">₹10,265</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">22 Aug 2025</td><td class="num">1,131.519</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,15,420</span></td><td class="num"><span class="">₹15,420</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">22 Sep 2025</td><td class="num">1,090.172</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,11,203</span></td><td class="num"><span class="">₹11,203</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">23 Oct 2025</td><td class="num">1,081.113</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,10,279</span></td><td class="num"><span class="">₹10,279</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">21 Nov 2025</td><td class="num">1,112.628</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,13,493</span></td><td class="num"><span class="">₹13,493</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Aravalli Real Estate Fund · Category II AIF</td><td class="">Varma Ventures LLP</td><td class="">Unlisted / alternate / property</td><td class="nowrap">10 Jun 2024</td><td class="num">2,000,000.000</td><td class="num"><span class="">₹20,00,000</span></td><td class="num"><span class="">₹22,00,107</span></td><td class="num"><span class="">₹2,00,107</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Atlas World Equity ETF (US listed)</td><td class="">Rohan Varma</td><td class="">International fund / FoF</td><td class="nowrap">29 Aug 2024</td><td class="num">356.971</td><td class="num"><span class="">₹30,00,000</span></td><td class="num"><span class="">₹38,34,947</span></td><td class="num"><span class="">₹8,34,947</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Brahmaputra Consumer Ltd</td><td class="">Rohan Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">01 Apr 2022</td><td class="num">1,063.220</td><td class="num"><span class="">₹10,00,000</span></td><td class="num"><span class="">₹35,60,836</span></td><td class="num"><span class="">₹25,60,836</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Coastal Office REIT</td><td class="">Varma Family Trust</td><td class="">Listed business trust (InvIT / REIT)</td><td class="nowrap">15 Aug 2023</td><td class="num">5,158.294</td><td class="num"><span class="">₹20,00,000</span></td><td class="num"><span class="">₹26,02,361</span></td><td class="num"><span class="">₹6,02,361</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Coromandel Motors Ltd</td><td class="">Varma Ventures LLP</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">10 Jun 2024</td><td class="num">2,170.169</td><td class="num"><span class="">₹18,00,000</span></td><td class="num"><span class="">₹19,84,858</span></td><td class="num"><span class="">₹1,84,858</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Deccan Infotech Ltd</td><td class="">Rohan Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">05 May 2023</td><td class="num">534.394</td><td class="num"><span class="">₹15,00,000</span></td><td class="num"><span class="">₹22,20,124</span></td><td class="num"><span class="">₹7,20,124</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Ganga ELSS Tax Saver Fund - Direct Plan - Growth</td><td class="">Rohan Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">31 Dec 2021</td><td class="num">1,515.501</td><td class="num"><span class="">₹1,50,000</span></td><td class="num"><span class="">₹3,18,507</span></td><td class="num"><span class="">₹1,68,507</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Ganga ELSS Tax Saver Fund - Direct Plan - Growth</td><td class="">Rohan Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">02 Jan 2023</td><td class="num">1,210.795</td><td class="num"><span class="">₹1,50,000</span></td><td class="num"><span class="">₹2,54,468</span></td><td class="num"><span class="">₹1,04,468</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Ganga ELSS Tax Saver Fund - Direct Plan - Growth</td><td class="">Rohan Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">02 Jan 2024</td><td class="num">1,049.682</td><td class="num"><span class="">₹1,50,000</span></td><td class="num"><span class="">₹2,20,608</span></td><td class="num"><span class="">₹70,608</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Ganga ELSS Tax Saver Fund - Direct Plan - Growth</td><td class="">Rohan Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">01 Jan 2025</td><td class="num">860.468</td><td class="num"><span class="">₹1,50,000</span></td><td class="num"><span class="">₹1,80,841</span></td><td class="num"><span class="">₹30,841</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Godavari Multi Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">27 Nov 2024</td><td class="num">69,020.462</td><td class="num"><span class="">₹35,00,000</span></td><td class="num"><span class="">₹36,39,794</span></td><td class="num"><span class="">₹1,39,794</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Golden Quadrilateral Highways InvIT</td><td class="">Varma HUF</td><td class="">Listed business trust (InvIT / REIT)</td><td class="nowrap">22 Mar 2024</td><td class="num">12,659.040</td><td class="num"><span class="">₹15,00,000</span></td><td class="num"><span class="">₹16,47,760</span></td><td class="num"><span class="">₹1,47,760</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Himalaya Credit Opportunities Fund · Category II AIF</td><td class="">Varma Family Trust</td><td class="">Unlisted / alternate / property</td><td class="nowrap">23 Nov 2023</td><td class="num">3,000,000.000</td><td class="num"><span class="">₹30,00,000</span></td><td class="num"><span class="">₹29,79,369</span></td><td class="num"><span class="neg">−₹20,631</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Himalaya Credit Opportunities Fund · Category II AIF</td><td class="">Varma Family Trust</td><td class="">Unlisted / alternate / property</td><td class="nowrap">28 Oct 2024</td><td class="num">3,000,000.000</td><td class="num"><span class="">₹30,00,000</span></td><td class="num"><span class="">₹29,79,369</span></td><td class="num"><span class="neg">−₹20,631</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Indus Valley Power Ltd</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">01 Mar 2024</td><td class="num">1,435.589</td><td class="num"><span class="">₹7,86,844</span></td><td class="num"><span class="">₹13,99,618</span></td><td class="num"><span class="">₹6,12,774</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Indus Valley Power Ltd</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">23 Oct 2025</td><td class="num">825.807</td><td class="num"><span class="">₹8,00,000</span></td><td class="num"><span class="">₹8,05,115</span></td><td class="num"><span class="">₹5,115</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Kaveri Nifty 50 Index Fund - Direct Plan - Growth</td><td class="">Varma Family Trust</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">23 Nov 2021</td><td class="num">84,355.796</td><td class="num"><span class="">₹1,00,00,000</span></td><td class="num"><span class="">₹2,02,94,495</span></td><td class="num"><span class="">₹1,02,94,495</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Kaveri Nifty Next 50 Index Fund - Direct Plan - Growth</td><td class="">Kiara Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">27 Nov 2024</td><td class="num">25,991.106</td><td class="num"><span class="">₹10,00,000</span></td><td class="num"><span class="">₹11,63,921</span></td><td class="num"><span class="">₹1,63,921</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">28 Nov 2023</td><td class="num">33,842.465</td><td class="num"><span class="">₹40,00,000</span></td><td class="num"><span class="">₹58,44,550</span></td><td class="num"><span class="">₹18,44,550</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">10 Jun 2024</td><td class="num">330.516</td><td class="num"><span class="">₹50,000</span></td><td class="num"><span class="">₹57,080</span></td><td class="num"><span class="">₹7,080</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">10 Jul 2024</td><td class="num">319.478</td><td class="num"><span class="">₹50,000</span></td><td class="num"><span class="">₹55,174</span></td><td class="num"><span class="">₹5,174</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">09 Aug 2024</td><td class="num">327.973</td><td class="num"><span class="">₹50,000</span></td><td class="num"><span class="">₹56,640</span></td><td class="num"><span class="">₹6,640</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">09 Sep 2024</td><td class="num">311.628</td><td class="num"><span class="">₹50,000</span></td><td class="num"><span class="">₹53,818</span></td><td class="num"><span class="">₹3,818</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">09 Oct 2024</td><td class="num">320.154</td><td class="num"><span class="">₹50,000</span></td><td class="num"><span class="">₹55,290</span></td><td class="num"><span class="">₹5,290</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">08 Nov 2024</td><td class="num">340.141</td><td class="num"><span class="">₹50,000</span></td><td class="num"><span class="">₹58,742</span></td><td class="num"><span class="">₹8,742</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">09 Dec 2024</td><td class="num">324.713</td><td class="num"><span class="">₹50,000</span></td><td class="num"><span class="">₹56,077</span></td><td class="num"><span class="">₹6,077</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">09 Jan 2025</td><td class="num">328.716</td><td class="num"><span class="">₹50,000</span></td><td class="num"><span class="">₹56,769</span></td><td class="num"><span class="">₹6,769</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">07 Feb 2025</td><td class="num">317.546</td><td class="num"><span class="">₹50,000</span></td><td class="num"><span class="">₹54,840</span></td><td class="num"><span class="">₹4,840</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">10 Mar 2025</td><td class="num">317.827</td><td class="num"><span class="">₹50,000</span></td><td class="num"><span class="">₹54,888</span></td><td class="num"><span class="">₹4,888</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">10 Apr 2025</td><td class="num">317.968</td><td class="num"><span class="">₹50,000</span></td><td class="num"><span class="">₹54,913</span></td><td class="num"><span class="">₹4,913</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">09 May 2025</td><td class="num">311.899</td><td class="num"><span class="">₹50,000</span></td><td class="num"><span class="">₹53,865</span></td><td class="num"><span class="">₹3,865</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">10 Jun 2025</td><td class="num">310.200</td><td class="num"><span class="">₹50,000</span></td><td class="num"><span class="">₹53,571</span></td><td class="num"><span class="">₹3,571</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">10 Jul 2025</td><td class="num">303.215</td><td class="num"><span class="">₹50,000</span></td><td class="num"><span class="">₹52,365</span></td><td class="num"><span class="">₹2,365</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">08 Aug 2025</td><td class="num">287.298</td><td class="num"><span class="">₹50,000</span></td><td class="num"><span class="">₹49,616</span></td><td class="num"><span class="neg">−₹384</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">09 Sep 2025</td><td class="num">295.955</td><td class="num"><span class="">₹50,000</span></td><td class="num"><span class="">₹51,111</span></td><td class="num"><span class="">₹1,111</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">10 Oct 2025</td><td class="num">297.940</td><td class="num"><span class="">₹50,000</span></td><td class="num"><span class="">₹51,454</span></td><td class="num"><span class="">₹1,454</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">07 Nov 2025</td><td class="num">310.401</td><td class="num"><span class="">₹50,000</span></td><td class="num"><span class="">₹53,606</span></td><td class="num"><span class="">₹3,606</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Konkan Gold ETF</td><td class="">Varma HUF</td><td class="">Listed gold / silver (ETF, SGB)</td><td class="nowrap">01 Jun 2022</td><td class="num">48,906.930</td><td class="num"><span class="">₹25,00,000</span></td><td class="num"><span class="">₹43,56,766</span></td><td class="num"><span class="">₹18,56,766</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Konkan Gold ETF</td><td class="">Varma HUF</td><td class="">Listed gold / silver (ETF, SGB)</td><td class="nowrap">04 Apr 2025</td><td class="num">19,544.178</td><td class="num"><span class="">₹15,00,000</span></td><td class="num"><span class="">₹17,41,050</span></td><td class="num"><span class="">₹2,41,050</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Kutch Cement Ltd</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">27 Dec 2024</td><td class="num">609.759</td><td class="num"><span class="">₹11,00,000</span></td><td class="num"><span class="">₹14,31,328</span></td><td class="num"><span class="">₹3,31,328</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Malabar Pharma Ltd</td><td class="">Varma HUF</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">29 Aug 2024</td><td class="num">492.172</td><td class="num"><span class="">₹9,00,000</span></td><td class="num"><span class="">₹7,72,546</span></td><td class="num"><span class="neg">−₹1,27,454</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">26 Nov 2021</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">28 Dec 2021</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">27 Jan 2022</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">25 Feb 2022</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">29 Mar 2022</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">29 Apr 2022</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">27 May 2022</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">29 Jun 2022</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">29 Jul 2022</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">26 Aug 2022</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">28 Sep 2022</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">28 Oct 2022</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">28 Nov 2022</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">28 Dec 2022</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">27 Jan 2023</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">27 Feb 2023</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">30 Mar 2023</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">28 Apr 2023</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">29 May 2023</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">29 Jun 2023</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">28 Jul 2023</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">29 Aug 2023</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">28 Sep 2023</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">27 Oct 2023</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">28 Nov 2023</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">29 Dec 2023</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">26 Jan 2024</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">27 Feb 2024</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">29 Mar 2024</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">26 Apr 2024</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">29 May 2024</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">28 Jun 2024</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">29 Jul 2024</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">28 Aug 2024</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">27 Sep 2024</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">28 Oct 2024</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="num"><span class="">₹1,194</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">26 Nov 2021</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">28 Dec 2021</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">27 Jan 2022</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">25 Feb 2022</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">29 Mar 2022</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">29 Apr 2022</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">27 May 2022</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">29 Jun 2022</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">29 Jul 2022</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">26 Aug 2022</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">28 Sep 2022</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">28 Oct 2022</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">28 Nov 2022</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">28 Dec 2022</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">27 Jan 2023</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">27 Feb 2023</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">30 Mar 2023</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">28 Apr 2023</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">29 May 2023</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">29 Jun 2023</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">28 Jul 2023</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">29 Aug 2023</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">28 Sep 2023</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">27 Oct 2023</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">28 Nov 2023</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">29 Dec 2023</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">26 Jan 2024</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">27 Feb 2024</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">29 Mar 2024</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">26 Apr 2024</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">29 May 2024</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">28 Jun 2024</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">29 Jul 2024</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">28 Aug 2024</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">27 Sep 2024</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">28 Oct 2024</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">27 Nov 2024</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">27 Dec 2024</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">27 Jan 2025</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">27 Feb 2025</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">28 Mar 2025</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">29 Apr 2025</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">29 May 2025</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">27 Jun 2025</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">29 Jul 2025</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">28 Aug 2025</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">26 Sep 2025</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">28 Oct 2025</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="num"><span class="">₹4,186</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Nilgiri Small Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">31 May 2024</td><td class="num">15,436.951</td><td class="num"><span class="">₹30,00,000</span></td><td class="num"><span class="">₹32,93,463</span></td><td class="num"><span class="">₹2,93,463</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Pacific US Equity Fund of Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">International fund / FoF</td><td class="nowrap">28 Nov 2023</td><td class="num">229,123.945</td><td class="num"><span class="">₹40,00,000</span></td><td class="num"><span class="">₹53,42,964</span></td><td class="num"><span class="">₹13,42,964</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Public Provident Fund account</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">27 Nov 2020</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹1,50,000</span></td><td class="num"><span class="">₹1,92,000</span></td><td class="num"><span class="">₹42,000</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Public Provident Fund account</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">26 Nov 2021</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹1,50,000</span></td><td class="num"><span class="">₹1,92,000</span></td><td class="num"><span class="">₹42,000</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Public Provident Fund account</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">28 Nov 2022</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹1,50,000</span></td><td class="num"><span class="">₹1,92,000</span></td><td class="num"><span class="">₹42,000</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Public Provident Fund account</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">28 Nov 2023</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹1,50,000</span></td><td class="num"><span class="">₹1,92,000</span></td><td class="num"><span class="">₹42,000</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Sahyadri Bank Ltd</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">28 Nov 2022</td><td class="num">1,558.832</td><td class="num"><span class="">₹20,00,000</span></td><td class="num"><span class="">₹27,22,631</span></td><td class="num"><span class="">₹7,22,631</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Sahyadri Large Cap Fund - Direct Plan - Growth</td><td class="">Rohan Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">28 Nov 2022</td><td class="num">105,615.357</td><td class="num"><span class="">₹75,00,000</span></td><td class="num"><span class="">₹1,07,49,742</span></td><td class="num"><span class="">₹32,49,742</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Silk Route Emerging Markets Fund of Fund - Direct Growth</td><td class="">Varma HUF</td><td class="">International fund / FoF</td><td class="nowrap">01 Mar 2024</td><td class="num">140,192.484</td><td class="num"><span class="">₹20,00,000</span></td><td class="num"><span class="">₹22,91,026</span></td><td class="num"><span class="">₹2,91,026</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Sovereign Gold Bond 2029 Series III (demo)</td><td class="">Varma Family Trust</td><td class="">Listed gold / silver (ETF, SGB)</td><td class="nowrap">19 Oct 2022</td><td class="num">520.712</td><td class="num"><span class="">₹30,00,000</span></td><td class="num"><span class="">₹58,30,877</span></td><td class="num"><span class="">₹28,30,877</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Sukanya Samriddhi account</td><td class="">Kiara Varma</td><td class="">Debt</td><td class="nowrap">08 Dec 2022</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹1,50,000</span></td><td class="num"><span class="">₹1,82,983</span></td><td class="num"><span class="">₹32,983</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Sukanya Samriddhi account</td><td class="">Kiara Varma</td><td class="">Debt</td><td class="nowrap">08 Dec 2023</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹1,50,000</span></td><td class="num"><span class="">₹1,82,983</span></td><td class="num"><span class="">₹32,983</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Sundarban Chemicals Ltd</td><td class="">Varma Ventures LLP</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">05 Jun 2025</td><td class="num">118.302</td><td class="num"><span class="">₹6,00,000</span></td><td class="num"><span class="">₹5,58,879</span></td><td class="num"><span class="neg">−₹41,121</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Tapti Focused Equity Fund - Direct Plan - Growth</td><td class="">Varma Ventures LLP</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">30 May 2025</td><td class="num">49,333.358</td><td class="num"><span class="">₹50,00,000</span></td><td class="num"><span class="">₹59,95,256</span></td><td class="num"><span class="">₹9,95,256</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Thar Renewable Energy Ltd</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">03 Sep 2025</td><td class="num">55.794</td><td class="num"><span class="">₹5,00,000</span></td><td class="num"><span class="">₹6,45,447</span></td><td class="num"><span class="">₹1,45,447</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Vidarbha Steel Ltd</td><td class="">Rohan Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">04 Apr 2025</td><td class="num">448.973</td><td class="num"><span class="">₹7,00,000</span></td><td class="num"><span class="">₹6,01,404</span></td><td class="num"><span class="neg">−₹98,596</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Vindhya Value Fund - Direct Plan - Growth</td><td class="">Varma Family Trust</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">23 Nov 2023</td><td class="num">58,377.684</td><td class="num"><span class="">₹60,00,000</span></td><td class="num"><span class="">₹75,45,666</span></td><td class="num"><span class="">₹15,45,666</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      
+        <tr><td class="">Western Ghats Value Portfolio (PMS)</td><td class="">Rohan Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">01 Mar 2024</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹75,00,000</span></td><td class="num"><span class="">₹1,04,84,010</span></td><td class="num"><span class="">₹29,84,010</span></td><td class="nowrap"><span class="muted">—</span></td></tr>
+      </tbody>
+      <tfoot><tr><td class="">Total long term</td><td class=""></td><td class=""></td><td class=""></td><td class="num"></td><td class="num"><span class="">₹9,73,66,844</span></td><td class="num"><span class="">₹14,07,22,822</span></td><td class="num"><span class="">₹4,33,55,977</span></td><td class=""></td></tr></tfoot>
+    </table>
+  </div>
+</div>
+
+<p class="v2-note">Each lot at today&#39;s value, FIFO. A holding valued by hand splits its value across its lots by units.</p>
+
+    </main>
+  </div>
+</div>
+
+
+<script src="../../static/chart.umd.min.js"></script>
+<script src="../../static/demo.js"></script>
+<script src="../../static/app.js"></script>
+<script src="../../static/driver.js"></script>
+<script src="../../static/tour.js"></script>
+</body>
+</html>

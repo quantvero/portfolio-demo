@@ -1,0 +1,218 @@
+
+<!doctype html>
+<html data-demo-static="1" data-demo-root="../.." lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Capital gains detailed · Quantvero Portfolio</title>
+  <link rel="stylesheet" href="../../static/app.css">
+  <link rel="stylesheet" href="../../static/v2.css">
+  
+  <link rel="stylesheet" href="../../static/v3_exec.css">
+  <link rel="stylesheet" href="../../static/driver.css">
+  <link rel="stylesheet" href="../../static/demo.css">
+  <link rel="icon" href="../../static/favicon.svg" type="image/svg+xml">
+</head>
+
+
+
+
+
+<body class="v2 v3 v3-light">
+<div class="v2-shell">
+  
+  <aside class="v2-side">
+    <a class="v2-brand" href="../../v3/index.html" data-tour="brand"><span class="mark">Q</span>Quantvero Portfolio</a>
+    <nav class="v2-nav" aria-label="Primary">
+      <div class="v2-nav-label">Core desk</div>
+      <a href="../../v3/index.html" data-tour="nav-overview" class=""><span class="ico">◔</span>Overview &amp; alpha</a>
+      <a href="../portfolio.html" data-tour="nav-holdings" class=""><span class="ico">▦</span>Holdings explorer</a>
+
+      <div class="v2-nav-label">Intelligence</div>
+      <a href="../exposure__view-stock.html" class=""><span class="ico">⌬</span>Risk &amp; look-through</a>
+      <div class="v2-subnav">
+        <a href="../exposure__view-stock.html" class="">By stock &amp; sector</a>
+        <a href="../../lookthrough.html" class="">Overlap &amp; managers</a>
+        <a href="../../allocation.html" class="">Allocation &amp; IPS</a>
+        <a href="../advisors.html" class="">Advisor scorecard</a>
+      </div>
+
+      <a href="../reports.html" data-tour="nav-reports" class="on"><span class="ico">▤</span>Tax &amp; reports</a>
+      <div class="v2-subnav">
+        <a href="../../tax.html" class="">Tax harvesting</a>
+        <a href="cg_summary.html">Capital gains</a>
+        <a href="xirr.html">XIRR &amp; cashflows</a>
+        <a href="income.html">Income &amp; dividends</a>
+        <a href="../payouts.html" class="">Payouts</a>
+        <a href="../../history.html" class="">Net worth history</a>
+        <a href="../../redemptions.html" class="">Redemptions</a>
+        <a href="../alternates.html" class="">Alternates &amp; statements</a>
+      </div>
+
+      <div class="v2-nav-label">Back office</div>
+      <a href="../../review.html" data-tour="nav-hygiene" class="">
+        <span class="ico">✓</span>Data hygiene
+        <span class="count" title="3 item(s) need your input">3</span>
+      </a>
+      <div class="v2-subnav">
+        <a href="../../transactions.html" class="">Transactions</a>
+        <a href="../../import.html" class="">Import &amp; reconcile</a>
+        <a href="../../nps.html" class="">NPS Tier I</a>
+        <a href="../../advisory-fee.html" class="">Advisory fee</a>
+        <a href="../../due-dates.html" class="">Due dates</a>
+        <a href="../../assist.html" class="">Assist</a>
+        <a href="../../settings.html" data-tour="nav-settings" class="">Settings &amp; health</a>
+      </div>
+    </nav>
+    
+    
+    <div class="v2-ticker" data-ticker>
+      
+      <div class="tick" data-tick title="BSE Sensex: 26 Nov 2026">
+        <div><div class="name">BSE Sensex</div><span class="asof">26 Nov 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty 50 TRI: 26 Nov 2026">
+        <div><div class="name">Nifty 50 TRI</div><span class="asof">26 Nov 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty 500 TRI: 26 Nov 2026">
+        <div><div class="name">Nifty 500 TRI</div><span class="asof">26 Nov 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty Midcap 150 TRI: 26 Nov 2026">
+        <div><div class="name">Nifty Midcap 150 TRI</div><span class="asof">26 Nov 2026</span></div>
+        <span class="pill neg">▼ 0.84%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty Smallcap 250 TRI: 26 Nov 2026">
+        <div><div class="name">Nifty Smallcap 250 TRI</div><span class="asof">26 Nov 2026</span></div>
+        <span class="pill neg">▼ 1.82%</span>
+      </div>
+      
+      <div class="nav"><button type="button" data-tick-step="-1" aria-label="Previous index">‹</button><button type="button" data-tick-step="1" aria-label="Next index">›</button></div>
+    </div>
+    
+    <div class="v2-side-foot">
+      <span>Demo viewer</span>
+      <div>
+        <a href="../../account.html">Account</a>
+      </div>
+    </div>
+  </aside>
+  <div class="v2-main">
+    <header class="v2-top">
+      <form class="search-box desk-search" method="get" action="../portfolio.html" data-demo-action="/v2/portfolio" role="search" data-desk-search>
+        <label class="sr-only" for="desk-search-q">Search your book</label>
+        <input id="desk-search-q" type="search" name="q" value=""
+               placeholder="Search name, ISIN, code, entity…"
+               aria-label="Search holdings, ISINs, codes or entities"
+               aria-autocomplete="list" aria-controls="desk-search-results" aria-expanded="false"
+               autocomplete="off" spellcheck="false" data-desk-search-input>
+        <div id="desk-search-results" class="desk-search-results" role="listbox" hidden></div>
+        <kbd class="desk-search-hint" aria-hidden="true">/</kbd>
+      </form>
+      <button type="button" class="btn tour-header-btn no-print" data-tour-start title="Product walkthrough">Take the 60-second tour</button>
+      <div class="spacer"></div>
+      
+      <a class="hygiene-pill" href="../../review.html" title="3 item(s) need your input">
+        <span>⚠ 3 need review</span>
+        <span class="go">→</span>
+      </a>
+      
+      
+      <a class="price-strip is-late" href="../../settings.html#prices" title="Every day at 07:30 and 23:15 IST. 23:15: the day&#39;s mutual fund NAVs (AMFI publishes them by about 23:00) and NSE / BSE closing prices; 07:30: catches anything published late. Weekends and holidays keep the last price.">
+        <span class="dot-inline red"></span>NAV 26 Nov 2026 · next today 23:15</a>
+      
+      <form method="post" action="../../self-hosted.html" data-demo-action="/v2/prefs" class="no-print">
+        <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="next" value="/v2/reports/cg_detail">
+        <input type="hidden" name="privacy" value="1">
+        <button class="btn" type="submit" title="Hide rupee amounts for screen sharing">Hide ₹</button>
+      </form>
+      <details class="v2-pick no-print">
+        <summary class="btn primary">+ Add</summary>
+        <div class="menu wide">
+          <a href="../../holdings/new.html">+ New holding</a>
+          <a href="../../transactions.html#add">⇄ Record transaction / CSV</a>
+          <a href="../../import.html">⇩ Import sheet</a>
+          <a href="../../export.xlsx">📊 Export workbook</a>
+        </div>
+      </details>
+      <form method="post" action="../../self-hosted.html" data-demo-action="/v2/prefs" class="no-print">
+  <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="next" value="/v2/reports/cg_detail">
+  <input type="hidden" name="detail" value="1">
+  <button class="v2-pick" type="submit" title="Show codes, sources, ratios and the notes under each name">Details</button>
+</form>
+      <a class="avatar" href="../../account.html" title="Account &amp; security">D</a>
+    </header>
+    <main class="v2-content v2-record">
+      <div class="demo-ribbon no-print" role="note">
+  <span class="demo-tag">Demo</span>
+  <span>A made-up family portfolio. Names, prices and index levels are simulated, rebuilt 27 Nov 2026. Read-only: changes are not saved.</span>
+  <a href="https://github.com/quantvero/portfolio-demo#self-hosting" rel="noopener">Get the self-hosted version →</a>
+</div>
+      
+        
+      
+      
+      
+<nav class="v2-crumb no-print" aria-label="Breadcrumb"><a href="../reports.html" title="All reports">←</a>
+  <a href="../reports.html">Reports</a><span>/</span><span class="v2-tag soft">Capital gains</span></nav>
+<div class="v2-head">
+  <div><h1>Capital gains detailed</h1><p>Family · FY 26-27: 01 Apr 2026 – 31 Mar 2027</p></div>
+  <form method="get" class="v2-filters no-print">
+    
+      <label for="r-fy">Financial year</label>
+      <select id="r-fy" name="fy" data-autosubmit><option value="fy2026" selected>FY 26-27</option><option value="fy2025" >FY 25-26</option><option value="fy2024" >FY 24-25</option><option value="fy2023" >FY 23-24</option><option value="fy2022" >FY 22-23</option><option value="fy2021" >FY 21-22</option><option value="fy2020" >FY 20-21</option></select>
+    
+    <button class="btn sm" type="submit">Show</button>
+    <button class="btn sm" type="button" data-print title="Print, or save as PDF from the print dialog">Print / PDF</button>
+    <a class="btn sm primary" href="cg_detail.xlsx">Excel</a>
+  </form>
+</div>
+
+
+<div class="v2-card flush report-sec">
+  <div class="v2-card-head"><div><h2>Short term</h2><span class="sub">0 rows</span></div></div>
+  <div class="v2-table-wrap">
+    <table class="v2t report">
+      <thead><tr><th class="">Holding</th><th class="">Portfolio</th><th class="">Tax type</th><th class="">Bought</th><th class="">Sold</th><th class="num">Days held</th><th class="num">Units</th><th class="num">Sale value</th><th class="num">Purchase cost</th><th class="num">Value 31 Jan 2018</th><th class="num">Cost used</th><th class="num">Gain</th><th class="">Term</th></tr></thead>
+      <tbody><tr><td colspan="13"><div class="v2-empty">Nothing in this section.</div></td></tr></tbody>
+      
+    </table>
+  </div>
+</div>
+
+<div class="v2-card flush report-sec">
+  <div class="v2-card-head"><div><h2>Long term</h2><span class="sub">2 rows</span></div></div>
+  <div class="v2-table-wrap">
+    <table class="v2t report">
+      <thead><tr><th class="">Holding</th><th class="">Portfolio</th><th class="">Tax type</th><th class="">Bought</th><th class="">Sold</th><th class="num">Days held</th><th class="num">Units</th><th class="num">Sale value</th><th class="num">Purchase cost</th><th class="num">Value 31 Jan 2018</th><th class="num">Cost used</th><th class="num">Gain</th><th class="">Term</th></tr></thead>
+      <tbody>
+        <tr><td class="">Lakshadweep Telecom Ltd</td><td class="">Rohan Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">28 Oct 2024</td><td class="nowrap">29 May 2026</td><td class="num">578</td><td class="num">322.401</td><td class="num"><span class="">₹4,77,761</span></td><td class="num"><span class="">₹6,00,000</span></td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹6,00,000</span></td><td class="num"><span class="neg">−₹1,22,239</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Indus Valley Power Ltd</td><td class="">Aditi Varma</td><td class="">Equity (Sec 111A / 112A)</td><td class="nowrap">01 Mar 2024</td><td class="nowrap">30 Jul 2026</td><td class="num">881</td><td class="num">753.798</td><td class="num"><span class="">₹8,52,045</span></td><td class="num"><span class="">₹4,13,156</span></td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹4,13,156</span></td><td class="num"><span class="">₹4,38,890</span></td><td class="">Long term</td></tr>
+      </tbody>
+      <tfoot><tr><td class="">Total long term</td><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class="num"></td><td class="num"></td><td class="num"><span class="">₹13,29,807</span></td><td class="num"><span class="">₹10,13,156</span></td><td class="num"></td><td class="num"><span class="">₹10,13,156</span></td><td class="num"><span class="">₹3,16,651</span></td><td class=""></td></tr></tfoot>
+    </table>
+  </div>
+</div>
+
+<p class="v2-note">Value 31 Jan 2018: the fund&#39;s NAV that day times the units (a listed share&#39;s close; the rule takes the day&#39;s highest trade). Cost used = the higher of the purchase cost and that value, capped at the sale value. Blank: not equity, bought after 31 Jan 2018, or no price on record that day.</p>
+
+    </main>
+  </div>
+</div>
+
+
+<script src="../../static/chart.umd.min.js"></script>
+<script src="../../static/demo.js"></script>
+<script src="../../static/app.js"></script>
+<script src="../../static/driver.js"></script>
+<script src="../../static/tour.js"></script>
+</body>
+</html>

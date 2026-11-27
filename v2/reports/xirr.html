@@ -1,0 +1,326 @@
+
+<!doctype html>
+<html data-demo-static="1" data-demo-root="../.." lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>XIRR report · Quantvero Portfolio</title>
+  <link rel="stylesheet" href="../../static/app.css">
+  <link rel="stylesheet" href="../../static/v2.css">
+  
+  <link rel="stylesheet" href="../../static/v3_exec.css">
+  <link rel="stylesheet" href="../../static/driver.css">
+  <link rel="stylesheet" href="../../static/demo.css">
+  <link rel="icon" href="../../static/favicon.svg" type="image/svg+xml">
+</head>
+
+
+
+
+
+<body class="v2 v3 v3-light">
+<div class="v2-shell">
+  
+  <aside class="v2-side">
+    <a class="v2-brand" href="../../v3/index.html" data-tour="brand"><span class="mark">Q</span>Quantvero Portfolio</a>
+    <nav class="v2-nav" aria-label="Primary">
+      <div class="v2-nav-label">Core desk</div>
+      <a href="../../v3/index.html" data-tour="nav-overview" class=""><span class="ico">◔</span>Overview &amp; alpha</a>
+      <a href="../portfolio.html" data-tour="nav-holdings" class=""><span class="ico">▦</span>Holdings explorer</a>
+
+      <div class="v2-nav-label">Intelligence</div>
+      <a href="../exposure__view-stock.html" class=""><span class="ico">⌬</span>Risk &amp; look-through</a>
+      <div class="v2-subnav">
+        <a href="../exposure__view-stock.html" class="">By stock &amp; sector</a>
+        <a href="../../lookthrough.html" class="">Overlap &amp; managers</a>
+        <a href="../../allocation.html" class="">Allocation &amp; IPS</a>
+        <a href="../advisors.html" class="">Advisor scorecard</a>
+      </div>
+
+      <a href="../reports.html" data-tour="nav-reports" class="on"><span class="ico">▤</span>Tax &amp; reports</a>
+      <div class="v2-subnav">
+        <a href="../../tax.html" class="">Tax harvesting</a>
+        <a href="cg_summary.html">Capital gains</a>
+        <a href="xirr.html">XIRR &amp; cashflows</a>
+        <a href="income.html">Income &amp; dividends</a>
+        <a href="../payouts.html" class="">Payouts</a>
+        <a href="../../history.html" class="">Net worth history</a>
+        <a href="../../redemptions.html" class="">Redemptions</a>
+        <a href="../alternates.html" class="">Alternates &amp; statements</a>
+      </div>
+
+      <div class="v2-nav-label">Back office</div>
+      <a href="../../review.html" data-tour="nav-hygiene" class="">
+        <span class="ico">✓</span>Data hygiene
+        <span class="count" title="3 item(s) need your input">3</span>
+      </a>
+      <div class="v2-subnav">
+        <a href="../../transactions.html" class="">Transactions</a>
+        <a href="../../import.html" class="">Import &amp; reconcile</a>
+        <a href="../../nps.html" class="">NPS Tier I</a>
+        <a href="../../advisory-fee.html" class="">Advisory fee</a>
+        <a href="../../due-dates.html" class="">Due dates</a>
+        <a href="../../assist.html" class="">Assist</a>
+        <a href="../../settings.html" data-tour="nav-settings" class="">Settings &amp; health</a>
+      </div>
+    </nav>
+    
+    
+    <div class="v2-ticker" data-ticker>
+      
+      <div class="tick" data-tick title="BSE Sensex: 26 Nov 2026">
+        <div><div class="name">BSE Sensex</div><span class="asof">26 Nov 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty 50 TRI: 26 Nov 2026">
+        <div><div class="name">Nifty 50 TRI</div><span class="asof">26 Nov 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty 500 TRI: 26 Nov 2026">
+        <div><div class="name">Nifty 500 TRI</div><span class="asof">26 Nov 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty Midcap 150 TRI: 26 Nov 2026">
+        <div><div class="name">Nifty Midcap 150 TRI</div><span class="asof">26 Nov 2026</span></div>
+        <span class="pill neg">▼ 0.84%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty Smallcap 250 TRI: 26 Nov 2026">
+        <div><div class="name">Nifty Smallcap 250 TRI</div><span class="asof">26 Nov 2026</span></div>
+        <span class="pill neg">▼ 1.82%</span>
+      </div>
+      
+      <div class="nav"><button type="button" data-tick-step="-1" aria-label="Previous index">‹</button><button type="button" data-tick-step="1" aria-label="Next index">›</button></div>
+    </div>
+    
+    <div class="v2-side-foot">
+      <span>Demo viewer</span>
+      <div>
+        <a href="../../account.html">Account</a>
+      </div>
+    </div>
+  </aside>
+  <div class="v2-main">
+    <header class="v2-top">
+      <form class="search-box desk-search" method="get" action="../portfolio.html" data-demo-action="/v2/portfolio" role="search" data-desk-search>
+        <label class="sr-only" for="desk-search-q">Search your book</label>
+        <input id="desk-search-q" type="search" name="q" value=""
+               placeholder="Search name, ISIN, code, entity…"
+               aria-label="Search holdings, ISINs, codes or entities"
+               aria-autocomplete="list" aria-controls="desk-search-results" aria-expanded="false"
+               autocomplete="off" spellcheck="false" data-desk-search-input>
+        <div id="desk-search-results" class="desk-search-results" role="listbox" hidden></div>
+        <kbd class="desk-search-hint" aria-hidden="true">/</kbd>
+      </form>
+      <button type="button" class="btn tour-header-btn no-print" data-tour-start title="Product walkthrough">Take the 60-second tour</button>
+      <div class="spacer"></div>
+      
+      <a class="hygiene-pill" href="../../review.html" title="3 item(s) need your input">
+        <span>⚠ 3 need review</span>
+        <span class="go">→</span>
+      </a>
+      
+      
+      <a class="price-strip is-late" href="../../settings.html#prices" title="Every day at 07:30 and 23:15 IST. 23:15: the day&#39;s mutual fund NAVs (AMFI publishes them by about 23:00) and NSE / BSE closing prices; 07:30: catches anything published late. Weekends and holidays keep the last price.">
+        <span class="dot-inline red"></span>NAV 26 Nov 2026 · next today 23:15</a>
+      
+      <form method="post" action="../../self-hosted.html" data-demo-action="/v2/prefs" class="no-print">
+        <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="next" value="/v2/reports/xirr">
+        <input type="hidden" name="privacy" value="1">
+        <button class="btn" type="submit" title="Hide rupee amounts for screen sharing">Hide ₹</button>
+      </form>
+      <details class="v2-pick no-print">
+        <summary class="btn primary">+ Add</summary>
+        <div class="menu wide">
+          <a href="../../holdings/new.html">+ New holding</a>
+          <a href="../../transactions.html#add">⇄ Record transaction / CSV</a>
+          <a href="../../import.html">⇩ Import sheet</a>
+          <a href="../../export.xlsx">📊 Export workbook</a>
+        </div>
+      </details>
+      <form method="post" action="../../self-hosted.html" data-demo-action="/v2/prefs" class="no-print">
+  <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="next" value="/v2/reports/xirr">
+  <input type="hidden" name="detail" value="1">
+  <button class="v2-pick" type="submit" title="Show codes, sources, ratios and the notes under each name">Details</button>
+</form>
+      <a class="avatar" href="../../account.html" title="Account &amp; security">D</a>
+    </header>
+    <main class="v2-content v2-record">
+      <div class="demo-ribbon no-print" role="note">
+  <span class="demo-tag">Demo</span>
+  <span>A made-up family portfolio. Names, prices and index levels are simulated, rebuilt 27 Nov 2026. Read-only: changes are not saved.</span>
+  <a href="https://github.com/quantvero/portfolio-demo#self-hosting" rel="noopener">Get the self-hosted version →</a>
+</div>
+      
+        
+      
+      
+      
+<nav class="v2-crumb no-print" aria-label="Breadcrumb"><a href="../reports.html" title="All reports">←</a>
+  <a href="../reports.html">Reports</a><span>/</span><span class="v2-tag soft">Performance</span></nav>
+<div class="v2-head">
+  <div><h1>XIRR report</h1><p>Family · All to date, as on 27 Nov 2026: every cash flow since the first investment</p></div>
+  <form method="get" class="v2-filters no-print">
+    
+    
+    <button class="btn sm" type="button" data-print title="Print, or save as PDF from the print dialog">Print / PDF</button>
+    <a class="btn sm primary" href="xirr.xlsx">Excel</a>
+  </form>
+</div>
+
+
+<div class="v2-card flush report-sec">
+  <div class="v2-card-head"><div><h2>Overall</h2><span class="sub">1 row</span></div></div>
+  <div class="v2-table-wrap">
+    <table class="v2t report">
+      <thead><tr><th class="">Holding</th><th class="">Portfolio</th><th class="num">Invested</th><th class="num">Withdrawn</th><th class="num">Income</th><th class="num">Current value</th><th class="num">Gain</th><th class="num">XIRR</th></tr></thead>
+      <tbody>
+        <tr><td class="">Whole portfolio</td><td class=""></td><td class="num"><span class="">₹14,44,00,000</span></td><td class="num"><span class="">₹49,42,218</span></td><td class="num"><span class="">₹17,21,934</span></td><td class="num"><span class="">₹19,33,74,287</span></td><td class="num"><span class="">₹5,56,38,438</span></td><td class="num"><span class="pos">12.10%</span></td></tr>
+      </tbody>
+      
+    </table>
+  </div>
+</div>
+
+<div class="v2-card flush report-sec">
+  <div class="v2-card-head"><div><h2>By asset class</h2><span class="sub">8 rows</span></div></div>
+  <div class="v2-table-wrap">
+    <table class="v2t report">
+      <thead><tr><th class="">Holding</th><th class="">Portfolio</th><th class="num">Invested</th><th class="num">Withdrawn</th><th class="num">Income</th><th class="num">Current value</th><th class="num">Gain</th><th class="num">XIRR</th></tr></thead>
+      <tbody>
+        <tr><td class="">Indian Equity</td><td class=""></td><td class="num"><span class="">₹7,24,00,000</span></td><td class="num"><span class="">₹25,42,218</span></td><td class="num"><span class="">₹4,78,509</span></td><td class="num"><span class="">₹10,53,41,012</span></td><td class="num"><span class="">₹3,59,61,739</span></td><td class="num"><span class="pos">13.27%</span></td></tr>
+      
+        <tr><td class="">Debt</td><td class=""></td><td class="num"><span class="">₹2,33,00,000</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹2,82,38,129</span></td><td class="num"><span class="">₹49,38,129</span></td><td class="num"><span class="pos">7.21%</span></td></tr>
+      
+        <tr><td class="">Alternate</td><td class=""></td><td class="num"><span class="">₹2,00,00,000</span></td><td class="num"><span class="">₹24,00,000</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹2,23,22,063</span></td><td class="num"><span class="">₹47,22,063</span></td><td class="num"><span class="pos">10.90%</span></td></tr>
+      
+        <tr><td class="">Gold-Silver</td><td class=""></td><td class="num"><span class="">₹70,00,000</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹4,44,476</span></td><td class="num"><span class="">₹1,19,28,693</span></td><td class="num"><span class="">₹53,73,169</span></td><td class="num"><span class="pos">16.50%</span></td></tr>
+      
+        <tr><td class="">Global Equity</td><td class=""></td><td class="num"><span class="">₹90,00,000</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹1,14,68,937</span></td><td class="num"><span class="">₹24,68,937</span></td><td class="num"><span class="pos">9.41%</span></td></tr>
+      
+        <tr><td class="">Cash</td><td class=""></td><td class="num"><span class="">₹92,00,000</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹98,25,330</span></td><td class="num"><span class="">₹6,25,330</span></td><td class="num"><span class="pos">6.62%</span></td></tr>
+      
+        <tr><td class="">Real Estate</td><td class=""></td><td class="num"><span class="">₹20,00,000</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹4,42,998</span></td><td class="num"><span class="">₹26,02,361</span></td><td class="num"><span class="">₹10,45,359</span></td><td class="num"><span class="pos">14.83%</span></td></tr>
+      
+        <tr><td class="">InvIT</td><td class=""></td><td class="num"><span class="">₹15,00,000</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹3,55,951</span></td><td class="num"><span class="">₹16,47,760</span></td><td class="num"><span class="">₹5,03,711</span></td><td class="num"><span class="pos">12.66%</span></td></tr>
+      </tbody>
+      
+    </table>
+  </div>
+</div>
+
+<div class="v2-card flush report-sec">
+  <div class="v2-card-head"><div><h2>By holding</h2><span class="sub">43 rows</span></div></div>
+  <div class="v2-table-wrap">
+    <table class="v2t report">
+      <thead><tr><th class="">Holding</th><th class="">Portfolio</th><th class="num">Invested</th><th class="num">Withdrawn</th><th class="num">Income</th><th class="num">Current value</th><th class="num">Gain</th><th class="num">XIRR</th></tr></thead>
+      <tbody>
+        <tr><td class="">Kaveri Nifty 50 Index Fund - Direct Plan - Growth</td><td class="">Varma Family Trust</td><td class="num"><span class="">₹1,00,00,000</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹2,02,94,495</span></td><td class="num"><span class="">₹1,02,94,495</span></td><td class="num"><span class="pos">15.16%</span></td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="num"><span class="">₹86,00,000</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹1,61,89,686</span></td><td class="num"><span class="">₹75,89,686</span></td><td class="num"><span class="pos">18.03%</span></td></tr>
+      
+        <tr><td class="">Narmada Corporate Bond Fund - Direct Plan - Growth</td><td class="">Varma Family Trust</td><td class="num"><span class="">₹1,00,00,000</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹1,22,75,440</span></td><td class="num"><span class="">₹22,75,440</span></td><td class="num"><span class="pos">7.07%</span></td></tr>
+      
+        <tr><td class="">Indus Long-Short Fund · Category III AIF</td><td class="">Aditi Varma</td><td class="num"><span class="">₹1,00,00,000</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹1,20,70,042</span></td><td class="num"><span class="">₹20,70,042</span></td><td class="num"><span class="pos">9.99%</span></td></tr>
+      
+        <tr><td class="">Sahyadri Large Cap Fund - Direct Plan - Growth</td><td class="">Rohan Varma</td><td class="num"><span class="">₹75,00,000</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹1,07,49,742</span></td><td class="num"><span class="">₹32,49,742</span></td><td class="num"><span class="pos">9.42%</span></td></tr>
+      
+        <tr><td class="">Western Ghats Value Portfolio (PMS)</td><td class="">Rohan Varma</td><td class="num"><span class="">₹75,00,000</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹1,04,84,010</span></td><td class="num"><span class="">₹29,84,010</span></td><td class="num"><span class="pos">12.99%</span></td></tr>
+      
+        <tr><td class="">Ganga Liquid Fund - Direct Plan - Growth</td><td class="">Varma Ventures LLP</td><td class="num"><span class="">₹80,00,000</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹86,05,749</span></td><td class="num"><span class="">₹6,05,749</span></td><td class="num"><span class="pos">6.89%</span></td></tr>
+      
+        <tr><td class="">Vindhya Value Fund - Direct Plan - Growth</td><td class="">Varma Family Trust</td><td class="num"><span class="">₹60,00,000</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹75,45,666</span></td><td class="num"><span class="">₹15,45,666</span></td><td class="num"><span class="pos">7.90%</span></td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="num"><span class="">₹52,00,000</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹71,45,663</span></td><td class="num"><span class="">₹19,45,663</span></td><td class="num"><span class="pos">12.58%</span></td></tr>
+      
+        <tr><td class="">Himalaya Credit Opportunities Fund · Category II AIF</td><td class="">Varma Family Trust</td><td class="num"><span class="">₹70,00,000</span></td><td class="num"><span class="">₹20,00,000</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹69,51,861</span></td><td class="num"><span class="">₹19,51,861</span></td><td class="num"><span class="pos">11.99%</span></td></tr>
+      
+        <tr><td class="">Konkan Gold ETF</td><td class="">Varma HUF</td><td class="num"><span class="">₹40,00,000</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹60,97,816</span></td><td class="num"><span class="">₹20,97,816</span></td><td class="num"><span class="pos">12.66%</span></td></tr>
+      
+        <tr><td class="">Tapti Focused Equity Fund - Direct Plan - Growth</td><td class="">Varma Ventures LLP</td><td class="num"><span class="">₹50,00,000</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹59,95,256</span></td><td class="num"><span class="">₹9,95,256</span></td><td class="num"><span class="pos">12.90%</span></td></tr>
+      
+        <tr><td class="">Fixed Deposit 7.25% 3Y · Malabar Co-operative Bank</td><td class="">Rohan Varma</td><td class="num"><span class="">₹50,00,000</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹58,61,993</span></td><td class="num"><span class="">₹8,61,993</span></td><td class="num"><span class="pos">7.24%</span></td></tr>
+      
+        <tr><td class="">Sovereign Gold Bond 2029 Series III (demo)</td><td class="">Varma Family Trust</td><td class="num"><span class="">₹30,00,000</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹4,44,476</span></td><td class="num"><span class="">₹58,30,877</span></td><td class="num"><span class="">₹32,75,353</span></td><td class="num"><span class="pos">20.50%</span></td></tr>
+      
+        <tr><td class="">Pacific US Equity Fund of Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="num"><span class="">₹40,00,000</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹53,42,964</span></td><td class="num"><span class="">₹13,42,964</span></td><td class="num"><span class="pos">10.13%</span></td></tr>
+      
+        <tr><td class="">Chambal Gilt Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="num"><span class="">₹40,00,000</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹46,63,231</span></td><td class="num"><span class="">₹6,63,231</span></td><td class="num"><span class="pos">7.65%</span></td></tr>
+      
+        <tr><td class="">Atlas World Equity ETF (US listed)</td><td class="">Rohan Varma</td><td class="num"><span class="">₹30,00,000</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹38,34,947</span></td><td class="num"><span class="">₹8,34,947</span></td><td class="num"><span class="pos">11.55%</span></td></tr>
+      
+        <tr><td class="">Godavari Multi Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="num"><span class="">₹35,00,000</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹36,39,794</span></td><td class="num"><span class="">₹1,39,794</span></td><td class="num"><span class="pos">1.98%</span></td></tr>
+      
+        <tr><td class="">Brahmaputra Consumer Ltd</td><td class="">Rohan Varma</td><td class="num"><span class="">₹10,00,000</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹1,41,637</span></td><td class="num"><span class="">₹35,60,836</span></td><td class="num"><span class="">₹27,02,473</span></td><td class="num"><span class="pos">33.21%</span></td></tr>
+      
+        <tr><td class="">Aravalli Real Estate Fund · Category II AIF</td><td class="">Varma Ventures LLP</td><td class="num"><span class="">₹30,00,000</span></td><td class="num"><span class="">₹4,00,000</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹33,00,161</span></td><td class="num"><span class="">₹7,00,161</span></td><td class="num"><span class="pos">10.99%</span></td></tr>
+      
+        <tr><td class="">Nilgiri Small Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="num"><span class="">₹30,00,000</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹32,93,463</span></td><td class="num"><span class="">₹2,93,463</span></td><td class="num"><span class="pos">3.81%</span></td></tr>
+      
+        <tr><td class="">Coastal Infra Finance 7.00% Tax-free Bond 2031</td><td class="">Varma Family Trust</td><td class="num"><span class="">₹25,00,000</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹31,81,880</span></td><td class="num"><span class="">₹6,81,880</span></td><td class="num"><span class="pos">7.00%</span></td></tr>
+      
+        <tr><td class="">Sahyadri Bank Ltd</td><td class="">Aditi Varma</td><td class="num"><span class="">₹20,00,000</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹58,083</span></td><td class="num"><span class="">₹27,22,631</span></td><td class="num"><span class="">₹7,80,714</span></td><td class="num"><span class="pos">8.69%</span></td></tr>
+      
+        <tr><td class="">Coastal Office REIT</td><td class="">Varma Family Trust</td><td class="num"><span class="">₹20,00,000</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹4,42,998</span></td><td class="num"><span class="">₹26,02,361</span></td><td class="num"><span class="">₹10,45,359</span></td><td class="num"><span class="pos">14.83%</span></td></tr>
+      
+        <tr><td class="">Silk Route Emerging Markets Fund of Fund - Direct Growth</td><td class="">Varma HUF</td><td class="num"><span class="">₹20,00,000</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹22,91,026</span></td><td class="num"><span class="">₹2,91,026</span></td><td class="num"><span class="pos">5.08%</span></td></tr>
+      
+        <tr><td class="">Deccan Infotech Ltd</td><td class="">Rohan Varma</td><td class="num"><span class="">₹15,00,000</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹77,342</span></td><td class="num"><span class="">₹22,20,124</span></td><td class="num"><span class="">₹7,97,466</span></td><td class="num"><span class="pos">12.93%</span></td></tr>
+      
+        <tr><td class="">Indus Valley Power Ltd</td><td class="">Aditi Varma</td><td class="num"><span class="">₹20,00,000</span></td><td class="num"><span class="">₹8,52,045</span></td><td class="num"><span class="">₹58,872</span></td><td class="num"><span class="">₹22,04,733</span></td><td class="num"><span class="">₹11,15,650</span></td><td class="num"><span class="pos">24.35%</span></td></tr>
+      
+        <tr><td class="">Coromandel Motors Ltd</td><td class="">Varma Ventures LLP</td><td class="num"><span class="">₹18,00,000</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹40,986</span></td><td class="num"><span class="">₹19,84,858</span></td><td class="num"><span class="">₹2,25,845</span></td><td class="num"><span class="pos">4.95%</span></td></tr>
+      
+        <tr><td class="">Golden Quadrilateral Highways InvIT</td><td class="">Varma HUF</td><td class="num"><span class="">₹15,00,000</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹3,55,951</span></td><td class="num"><span class="">₹16,47,760</span></td><td class="num"><span class="">₹5,03,711</span></td><td class="num"><span class="pos">12.66%</span></td></tr>
+      
+        <tr><td class="">Kutch Cement Ltd</td><td class="">Aditi Varma</td><td class="num"><span class="">₹11,00,000</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹17,030</span></td><td class="num"><span class="">₹14,31,328</span></td><td class="num"><span class="">₹3,48,358</span></td><td class="num"><span class="pos">15.53%</span></td></tr>
+      
+        <tr><td class="">Savings account · Sahyadri Bank</td><td class="">Aditi Varma</td><td class="num"><span class="">₹12,00,000</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹12,19,581</span></td><td class="num"><span class="">₹19,581</span></td><td class="num"><span class="pos">3.00%</span></td></tr>
+      
+        <tr><td class="">Kaveri Nifty Next 50 Index Fund - Direct Plan - Growth</td><td class="">Kiara Varma</td><td class="num"><span class="">₹10,00,000</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹11,63,921</span></td><td class="num"><span class="">₹1,63,921</span></td><td class="num"><span class="pos">7.89%</span></td></tr>
+      
+        <tr><td class="">Public Provident Fund account</td><td class="">Aditi Varma</td><td class="num"><span class="">₹9,00,000</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹11,51,998</span></td><td class="num"><span class="">₹2,51,998</span></td><td class="num"><span class="pos">7.09%</span></td></tr>
+      
+        <tr><td class="">Ganga ELSS Tax Saver Fund - Direct Plan - Growth</td><td class="">Rohan Varma</td><td class="num"><span class="">₹7,50,000</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹11,35,342</span></td><td class="num"><span class="">₹3,85,342</span></td><td class="num"><span class="pos">14.61%</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="num"><span class="">₹7,50,000</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹10,01,188</span></td><td class="num"><span class="">₹2,51,188</span></td><td class="num"><span class="pos">11.49%</span></td></tr>
+      
+        <tr><td class="">Malabar Pharma Ltd</td><td class="">Varma HUF</td><td class="num"><span class="">₹9,00,000</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹21,147</span></td><td class="num"><span class="">₹7,72,546</span></td><td class="num"><span class="neg">−₹1,06,307</span></td><td class="num"><span class="neg">−5.49%</span></td></tr>
+      
+        <tr><td class="">Sukanya Samriddhi account</td><td class="">Kiara Varma</td><td class="num"><span class="">₹6,00,000</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹7,31,930</span></td><td class="num"><span class="">₹1,31,930</span></td><td class="num"><span class="pos">8.19%</span></td></tr>
+      
+        <tr><td class="">Thar Renewable Energy Ltd</td><td class="">Aditi Varma</td><td class="num"><span class="">₹5,00,000</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹7,151</span></td><td class="num"><span class="">₹6,45,447</span></td><td class="num"><span class="">₹1,52,597</span></td><td class="num"><span class="pos">24.17%</span></td></tr>
+      
+        <tr><td class="">Vidarbha Steel Ltd</td><td class="">Rohan Varma</td><td class="num"><span class="">₹7,00,000</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹9,260</span></td><td class="num"><span class="">₹6,01,404</span></td><td class="num"><span class="neg">−₹89,335</span></td><td class="num"><span class="neg">−7.99%</span></td></tr>
+      
+        <tr><td class="">Sundarban Chemicals Ltd</td><td class="">Varma Ventures LLP</td><td class="num"><span class="">₹6,00,000</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹7,386</span></td><td class="num"><span class="">₹5,58,879</span></td><td class="num"><span class="neg">−₹33,734</span></td><td class="num"><span class="neg">−3.85%</span></td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="num"><span class="">₹3,00,000</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹3,71,656</span></td><td class="num"><span class="">₹71,656</span></td><td class="num"><span class="pos">8.49%</span></td></tr>
+      
+        <tr><td class="">Konkan Logistics Ltd</td><td class="">Varma HUF</td><td class="num"><span class="">₹9,00,000</span></td><td class="num"><span class="">₹12,12,411</span></td><td class="num"><span class="">₹32,458</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="">₹3,44,869</span></td><td class="num"><span class="pos">15.69%</span></td></tr>
+      
+        <tr><td class="">Lakshadweep Telecom Ltd</td><td class="">Rohan Varma</td><td class="num"><span class="">₹6,00,000</span></td><td class="num"><span class="">₹4,77,761</span></td><td class="num"><span class="">₹7,156</span></td><td class="num"><span class="">₹0</span></td><td class="num"><span class="neg">−₹1,15,083</span></td><td class="num"><span class="neg">−12.64%</span></td></tr>
+      </tbody>
+      
+    </table>
+  </div>
+</div>
+
+<p class="v2-note">Sold holdings count too (their value today is nil). Money in: purchases and capital calls with charges; money out: sales, distributions and income; today&#39;s value as the last flow.</p>
+
+    </main>
+  </div>
+</div>
+
+
+<script src="../../static/chart.umd.min.js"></script>
+<script src="../../static/demo.js"></script>
+<script src="../../static/app.js"></script>
+<script src="../../static/driver.js"></script>
+<script src="../../static/tour.js"></script>
+</body>
+</html>

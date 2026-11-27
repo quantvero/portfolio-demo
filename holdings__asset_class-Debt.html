@@ -1,0 +1,404 @@
+
+<!doctype html>
+<html data-demo-static="1" data-demo-root="." lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Holdings · Quantvero Portfolio</title>
+  <link rel="stylesheet" href="static/app.css">
+  <link rel="stylesheet" href="static/v2.css">
+  
+  <link rel="stylesheet" href="static/v3_exec.css">
+  <link rel="stylesheet" href="static/driver.css">
+  <link rel="stylesheet" href="static/demo.css">
+  <link rel="icon" href="static/favicon.svg" type="image/svg+xml">
+</head>
+
+
+
+
+
+<body class="v2 v3 v3-light">
+<div class="v2-shell">
+  
+  <aside class="v2-side">
+    <a class="v2-brand" href="v3/index.html" data-tour="brand"><span class="mark">Q</span>Quantvero Portfolio</a>
+    <nav class="v2-nav" aria-label="Primary">
+      <div class="v2-nav-label">Core desk</div>
+      <a href="v3/index.html" data-tour="nav-overview" class=""><span class="ico">◔</span>Overview &amp; alpha</a>
+      <a href="v2/portfolio.html" data-tour="nav-holdings" class=""><span class="ico">▦</span>Holdings explorer</a>
+
+      <div class="v2-nav-label">Intelligence</div>
+      <a href="v2/exposure__view-stock.html" class=""><span class="ico">⌬</span>Risk &amp; look-through</a>
+      <div class="v2-subnav">
+        <a href="v2/exposure__view-stock.html" class="">By stock &amp; sector</a>
+        <a href="lookthrough.html" class="">Overlap &amp; managers</a>
+        <a href="allocation.html" class="">Allocation &amp; IPS</a>
+        <a href="v2/advisors.html" class="">Advisor scorecard</a>
+      </div>
+
+      <a href="v2/reports.html" data-tour="nav-reports" class=""><span class="ico">▤</span>Tax &amp; reports</a>
+      <div class="v2-subnav">
+        <a href="tax.html" class="">Tax harvesting</a>
+        <a href="v2/reports/cg_summary.html">Capital gains</a>
+        <a href="v2/reports/xirr.html">XIRR &amp; cashflows</a>
+        <a href="v2/reports/income.html">Income &amp; dividends</a>
+        <a href="v2/payouts.html" class="">Payouts</a>
+        <a href="history.html" class="">Net worth history</a>
+        <a href="redemptions.html" class="">Redemptions</a>
+        <a href="v2/alternates.html" class="">Alternates &amp; statements</a>
+      </div>
+
+      <div class="v2-nav-label">Back office</div>
+      <a href="review.html" data-tour="nav-hygiene" class="">
+        <span class="ico">✓</span>Data hygiene
+        <span class="count" title="3 item(s) need your input">3</span>
+      </a>
+      <div class="v2-subnav">
+        <a href="transactions.html" class="">Transactions</a>
+        <a href="import.html" class="">Import &amp; reconcile</a>
+        <a href="nps.html" class="">NPS Tier I</a>
+        <a href="advisory-fee.html" class="">Advisory fee</a>
+        <a href="due-dates.html" class="">Due dates</a>
+        <a href="assist.html" class="">Assist</a>
+        <a href="settings.html" data-tour="nav-settings" class="">Settings &amp; health</a>
+      </div>
+    </nav>
+    
+    
+    <div class="v2-ticker" data-ticker>
+      
+      <div class="tick" data-tick title="BSE Sensex: 26 Nov 2026">
+        <div><div class="name">BSE Sensex</div><span class="asof">26 Nov 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty 50 TRI: 26 Nov 2026">
+        <div><div class="name">Nifty 50 TRI</div><span class="asof">26 Nov 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty 500 TRI: 26 Nov 2026">
+        <div><div class="name">Nifty 500 TRI</div><span class="asof">26 Nov 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty Midcap 150 TRI: 26 Nov 2026">
+        <div><div class="name">Nifty Midcap 150 TRI</div><span class="asof">26 Nov 2026</span></div>
+        <span class="pill neg">▼ 0.84%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty Smallcap 250 TRI: 26 Nov 2026">
+        <div><div class="name">Nifty Smallcap 250 TRI</div><span class="asof">26 Nov 2026</span></div>
+        <span class="pill neg">▼ 1.82%</span>
+      </div>
+      
+      <div class="nav"><button type="button" data-tick-step="-1" aria-label="Previous index">‹</button><button type="button" data-tick-step="1" aria-label="Next index">›</button></div>
+    </div>
+    
+    <div class="v2-side-foot">
+      <span>Demo viewer</span>
+      <div>
+        <a href="account.html">Account</a>
+      </div>
+    </div>
+  </aside>
+  <div class="v2-main">
+    <header class="v2-top">
+      <form class="search-box desk-search" method="get" action="v2/portfolio.html" data-demo-action="/v2/portfolio" role="search" data-desk-search>
+        <label class="sr-only" for="desk-search-q">Search your book</label>
+        <input id="desk-search-q" type="search" name="q" value=""
+               placeholder="Search name, ISIN, code, entity…"
+               aria-label="Search holdings, ISINs, codes or entities"
+               aria-autocomplete="list" aria-controls="desk-search-results" aria-expanded="false"
+               autocomplete="off" spellcheck="false" data-desk-search-input>
+        <div id="desk-search-results" class="desk-search-results" role="listbox" hidden></div>
+        <kbd class="desk-search-hint" aria-hidden="true">/</kbd>
+      </form>
+      <button type="button" class="btn tour-header-btn no-print" data-tour-start title="Product walkthrough">Take the 60-second tour</button>
+      <div class="spacer"></div>
+      
+      <a class="hygiene-pill" href="review.html" title="3 item(s) need your input">
+        <span>⚠ 3 need review</span>
+        <span class="go">→</span>
+      </a>
+      
+      
+      <a class="price-strip is-late" href="settings.html#prices" title="Every day at 07:30 and 23:15 IST. 23:15: the day&#39;s mutual fund NAVs (AMFI publishes them by about 23:00) and NSE / BSE closing prices; 07:30: catches anything published late. Weekends and holidays keep the last price.">
+        <span class="dot-inline red"></span>NAV 26 Nov 2026 · next today 23:15</a>
+      
+      <form method="post" action="self-hosted.html" data-demo-action="/v2/prefs" class="no-print">
+        <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="next" value="/holdings?asset_class=Debt">
+        <input type="hidden" name="privacy" value="1">
+        <button class="btn" type="submit" title="Hide rupee amounts for screen sharing">Hide ₹</button>
+      </form>
+      <details class="v2-pick no-print">
+        <summary class="btn primary">+ Add</summary>
+        <div class="menu wide">
+          <a href="holdings/new.html">+ New holding</a>
+          <a href="transactions.html#add">⇄ Record transaction / CSV</a>
+          <a href="import.html">⇩ Import sheet</a>
+          <a href="export.xlsx">📊 Export workbook</a>
+        </div>
+      </details>
+      <form method="post" action="self-hosted.html" data-demo-action="/v2/prefs" class="no-print">
+  <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="next" value="/holdings?asset_class=Debt">
+  <input type="hidden" name="detail" value="1">
+  <button class="v2-pick" type="submit" title="Show codes, sources, ratios and the notes under each name">Details</button>
+</form>
+      <a class="avatar" href="account.html" title="Account &amp; security">D</a>
+    </header>
+    <main class="v2-content v2-record">
+      <div class="demo-ribbon no-print" role="note">
+  <span class="demo-tag">Demo</span>
+  <span>A made-up family portfolio. Names, prices and index levels are simulated, rebuilt 27 Nov 2026. Read-only: changes are not saved.</span>
+  <a href="https://github.com/quantvero/portfolio-demo#self-hosting" rel="noopener">Get the self-hosted version →</a>
+</div>
+      
+        
+      
+      
+      
+<div class="page-head">
+  <div><h1>Holdings</h1><p class="">Master list: every position, its owner, custodian and live value. Click a column to sort.</p></div>
+  <form method="get" class="inline-form no-print">
+    <input type="search" name="q" value="" placeholder="Search name, code, entity" aria-label="Search" data-filter-table="holdings-table">
+    <select name="asset_class" data-autosubmit aria-label="Asset class">
+      <option value="">All asset classes</option>
+      <option >Indian Equity</option><option >Global Equity</option><option selected>Debt</option><option >Gold-Silver</option><option >Cash</option><option >Alternate</option><option >Real Estate</option><option >InvIT</option>
+    </select>
+    <select name="custodian" data-autosubmit aria-label="Custodian">
+      <option value="">All custodians</option>
+      <option >Aravalli Realty Partners</option><option >Arcadia Custody</option><option >Arcadia Securities</option><option >CAMS</option><option >Himalaya Capital</option><option >Indus Alternatives</option><option >KFintech</option><option >Malabar Co-operative Bank</option><option >NPS (CRA)</option><option >Overseas broker</option><option >Sahyadri Bank</option>
+    </select>
+    <select name="closed" data-autosubmit aria-label="Closed holdings">
+      <option value="">Open only</option><option value="1" >Include closed</option>
+    </select>
+    
+    <select name="alternates" data-autosubmit aria-label="Alternates">
+      <option value="">Alternates on their own page</option><option value="1" >Include alternates</option>
+    </select>
+    <select name="isin" data-autosubmit aria-label="ISIN">
+      <option value="">Any ISIN</option><option value="missing" >ISIN missing</option>
+    </select>
+  </form>
+</div>
+
+
+
+
+<div class="card prices-card is-late" id="prices">
+  <div class="prices-grid">
+    <div>
+      <span class="k">Prices update</span>
+      <b>Every day at 07:30 and 23:15 IST</b>
+      <span class="s">23:15: the day&#39;s mutual fund NAVs (AMFI publishes them by about 23:00) and NSE / BSE closing prices; 07:30: catches anything published late. Weekends and holidays keep the last price.</span>
+    </div>
+    <div>
+      <span class="k">Last update</span>
+      
+      <b>today 02:58 IST</b>
+      <span class="s">6 h 31 min ago · all sources ok</span>
+      
+    </div>
+    <div>
+      <span class="k">Prices are of</span>
+      <b>NAV 26 Nov 2026</b>
+      <span class="s">15 of 15 funds · NSE / BSE close 26 Nov 2026 (14 of 14)</span>
+      
+    </div>
+    <div>
+      <span class="k">Next update</span>
+      <b>today 23:15 IST</b><span class="s">in 13 h 45 min</span>
+    </div>
+  </div>
+  
+  <div class="flash error prices-note">The update due today 07:30 IST did not run, so prices are older than they should be. It runs again today 23:15 IST, or use <a href="settings.html#prices">Refresh prices now</a>.</div>
+  
+  
+  
+</div>
+
+
+<div class="grid g-4">
+  <div class="card kpi"><div class="label">Current value</div><div class="value">₹2.82 Cr</div><div class="meta">7 holdings</div></div>
+  <div class="card kpi"><div class="label">Invested</div><div class="value">₹2.33 Cr</div></div>
+  <div class="card kpi"><div class="label">Unrealised</div><div class="value pos">₹49.38 L</div><div class="meta">+21.2%</div></div>
+  <div class="card kpi"><div class="label">XIRR</div><div class="value pos">7.2%</div></div>
+</div>
+
+
+<div class="card mt">
+  <div class="card-body flush table-wrap">
+    
+    <table class="data sortable" id="holdings-table">
+      
+      <thead><tr>
+        <th>Name</th><th>Entity</th><th class="x">Class</th><th class="x">Custodian</th>
+        <th class="num x">Units</th><th class="num x">Price</th><th class="num">Invested</th><th class="num">Value</th>
+        <th class="num">Gain</th><th class="num">Return</th><th class="num">XIRR</th><th>Verdict</th><th class="num" title="Share of net worth, alternates included">Weight</th>
+      </tr></thead>
+      <tbody>
+      
+        
+        <tr>
+          <td><a href="holdings/15.html">Chambal Gilt Fund - Direct Plan - Growth</a>
+            <span class="sub">AMFI · 990202 · Active
+              · <span class="mono">INFZ12M01013</span></span></td>
+          <td>Varma HUF</td>
+          <td class="x">Debt</td>
+          <td class="x">KFintech</td>
+          <td class="num x" data-v="46614.1791">46,614.179</td>
+          <td class="num x" data-v="100.0389">100.04<span class="sub">26 Nov 2026</span></td>
+          <td class="num" data-v="4000000.0">₹40,00,000</td>
+          <td class="num" data-v="4663231.20156699">₹46,63,231</td>
+          <td class="num pos" data-v="663231.2015669905">₹6,63,231</td>
+          <td class="num pos" data-v="16.580780039174762">+16.6%</td>
+          <td class="num pos" data-v="0.07646142798086646">7.6%</td>
+          <td title="Gilt (8-13 yr G-Sec): Nippon India ETF Nifty 8-13 yr G-Sec NAV 32.6801 on 28 Oct 2024 → 38.0000 on 26 Nov 2026 (+16.3%)"><span class="badge blue">On par</span>
+            <span class="sub">7.6% vs 7.5% Gilt (8-13 yr G-Sec)</span></td>
+          <td class="num" data-v="16.5139522129158">16.5%</td>
+        </tr>
+      
+        
+        <tr>
+          <td><a href="holdings/18.html">Coastal Infra Finance 7.00% Tax-free Bond 2031</a>
+            <span class="sub">MANUAL
+              · <span class="mono">INEZ03D01014</span></span></td>
+          <td>Varma Family Trust</td>
+          <td class="x">Debt</td>
+          <td class="x">Arcadia Securities</td>
+          <td class="num x" data-v="0"><span class="muted" title="Held as an amount (capital calls / deposits), not units">—</span></td>
+          <td class="num x" data-v="0"><span class="muted">manual value</span></td>
+          <td class="num" data-v="2500000.0">₹25,00,000</td>
+          <td class="num" data-v="3181880.2">₹31,81,880</td>
+          <td class="num pos" data-v="681880.2000000002">₹6,81,880</td>
+          <td class="num pos" data-v="27.275208000000006">+27.3%</td>
+          <td class="num pos" data-v="0.06995044973279702">7.0%</td>
+          <td title="Corporate bond (peer): HDFC Corporate Bond Fund regular plan (active) NAV 88.5247 on 05 May 2023 → 112.0000 on 26 Nov 2026 (+26.5%)"><span class="badge blue">On par</span>
+            <span class="sub">7.0% vs 6.8% Corporate bond (peer)</span></td>
+          <td class="num" data-v="11.268027532575713">11.3%</td>
+        </tr>
+      
+        
+        <tr>
+          <td><a href="holdings/16.html">Fixed Deposit 7.25% 3Y · Malabar Co-operative Bank</a>
+            <span class="sub">MANUAL
+              · no ISIN exists</span></td>
+          <td>Rohan Varma</td>
+          <td class="x">Debt</td>
+          <td class="x">Malabar Co-operative Bank</td>
+          <td class="num x" data-v="0"><span class="muted" title="Held as an amount (capital calls / deposits), not units">—</span></td>
+          <td class="num x" data-v="0"><span class="muted">manual value</span></td>
+          <td class="num" data-v="5000000.0">₹50,00,000</td>
+          <td class="num" data-v="5861993.36">₹58,61,993</td>
+          <td class="num pos" data-v="861993.3600000003">₹8,61,993</td>
+          <td class="num pos" data-v="17.239867200000006">+17.2%</td>
+          <td class="num pos" data-v="0.07244862117162645">7.2%</td>
+          <td title="Corporate bond (peer): HDFC Corporate Bond Fund regular plan (active) NAV 94.7424 on 19 Aug 2024 → 112.0000 on 26 Nov 2026 (+18.2%)"><span class="badge blue">On par</span>
+            <span class="sub">7.3% vs 7.6% Corporate bond (peer)</span></td>
+          <td class="num" data-v="20.759141898634653">20.8%</td>
+        </tr>
+      
+        
+        <tr>
+          <td><a href="holdings/31.html">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</a>
+            <span class="sub">MANUAL
+              · no ISIN exists</span></td>
+          <td>Aditi Varma</td>
+          <td class="x">Debt</td>
+          <td class="x">NPS (CRA)</td>
+          <td class="num x" data-v="0"><span class="muted" title="Held as an amount (capital calls / deposits), not units">—</span></td>
+          <td class="num x" data-v="0"><span class="muted">manual value</span></td>
+          <td class="num" data-v="300000.0">₹3,00,000</td>
+          <td class="num" data-v="371655.7">₹3,71,656</td>
+          <td class="num pos" data-v="71655.70000000001">₹71,656</td>
+          <td class="num pos" data-v="23.885233333333336">+23.9%</td>
+          <td class="num pos" data-v="0.08493941170130373">8.5%</td>
+          <td title="Corporate bond (peer): HDFC Corporate Bond Fund regular plan (active) NAV 82.0471 on 26 Nov 2021 → 112.0000 on 26 Nov 2026 (+36.5%); 60 purchase / sale dates, each replayed on its own date"><span class="badge green">Out­performing</span>
+            <span class="sub">8.5% vs 7.1% Corporate bond (peer)</span></td>
+          <td class="num" data-v="1.3161484396045768">1.3%</td>
+        </tr>
+      
+        
+        <tr>
+          <td><a href="holdings/14.html">Narmada Corporate Bond Fund - Direct Plan - Growth</a>
+            <span class="sub">AMFI · 990201 · Active
+              · <span class="mono">INFZ11M01015</span></span></td>
+          <td>Varma Family Trust</td>
+          <td class="x">Debt</td>
+          <td class="x">CAMS</td>
+          <td class="num x" data-v="271076.1724">271,076.172</td>
+          <td class="num x" data-v="45.2841">45.28<span class="sub">26 Nov 2026</span></td>
+          <td class="num" data-v="10000000.0">₹1,00,00,000</td>
+          <td class="num" data-v="12275440.498578839">₹1,22,75,440</td>
+          <td class="num pos" data-v="2275440.498578839">₹22,75,440</td>
+          <td class="num pos" data-v="22.75440498578839">+22.8%</td>
+          <td class="num pos" data-v="0.07072767628513676">7.1%</td>
+          <td title="Corporate bond (peer): HDFC Corporate Bond Fund regular plan (active) NAV 89.9064 on 28 Nov 2023 → 112.0000 on 26 Nov 2026 (+24.6%)"><span class="badge blue">On par</span>
+            <span class="sub">7.1% vs 7.6% Corporate bond (peer)</span></td>
+          <td class="num" data-v="43.471153160474515">43.5%</td>
+        </tr>
+      
+        
+        <tr>
+          <td><a href="holdings/17.html">Public Provident Fund account</a>
+            <span class="sub">MANUAL
+              · no ISIN exists</span></td>
+          <td>Aditi Varma</td>
+          <td class="x">Debt</td>
+          <td class="x">Sahyadri Bank</td>
+          <td class="num x" data-v="0"><span class="muted" title="Held as an amount (capital calls / deposits), not units">—</span></td>
+          <td class="num x" data-v="0"><span class="muted">manual value</span></td>
+          <td class="num" data-v="900000.0">₹9,00,000</td>
+          <td class="num" data-v="1151998.05">₹11,51,998</td>
+          <td class="num pos" data-v="251998.05000000005">₹2,51,998</td>
+          <td class="num pos" data-v="27.99978333333334">+28.0%</td>
+          <td class="num pos" data-v="0.07094971814504968">7.1%</td>
+          <td title="Corporate bond (peer): HDFC Corporate Bond Fund regular plan (active) NAV 75.6585 on 27 Nov 2020 → 112.0000 on 26 Nov 2026 (+48.0%); 6 purchase / sale dates, each replayed on its own date"><span class="badge blue">On par</span>
+            <span class="sub">7.1% vs 7.0% Corporate bond (peer)</span></td>
+          <td class="num" data-v="4.079583431479769">4.1%</td>
+        </tr>
+      
+        
+        <tr>
+          <td><a href="holdings/19.html">Sukanya Samriddhi account</a>
+            <span class="sub">MANUAL
+              · no ISIN exists</span></td>
+          <td>Kiara Varma</td>
+          <td class="x">Debt</td>
+          <td class="x">Sahyadri Bank</td>
+          <td class="num x" data-v="0"><span class="muted" title="Held as an amount (capital calls / deposits), not units">—</span></td>
+          <td class="num x" data-v="0"><span class="muted">manual value</span></td>
+          <td class="num" data-v="600000.0">₹6,00,000</td>
+          <td class="num" data-v="731930.43">₹7,31,930</td>
+          <td class="num pos" data-v="131930.43000000005">₹1,31,930</td>
+          <td class="num pos" data-v="21.988405000000007">+22.0%</td>
+          <td class="num pos" data-v="0.08194163283881903">8.2%</td>
+          <td title="Corporate bond (peer): HDFC Corporate Bond Fund regular plan (active) NAV 84.8653 on 08 Dec 2022 → 112.0000 on 26 Nov 2026 (+32.0%); 4 purchase / sale dates, each replayed on its own date"><span class="badge blue">On par</span>
+            <span class="sub">8.2% vs 7.5% Corporate bond (peer)</span></td>
+          <td class="num" data-v="2.5919933243149695">2.6%</td>
+        </tr>
+      
+      </tbody>
+      <tfoot><tr><td>Total</td><td></td><td class="x"></td><td class="x"></td><td class="x"></td><td class="x"></td><td class="num">₹2,33,00,000</td><td class="num">₹2,82,38,129</td>
+        <td class="num pos">₹49,38,129</td><td class="num">+21.2%</td>
+        <td class="num">7.2%</td><td></td><td class="num">100.0%</td></tr></tfoot>
+    </table>
+    
+  </div>
+</div>
+
+    </main>
+  </div>
+</div>
+
+
+<script src="static/chart.umd.min.js"></script>
+<script src="static/demo.js"></script>
+<script src="static/app.js"></script>
+<script src="static/driver.js"></script>
+<script src="static/tour.js"></script>
+</body>
+</html>
