@@ -1,5 +1,7 @@
 # Quantvero Portfolio: public demo
 
+Current version: **1.1.0** · [Changelog](CHANGELOG.md) · [Releases](../../releases)
+
 Live at **https://quantvero.github.io/portfolio-demo/**
 
 A read-only demo of Quantvero Portfolio, a self-hosted wealth tracker for a family: mutual funds, listed shares,
