@@ -44,5 +44,18 @@
         "Alternate fund pages no longer show an empty red bar under the statement upload, and say plainly when no payout has been recorded, with buttons to record one."
       ]
     }
+  },
+  {
+    "version": "1.1.3",
+    "date": "2026-12-02",
+    "sections": {
+      "changed": [
+        "A holding's page now fits one screen: six headline numbers, a chart, and tabs for payouts, transactions, lots, details and how each number is worked out; recording a transaction, updating a value or reading a statement opens in a side panel instead of making the page longer.",
+        "Improvements to screens and layout and the public demo."
+      ],
+      "fixed": [
+        "Alternate fund pages now show committed, called (with a gauge), paid out, value now, TVPI and XIRR, plus a money-in and money-out chart, instead of units and open-lot gains that do not apply to a fund."
+      ]
+    }
   }
 ]

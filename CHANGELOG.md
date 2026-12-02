@@ -4,6 +4,17 @@ Every update to Quantvero Portfolio, newest first. The live demo always runs the
 
 Versions follow MAJOR.MINOR.PATCH: a new feature raises MINOR, fixes and improvements raise PATCH.
 
+## [1.1.3] - 2026-12-02
+
+### Changed
+
+- A holding's page now fits one screen: six headline numbers, a chart, and tabs for payouts, transactions, lots, details and how each number is worked out; recording a transaction, updating a value or reading a statement opens in a side panel instead of making the page longer.
+- Improvements to screens and layout and the public demo.
+
+### Fixed
+
+- Alternate fund pages now show committed, called (with a gauge), paid out, value now, TVPI and XIRR, plus a money-in and money-out chart, instead of units and open-lot gains that do not apply to a fund.
+
 ## [1.1.2] - 2026-12-02
 
 ### Changed
