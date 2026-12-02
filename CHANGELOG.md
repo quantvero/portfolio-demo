@@ -4,6 +4,17 @@ Every update to Quantvero Portfolio, newest first. The live demo always runs the
 
 Versions follow MAJOR.MINOR.PATCH: a new feature raises MINOR, fixes and improvements raise PATCH.
 
+## [1.1.2] - 2026-12-02
+
+### Changed
+
+- "Pending" on alternate fund pages now reads "still to be called", so it cannot be mistaken for a pending payout.
+- Improvements to screens and layout.
+
+### Fixed
+
+- Alternate fund pages no longer show an empty red bar under the statement upload, and say plainly when no payout has been recorded, with buttons to record one.
+
 ## [1.1.1] - 2026-12-02
 
 ### Changed
