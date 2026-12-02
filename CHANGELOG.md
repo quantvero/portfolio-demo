@@ -4,6 +4,18 @@ Every update to Quantvero Portfolio, newest first. The live demo always runs the
 
 Versions follow MAJOR.MINOR.PATCH: a new feature raises MINOR, fixes and improvements raise PATCH.
 
+## [1.1.5] - 2026-12-03
+
+### Changed
+
+- The home page now fits one screen: six headline numbers, how the portfolio has grown, your return against the market, and two cards side by side: a tabbed breakdown (by asset class, biggest holdings, payouts, net worth by quarter, year by year, how each number is worked out) and what needs your attention.
+- In the public demo, the home page's tabs, its chart switch and each single choice (a period, a benchmark, a grouping) now open a real page instead of the self-hosted panel.
+- Improvements to screens and layout and the public demo.
+
+### Fixed
+
+- The home page's income figure now adds fund payouts to dividends and interest, so it matches the breakdown shown under it; the weight bars in the breakdown now show; and on a phone the page no longer scrolls sideways.
+
 ## [1.1.4] - 2026-12-02
 
 ### Changed
