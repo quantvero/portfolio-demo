@@ -57,5 +57,17 @@
         "Alternate fund pages now show committed, called (with a gauge), paid out, value now, TVPI and XIRR, plus a money-in and money-out chart, instead of units and open-lot gains that do not apply to a fund."
       ]
     }
+  },
+  {
+    "version": "1.1.4",
+    "date": "2026-12-02",
+    "sections": {
+      "changed": [
+        "Improvements to the public demo."
+      ],
+      "fixed": [
+        "In the public demo, the pages that need your own install (importing, settings, account, adding or editing a holding) now open in the app's normal layout instead of an older one."
+      ]
+    }
   }
 ]

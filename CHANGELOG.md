@@ -4,6 +4,16 @@ Every update to Quantvero Portfolio, newest first. The live demo always runs the
 
 Versions follow MAJOR.MINOR.PATCH: a new feature raises MINOR, fixes and improvements raise PATCH.
 
+## [1.1.4] - 2026-12-02
+
+### Changed
+
+- Improvements to the public demo.
+
+### Fixed
+
+- In the public demo, the pages that need your own install (importing, settings, account, adding or editing a holding) now open in the app's normal layout instead of an older one.
+
 ## [1.1.3] - 2026-12-02
 
 ### Changed
