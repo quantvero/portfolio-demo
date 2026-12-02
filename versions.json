@@ -22,5 +22,14 @@
         "Internal improvements."
       ]
     }
+  },
+  {
+    "version": "1.1.1",
+    "date": "2026-12-02",
+    "sections": {
+      "changed": [
+        "Internal improvements."
+      ]
+    }
   }
 ]
