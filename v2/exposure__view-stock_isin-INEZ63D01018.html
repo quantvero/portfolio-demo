@@ -1,0 +1,354 @@
+
+<!doctype html>
+<html data-demo-static="1" data-demo-root=".." lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  
+  <title>Look-through &amp; equity exposure · Quantvero Portfolio</title>
+  <link rel="stylesheet" href="../static/app.css">
+  <link rel="stylesheet" href="../static/v2.css">
+  
+  <link rel="stylesheet" href="../static/v3_exec.css">
+  <link rel="stylesheet" href="../static/driver.css">
+  <link rel="stylesheet" href="../static/demo.css">
+  <link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
+</head>
+
+
+
+
+
+<body class="v2 v3 v3-light">
+<div class="v2-shell">
+  
+  <aside class="v2-side">
+    <a class="v2-brand" href="../v3/index.html" data-tour="brand"><span class="mark">Q</span>Quantvero Portfolio</a>
+    
+    <a class="v2-menu-btn no-print" href="#site-menu" role="button" aria-controls="site-menu" aria-expanded="false" data-site-menu-toggle>
+      <svg class="ico-open" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M3 5.5h14M3 10h14M3 14.5h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+      <svg class="ico-close" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+      <span>Menu</span><span class="count" aria-label="3 need review">3</span>
+    </a>
+    <div class="v2-side-menu" id="site-menu" data-site-menu>
+    <nav class="v2-nav" aria-label="Primary">
+      <div class="v2-nav-label">Core desk</div>
+      <a href="../v3/index.html" data-tour="nav-overview" class=""><span class="ico">◔</span>Overview &amp; alpha</a>
+      <a href="portfolio.html" data-tour="nav-holdings" class=""><span class="ico">▦</span>Holdings explorer</a>
+
+      <div class="v2-nav-label">Intelligence</div>
+      <a href="exposure__view-stock.html" class="on"><span class="ico">⌬</span>Risk &amp; look-through</a>
+      <div class="v2-subnav">
+        <a href="exposure__view-stock.html" class="on">By stock &amp; sector</a>
+        <a href="../lookthrough.html" class="">Overlap &amp; managers</a>
+        <a href="../allocation.html" class="">Allocation &amp; IPS</a>
+        <a href="advisors.html" class="">Advisor scorecard</a>
+      </div>
+
+      <a href="reports.html" data-tour="nav-reports" class=""><span class="ico">▤</span>Tax &amp; reports</a>
+      <div class="v2-subnav">
+        <a href="../tax.html" class="">Tax harvesting</a>
+        <a href="reports/cg_summary.html">Capital gains</a>
+        <a href="reports/xirr.html">XIRR &amp; cashflows</a>
+        <a href="reports/income.html">Income &amp; dividends</a>
+        <a href="payouts.html" class="">Payouts</a>
+        <a href="../history.html" class="">Net worth history</a>
+        <a href="../redemptions.html" class="">Redemptions</a>
+        <a href="alternates.html" class="">Alternates &amp; statements</a>
+      </div>
+
+      <div class="v2-nav-label">Back office</div>
+      <a href="../review.html" data-tour="nav-hygiene" class="">
+        <span class="ico">✓</span>Data hygiene
+        <span class="count" title="3 item(s) need your input">3</span>
+      </a>
+      <div class="v2-subnav">
+        <a href="../transactions.html" class="">Transactions</a>
+        <a href="../import.html" class="">Import &amp; reconcile</a>
+        
+        
+        <a href="../due-dates.html" class="">Due dates</a>
+        
+        <a href="../settings.html" data-tour="nav-settings" class="">Settings &amp; health</a>
+      </div>
+    </nav>
+    
+    
+    <div class="v2-ticker" data-ticker>
+      
+      <div class="tick" data-tick title="BSE Sensex: 02 Dec 2026">
+        <div><div class="name">BSE Sensex</div><span class="asof">02 Dec 2026</span></div>
+        <span class="pill ">▲ 0.98%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty 50 TRI: 02 Dec 2026">
+        <div><div class="name">Nifty 50 TRI</div><span class="asof">02 Dec 2026</span></div>
+        <span class="pill ">▲ 0.97%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty 500 TRI: 02 Dec 2026">
+        <div><div class="name">Nifty 500 TRI</div><span class="asof">02 Dec 2026</span></div>
+        <span class="pill ">▲ 0.97%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty Midcap 150 TRI: 02 Dec 2026">
+        <div><div class="name">Nifty Midcap 150 TRI</div><span class="asof">02 Dec 2026</span></div>
+        <span class="pill ">▲ 1.35%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty Smallcap 250 TRI: 02 Dec 2026">
+        <div><div class="name">Nifty Smallcap 250 TRI</div><span class="asof">02 Dec 2026</span></div>
+        <span class="pill ">▲ 2.19%</span>
+      </div>
+      
+      <div class="nav"><button type="button" data-tick-step="-1" aria-label="Previous index">‹</button><button type="button" data-tick-step="1" aria-label="Next index">›</button></div>
+    </div>
+    
+    <div class="v2-side-foot">
+      <span>Demo viewer</span>
+      <div>
+        <button type="button" class="v2-side-tour" data-tour-start>Take the tour</button>
+        <a href="../account.html">Account</a>
+      </div>
+    </div>
+    <a class="v2-menu-close" href="#" data-site-menu-close>Close menu</a>
+    </div>
+  </aside>
+  <div class="v2-main">
+    <header class="v2-top">
+      <form class="search-box desk-search" method="get" action="portfolio.html" data-demo-action="/v2/portfolio" role="search" data-desk-search>
+        <label class="sr-only" for="desk-search-q">Search your book</label>
+        <input id="desk-search-q" type="search" name="q" value=""
+               placeholder="Search name, ISIN, code, entity…"
+               aria-label="Search holdings, ISINs, codes or entities"
+               aria-autocomplete="list" aria-controls="desk-search-results" aria-expanded="false"
+               autocomplete="off" spellcheck="false" data-desk-search-input>
+        <div id="desk-search-results" class="desk-search-results" role="listbox" hidden></div>
+        <kbd class="desk-search-hint" aria-hidden="true">/</kbd>
+      </form>
+      <button type="button" class="btn tour-header-btn no-print" data-tour-start title="Product walkthrough">Take the 60-second tour</button>
+      <div class="spacer"></div>
+      
+      <a class="hygiene-pill" href="../review.html" title="3 item(s) need your input">
+        <span>⚠ 3<span class="hp-words"> need review</span></span>
+        <span class="go">→</span>
+      </a>
+      
+      
+      <a class="price-strip is-late" href="../settings.html#prices" title="Every day at 07:30 and 23:15 IST. 23:15: the day&#39;s mutual fund NAVs (AMFI publishes them by about 23:00) and NSE / BSE closing prices; 07:30: catches anything published late. Weekends and holidays keep the last price.">
+        <span class="dot-inline red"></span>NAV 02 Dec 2026<span class="ps-next"> · next today 23:15</span></a>
+      
+      <form method="post" action="../self-hosted.html" data-demo-action="/v2/prefs" class="no-print">
+        <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="next" value="/v2/exposure?view=stock&amp;isin=INEZ63D01018">
+        <input type="hidden" name="privacy" value="1">
+        <button class="btn" type="submit" title="Hide rupee amounts for screen sharing">Hide ₹</button>
+      </form>
+      <details class="v2-pick no-print">
+        <summary class="btn primary">+ Add</summary>
+        <div class="menu wide">
+          <a href="../holdings/new.html">+ New holding</a>
+          <a href="../transactions.html#add">⇄ Record transaction / CSV</a>
+          <a href="../import.html">⇩ Import sheet</a>
+          <a href="../export.xlsx">📊 Export workbook</a>
+        </div>
+      </details>
+      <form method="post" action="../self-hosted.html" data-demo-action="/v2/prefs" class="no-print">
+  <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="next" value="/v2/exposure?view=stock&amp;isin=INEZ63D01018">
+  <input type="hidden" name="detail" value="1">
+  <button class="v2-pick" type="submit" title="Show codes, sources, ratios and the notes under each name">Details</button>
+</form>
+      <a class="avatar" href="../account.html" title="Account &amp; security">D</a>
+    </header>
+    <main class="v2-content v2-record">
+      <div class="demo-ribbon no-print" role="note">
+  <span class="demo-tag">Demo</span>
+  <span>A made-up family portfolio. Names, prices and index levels are simulated, rebuilt 03 Dec 2026. Read-only: changes are not saved.</span>
+  <a class="demo-version" href="https://github.com/quantvero/portfolio-demo/blob/main/CHANGELOG.md" rel="noopener">v1.2.0 · what's new</a>
+  <a href="https://github.com/quantvero/portfolio-demo#self-hosting" rel="noopener">Get the self-hosted version →</a>
+</div>
+      
+        
+      
+      
+      
+<div class="v2-head">
+  <div><h1>Look-through &amp; equity exposure</h1><p>What the family owns underneath its stocks, ETFs and mutual funds (each fund's latest portfolio). Last look-through 03 Dec 2026.</p></div>
+</div>
+<nav class="tabs" aria-label="Look-through">
+  <a href="exposure__view-stock.html" class="active">By stock</a>
+  <a href="exposure__view-sector.html" class="">By sector</a>
+  <a href="exposure__view-cap.html" class="">By market cap</a>
+  <a href="../lookthrough.html" class="">Summary, overlap &amp; fund managers</a>
+</nav>
+
+<p class="muted lt-plan">Next automatic refresh: <strong>07 Dec 2026</strong> (next on 07 Dec 2026). <a href="../settings.html#lookthrough">Change the schedule</a></p>
+
+
+<div class="v2-card flush" id="drill">
+  <div class="v2-card-head"><div><h2>Coromandel Motors Ltd</h2>
+    <span class="sub">LargeCap · Automobiles · INEZ63D01018 · ₹25,33,639, 2.17% of the equity exposure, 1.31% of the portfolio</span>
+    </div>
+    <a class="btn sm no-print" href="exposure__view-stock.html">Close</a></div>
+  
+    
+    <div class="v2-table-wrap"><table class="v2t">
+      <thead><tr><th>Held through</th><th>Portfolio</th><th class="num">Weight in the fund</th><th class="num">Value of the stock</th><th class="num">Share of this stock</th></tr></thead>
+      <tbody>
+        <tr><td><a class="name" href="../holdings/5.html">Kaveri Nifty 50 Index Fund - Direct Plan - Growth</a></td><td>Varma Family Trust</td>
+          <td class="num">6.44%</td><td class="num">₹13,05,046</td><td class="num">51.5%</td></tr>
+      
+        <tr><td><a class="name" href="../holdings/7.html">Vindhya Value Fund - Direct Plan - Growth</a></td><td>Varma Family Trust</td>
+          <td class="num">10.31%</td><td class="num">₹7,74,790</td><td class="num">30.6%</td></tr>
+      
+        <tr><td><a class="name" href="../holdings/9.html">Tapti Focused Equity Fund - Direct Plan - Growth</a></td><td>Varma Ventures LLP</td>
+          <td class="num">6.19%</td><td class="num">₹3,70,664</td><td class="num">14.6%</td></tr>
+      
+        <tr><td><a class="name" href="../holdings/4.html">Nilgiri Small Cap Fund - Direct Plan - Growth</a></td><td>Aditi Varma</td>
+          <td class="num">1.94%</td><td class="num">₹64,684</td><td class="num">2.6%</td></tr>
+      
+        <tr><td><a class="name" href="../holdings/6.html">Ganga ELSS Tax Saver Fund - Direct Plan - Growth</a></td><td>Rohan Varma</td>
+          <td class="num">1.62%</td><td class="num">₹18,454</td><td class="num">0.7%</td></tr>
+      </tbody>
+    </table></div>
+    
+  
+</div>
+
+
+
+<div class="v2-card">
+  <div class="v2-card-head"><div><h2>Equity exposure by stock</h2>
+    <span class="sub">equity analysed ₹11.67 Cr of ₹19.33 Cr · 9% of it classified by estimate (fund portfolio not loaded)</span></div>
+    <a class="sub" href="../lookthrough.html">Fund portfolios and method →</a></div>
+  <div class="v2-donut">
+    <div class="chart-box"><canvas data-chart="v2donut" data-src="alloc" aria-label="Equity exposure"></canvas></div>
+    <ul class="v2-legend"><li><span class="sw c0"></span><span>Sundarban Chemicals Ltd</span><span class="v">4.6%</span></li><li><span class="sw c1"></span><span>Nalanda Insurance Ltd</span><span class="v">4.1%</span></li><li><span class="sw c2"></span><span>Brahmaputra Consumer Ltd</span><span class="v">3.8%</span></li><li><span class="sw c3"></span><span>Bastar Mining Ltd</span><span class="v">3.3%</span></li><li><span class="sw c4"></span><span>Pench Paints Ltd</span><span class="v">3.3%</span></li><li><span class="sw c5"></span><span>Thar Renewable Energy Ltd</span><span class="v">3.3%</span></li><li><span class="sw c6"></span><span>Sahyadri Bank Ltd</span><span class="v">3.2%</span></li><li><span class="sw c7"></span><span>Garhwal Hotels Ltd</span><span class="v">3.1%</span></li><li><span class="sw c8"></span><span>Brahmaputra Consumer Ltd</span><span class="v">3.1%</span></li><li><span class="sw c9"></span><span>Malabar Pharma Ltd</span><span class="v">2.9%</span></li></ul>
+  </div>
+</div>
+<div class="v2-card flush">
+  <div class="v2-card-head"><div><h2>Stock-wise details</h2><span class="sub">the 34 largest stocks underneath, direct and through funds</span></div></div>
+  <div class="v2-table-wrap">
+    <table class="v2t" id="exp-table">
+      <thead><tr><th>Stock</th><th class="num">Current value</th><th class="num">% of equity exposure</th><th class="num">% of portfolio</th></tr></thead>
+      <tbody>
+        <tr class="rowlink" data-href="exposure__view-stock_isin-INEZ68D01017.html#drill"><td><a class="name" href="exposure__view-stock_isin-INEZ68D01017.html#drill" title="Which holdings it comes through">Sundarban Chemicals Ltd</a><span class="sub">SmallCap · held via 10 holdings</span></td><td class="num">₹53,11,199</td>
+          <td class="num">4.55%</td><td class="num">2.75%</td></tr>
+      
+        <tr class="rowlink" data-href="exposure__view-stock_isin-INEZ76D01010.html#drill"><td><a class="name" href="exposure__view-stock_isin-INEZ76D01010.html#drill" title="Which holdings it comes through">Nalanda Insurance Ltd</a><span class="sub">LargeCap · held via 7 holdings</span></td><td class="num">₹47,55,517</td>
+          <td class="num">4.08%</td><td class="num">2.46%</td></tr>
+      
+        <tr class="rowlink" data-href="exposure__view-stock_isin-INEZ64D01016.html#drill"><td><a class="name" href="exposure__view-stock_isin-INEZ64D01016.html#drill" title="Which holdings it comes through">Brahmaputra Consumer Ltd</a><span class="sub">LargeCap · held via 8 holdings</span></td><td class="num">₹43,81,998</td>
+          <td class="num">3.76%</td><td class="num">2.27%</td></tr>
+      
+        <tr class="rowlink" data-href="exposure__view-stock_isin-INEZ74D01015.html#drill"><td><a class="name" href="exposure__view-stock_isin-INEZ74D01015.html#drill" title="Which holdings it comes through">Bastar Mining Ltd</a><span class="sub">MidCap · held via 7 holdings</span></td><td class="num">₹38,54,571</td>
+          <td class="num">3.30%</td><td class="num">1.99%</td></tr>
+      
+        <tr class="rowlink" data-href="exposure__view-stock_isin-INEZ81D01010.html#drill"><td><a class="name" href="exposure__view-stock_isin-INEZ81D01010.html#drill" title="Which holdings it comes through">Pench Paints Ltd</a><span class="sub">LargeCap · held via 7 holdings</span></td><td class="num">₹38,23,095</td>
+          <td class="num">3.28%</td><td class="num">1.98%</td></tr>
+      
+        <tr class="rowlink" data-href="exposure__view-stock_isin-INEZ69D01015.html#drill"><td><a class="name" href="exposure__view-stock_isin-INEZ69D01015.html#drill" title="Which holdings it comes through">Thar Renewable Energy Ltd</a><span class="sub">SmallCap · held via 8 holdings</span></td><td class="num">₹38,00,340</td>
+          <td class="num">3.26%</td><td class="num">1.97%</td></tr>
+      
+        <tr class="rowlink" data-href="exposure__view-stock_isin-INEZ60D01014.html#drill"><td><a class="name" href="exposure__view-stock_isin-INEZ60D01014.html#drill" title="Which holdings it comes through">Sahyadri Bank Ltd</a><span class="sub">LargeCap · held via 10 holdings</span></td><td class="num">₹37,02,757</td>
+          <td class="num">3.17%</td><td class="num">1.92%</td></tr>
+      
+        <tr class="rowlink" data-href="exposure__view-stock_isin-INEZ73D01017.html#drill"><td><a class="name" href="exposure__view-stock_isin-INEZ73D01017.html#drill" title="Which holdings it comes through">Garhwal Hotels Ltd</a><span class="sub">MidCap · held via 6 holdings</span></td><td class="num">₹36,45,158</td>
+          <td class="num">3.12%</td><td class="num">1.89%</td></tr>
+      
+        <tr class="rowlink" data-href="exposure__view-stock_isin-INEZ10D01019.html#drill"><td><a class="name" href="exposure__view-stock_isin-INEZ10D01019.html#drill" title="Which holdings it comes through">Brahmaputra Consumer Ltd</a><span class="sub">LargeCap · held via direct</span></td><td class="num">₹36,19,175</td>
+          <td class="num">3.10%</td><td class="num">1.87%</td></tr>
+      
+        <tr class="rowlink" data-href="exposure__view-stock_isin-INEZ65D01013.html#drill"><td><a class="name" href="exposure__view-stock_isin-INEZ65D01013.html#drill" title="Which holdings it comes through">Malabar Pharma Ltd</a><span class="sub">MidCap · held via 6 holdings</span></td><td class="num">₹33,81,431</td>
+          <td class="num">2.90%</td><td class="num">1.75%</td></tr>
+      
+        <tr class="rowlink" data-href="exposure__view-stock_isin-INEZ78D01016.html#drill"><td><a class="name" href="exposure__view-stock_isin-INEZ78D01016.html#drill" title="Which holdings it comes through">Sunderbani Textiles Ltd</a><span class="sub">SmallCap · held via 8 holdings</span></td><td class="num">₹32,38,709</td>
+          <td class="num">2.78%</td><td class="num">1.68%</td></tr>
+      
+        <tr class="rowlink" data-href="exposure__view-stock_isin-INEZ80D01012.html#drill"><td><a class="name" href="exposure__view-stock_isin-INEZ80D01012.html#drill" title="Which holdings it comes through">Ajanta Healthcare Ltd</a><span class="sub">MidCap · held via 7 holdings</span></td><td class="num">₹31,21,187</td>
+          <td class="num">2.67%</td><td class="num">1.61%</td></tr>
+      
+        <tr class="rowlink" data-href="exposure__view-stock_isin-INEZ72D01019.html#drill"><td><a class="name" href="exposure__view-stock_isin-INEZ72D01019.html#drill" title="Which holdings it comes through">Narmada Finance Ltd</a><span class="sub">LargeCap · held via 5 holdings</span></td><td class="num">₹30,37,261</td>
+          <td class="num">2.60%</td><td class="num">1.57%</td></tr>
+      
+        <tr class="rowlink" data-href="exposure__view-stock_isin-INEZ70D01013.html#drill"><td><a class="name" href="exposure__view-stock_isin-INEZ70D01013.html#drill" title="Which holdings it comes through">Konkan Logistics Ltd</a><span class="sub">MidCap · held via 6 holdings</span></td><td class="num">₹28,44,400</td>
+          <td class="num">2.44%</td><td class="num">1.47%</td></tr>
+      
+        <tr class="rowlink" data-href="exposure__view-stock_isin-INEZ75D01012.html#drill"><td><a class="name" href="exposure__view-stock_isin-INEZ75D01012.html#drill" title="Which holdings it comes through">Chilika Foods Ltd</a><span class="sub">SmallCap · held via 6 holdings</span></td><td class="num">₹27,48,804</td>
+          <td class="num">2.36%</td><td class="num">1.42%</td></tr>
+      
+        <tr class="rowlink" data-href="exposure__view-stock_isin-INEZ83D01016.html#drill"><td><a class="name" href="exposure__view-stock_isin-INEZ83D01016.html#drill" title="Which holdings it comes through">Rann Realty Ltd</a><span class="sub">SmallCap · held via 7 holdings</span></td><td class="num">₹27,24,754</td>
+          <td class="num">2.33%</td><td class="num">1.41%</td></tr>
+      
+        <tr class="rowlink" data-href="exposure__view-stock_isin-INEZ06D01017.html#drill"><td><a class="name" href="exposure__view-stock_isin-INEZ06D01017.html#drill" title="Which holdings it comes through">Sahyadri Bank Ltd</a><span class="sub">LargeCap · held via direct</span></td><td class="num">₹27,22,247</td>
+          <td class="num">2.33%</td><td class="num">1.41%</td></tr>
+      
+        <tr class="rowlink" data-href="exposure__view-stock_isin-INEZ67D01019.html#drill"><td><a class="name" href="exposure__view-stock_isin-INEZ67D01019.html#drill" title="Which holdings it comes through">Vidarbha Steel Ltd</a><span class="sub">SmallCap · held via 7 holdings</span></td><td class="num">₹27,21,124</td>
+          <td class="num">2.33%</td><td class="num">1.41%</td></tr>
+      
+        <tr class="rowlink" data-href="exposure__view-stock_isin-INEZ66D01011.html#drill"><td><a class="name" href="exposure__view-stock_isin-INEZ66D01011.html#drill" title="Which holdings it comes through">Kutch Cement Ltd</a><span class="sub">MidCap · held via 6 holdings</span></td><td class="num">₹26,51,125</td>
+          <td class="num">2.27%</td><td class="num">1.37%</td></tr>
+      
+        <tr class="rowlink" data-href="exposure__view-stock_isin-INEZ63D01018.html#drill"><td><a class="name" href="exposure__view-stock_isin-INEZ63D01018.html#drill" title="Which holdings it comes through">Coromandel Motors Ltd</a><span class="sub">LargeCap · held via 5 holdings</span></td><td class="num">₹25,33,639</td>
+          <td class="num">2.17%</td><td class="num">1.31%</td></tr>
+      
+        <tr class="rowlink" data-href="exposure__view-stock_isin-INEZ79D01014.html#drill"><td><a class="name" href="exposure__view-stock_isin-INEZ79D01014.html#drill" title="Which holdings it comes through">Kaziranga Retail Ltd</a><span class="sub">MidCap · held via 8 holdings</span></td><td class="num">₹23,76,305</td>
+          <td class="num">2.04%</td><td class="num">1.23%</td></tr>
+      
+        <tr class="rowlink" data-href="exposure__view-stock_isin-INEZ77D01018.html#drill"><td><a class="name" href="exposure__view-stock_isin-INEZ77D01018.html#drill" title="Which holdings it comes through">Hampi Engineering Ltd</a><span class="sub">LargeCap · held via 5 holdings</span></td><td class="num">₹22,37,305</td>
+          <td class="num">1.92%</td><td class="num">1.16%</td></tr>
+      
+        <tr class="rowlink" data-href="exposure__view-stock_isin-INEZ07D01015.html#drill"><td><a class="name" href="exposure__view-stock_isin-INEZ07D01015.html#drill" title="Which holdings it comes through">Deccan Infotech Ltd</a><span class="sub">LargeCap · held via direct</span></td><td class="num">₹22,27,023</td>
+          <td class="num">1.91%</td><td class="num">1.15%</td></tr>
+      
+        <tr class="rowlink" data-href="exposure__view-stock_isin-INEZ71D01011.html#drill"><td><a class="name" href="exposure__view-stock_isin-INEZ71D01011.html#drill" title="Which holdings it comes through">Lakshadweep Telecom Ltd</a><span class="sub">SmallCap · held via 7 holdings</span></td><td class="num">₹22,12,601</td>
+          <td class="num">1.90%</td><td class="num">1.14%</td></tr>
+      
+        <tr class="rowlink" data-href="exposure__view-stock_isin-INEZ61D01012.html#drill"><td><a class="name" href="exposure__view-stock_isin-INEZ61D01012.html#drill" title="Which holdings it comes through">Deccan Infotech Ltd</a><span class="sub">LargeCap · held via 6 holdings</span></td><td class="num">₹22,12,199</td>
+          <td class="num">1.90%</td><td class="num">1.14%</td></tr>
+      
+        <tr class="rowlink" data-href="exposure__view-stock_isin-INEZ08D01013.html#drill"><td><a class="name" href="exposure__view-stock_isin-INEZ08D01013.html#drill" title="Which holdings it comes through">Indus Valley Power Ltd</a><span class="sub">LargeCap · held via direct</span></td><td class="num">₹21,75,051</td>
+          <td class="num">1.86%</td><td class="num">1.13%</td></tr>
+      
+        <tr class="rowlink" data-href="exposure__view-stock_isin-INEZ09D01011.html#drill"><td><a class="name" href="exposure__view-stock_isin-INEZ09D01011.html#drill" title="Which holdings it comes through">Coromandel Motors Ltd</a><span class="sub">LargeCap · held via direct</span></td><td class="num">₹20,21,688</td>
+          <td class="num">1.73%</td><td class="num">1.05%</td></tr>
+      
+        <tr class="rowlink" data-href="exposure__view-stock_isin-INEZ62D01010.html#drill"><td><a class="name" href="exposure__view-stock_isin-INEZ62D01010.html#drill" title="Which holdings it comes through">Indus Valley Power Ltd</a><span class="sub">LargeCap · held via 7 holdings</span></td><td class="num">₹15,67,096</td>
+          <td class="num">1.34%</td><td class="num">0.81%</td></tr>
+      
+        <tr class="rowlink" data-href="exposure__view-stock_isin-INEZ12D01015.html#drill"><td><a class="name" href="exposure__view-stock_isin-INEZ12D01015.html#drill" title="Which holdings it comes through">Kutch Cement Ltd</a><span class="sub">MidCap · held via direct</span></td><td class="num">₹14,74,922</td>
+          <td class="num">1.26%</td><td class="num">0.76%</td></tr>
+      
+        <tr class="rowlink" data-href="exposure__view-stock_isin-INEZ82D01018.html#drill"><td><a class="name" href="exposure__view-stock_isin-INEZ82D01018.html#drill" title="Which holdings it comes through">Simlipal Gas Ltd</a><span class="sub">MidCap · held via 6 holdings</span></td><td class="num">₹12,94,994</td>
+          <td class="num">1.11%</td><td class="num">0.67%</td></tr>
+      
+        <tr class="rowlink" data-href="exposure__view-stock_isin-INEZ11D01017.html#drill"><td><a class="name" href="exposure__view-stock_isin-INEZ11D01017.html#drill" title="Which holdings it comes through">Malabar Pharma Ltd</a><span class="sub">MidCap · held via direct</span></td><td class="num">₹7,57,342</td>
+          <td class="num">0.65%</td><td class="num">0.39%</td></tr>
+      
+        <tr class="rowlink" data-href="exposure__view-stock_isin-INEZ15D01018.html#drill"><td><a class="name" href="exposure__view-stock_isin-INEZ15D01018.html#drill" title="Which holdings it comes through">Thar Renewable Energy Ltd</a><span class="sub">SmallCap · held via direct</span></td><td class="num">₹6,27,490</td>
+          <td class="num">0.54%</td><td class="num">0.32%</td></tr>
+      
+        <tr class="rowlink" data-href="exposure__view-stock_isin-INEZ13D01013.html#drill"><td><a class="name" href="exposure__view-stock_isin-INEZ13D01013.html#drill" title="Which holdings it comes through">Vidarbha Steel Ltd</a><span class="sub">SmallCap · held via direct</span></td><td class="num">₹6,03,652</td>
+          <td class="num">0.52%</td><td class="num">0.31%</td></tr>
+      
+        <tr class="rowlink" data-href="exposure__view-stock_isin-INEZ14D01011.html#drill"><td><a class="name" href="exposure__view-stock_isin-INEZ14D01011.html#drill" title="Which holdings it comes through">Sundarban Chemicals Ltd</a><span class="sub">SmallCap · held via direct</span></td><td class="num">₹5,57,630</td>
+          <td class="num">0.48%</td><td class="num">0.29%</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+
+
+    </main>
+  </div>
+</div>
+<script type="application/json" id="chart-data">{"alloc": {"labels": ["Sundarban Chemicals Ltd", "Nalanda Insurance Ltd", "Brahmaputra Consumer Ltd", "Bastar Mining Ltd", "Pench Paints Ltd", "Thar Renewable Energy Ltd", "Sahyadri Bank Ltd", "Garhwal Hotels Ltd", "Brahmaputra Consumer Ltd", "Malabar Pharma Ltd", "Others"], "links": ["/v2/exposure?view=stock\u0026isin=INEZ68D01017", "/v2/exposure?view=stock\u0026isin=INEZ76D01010", "/v2/exposure?view=stock\u0026isin=INEZ64D01016", "/v2/exposure?view=stock\u0026isin=INEZ74D01015", "/v2/exposure?view=stock\u0026isin=INEZ81D01010", "/v2/exposure?view=stock\u0026isin=INEZ69D01015", "/v2/exposure?view=stock\u0026isin=INEZ60D01014", "/v2/exposure?view=stock\u0026isin=INEZ73D01017", "/v2/exposure?view=stock\u0026isin=INEZ10D01019", "/v2/exposure?view=stock\u0026isin=INEZ65D01013", ""], "values": [5311199, 4755517, 4381998, 3854571, 3823095, 3800340, 3702757, 3645158, 3619175, 3381431, 50688546]}}</script>
+
+<script src="../static/chart.umd.min.js"></script>
+<script src="../static/demo.js"></script>
+<script src="../static/app.js"></script>
+<script src="../static/driver.js"></script>
+<script src="../static/tour.js"></script>
+</body>
+</html>

@@ -1,0 +1,255 @@
+
+<!doctype html>
+<html data-demo-static="1" data-demo-root=".." lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  
+  <title>Reports · Quantvero Portfolio</title>
+  <link rel="stylesheet" href="../static/app.css">
+  <link rel="stylesheet" href="../static/v2.css">
+  
+  <link rel="stylesheet" href="../static/v3_exec.css">
+  <link rel="stylesheet" href="../static/driver.css">
+  <link rel="stylesheet" href="../static/demo.css">
+  <link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
+</head>
+
+
+
+
+
+<body class="v2 v3 v3-light">
+<div class="v2-shell">
+  
+  <aside class="v2-side">
+    <a class="v2-brand" href="../v3/index.html" data-tour="brand"><span class="mark">Q</span>Quantvero Portfolio</a>
+    
+    <a class="v2-menu-btn no-print" href="#site-menu" role="button" aria-controls="site-menu" aria-expanded="false" data-site-menu-toggle>
+      <svg class="ico-open" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M3 5.5h14M3 10h14M3 14.5h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+      <svg class="ico-close" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+      <span>Menu</span><span class="count" aria-label="3 need review">3</span>
+    </a>
+    <div class="v2-side-menu" id="site-menu" data-site-menu>
+    <nav class="v2-nav" aria-label="Primary">
+      <div class="v2-nav-label">Core desk</div>
+      <a href="../v3/index.html" data-tour="nav-overview" class=""><span class="ico">◔</span>Overview &amp; alpha</a>
+      <a href="portfolio.html" data-tour="nav-holdings" class=""><span class="ico">▦</span>Holdings explorer</a>
+
+      <div class="v2-nav-label">Intelligence</div>
+      <a href="exposure__view-stock.html" class=""><span class="ico">⌬</span>Risk &amp; look-through</a>
+      <div class="v2-subnav">
+        <a href="exposure__view-stock.html" class="">By stock &amp; sector</a>
+        <a href="../lookthrough.html" class="">Overlap &amp; managers</a>
+        <a href="../allocation.html" class="">Allocation &amp; IPS</a>
+        <a href="advisors.html" class="">Advisor scorecard</a>
+      </div>
+
+      <a href="reports.html" data-tour="nav-reports" class="on"><span class="ico">▤</span>Tax &amp; reports</a>
+      <div class="v2-subnav">
+        <a href="../tax.html" class="">Tax harvesting</a>
+        <a href="reports/cg_summary.html">Capital gains</a>
+        <a href="reports/xirr.html">XIRR &amp; cashflows</a>
+        <a href="reports/income.html">Income &amp; dividends</a>
+        <a href="payouts.html" class="">Payouts</a>
+        <a href="../history.html" class="">Net worth history</a>
+        <a href="../redemptions.html" class="">Redemptions</a>
+        <a href="alternates.html" class="">Alternates &amp; statements</a>
+      </div>
+
+      <div class="v2-nav-label">Back office</div>
+      <a href="../review.html" data-tour="nav-hygiene" class="">
+        <span class="ico">✓</span>Data hygiene
+        <span class="count" title="3 item(s) need your input">3</span>
+      </a>
+      <div class="v2-subnav">
+        <a href="../transactions.html" class="">Transactions</a>
+        <a href="../import.html" class="">Import &amp; reconcile</a>
+        
+        
+        <a href="../due-dates.html" class="">Due dates</a>
+        
+        <a href="../settings.html" data-tour="nav-settings" class="">Settings &amp; health</a>
+      </div>
+    </nav>
+    
+    
+    <div class="v2-ticker" data-ticker>
+      
+      <div class="tick" data-tick title="BSE Sensex: 02 Dec 2026">
+        <div><div class="name">BSE Sensex</div><span class="asof">02 Dec 2026</span></div>
+        <span class="pill ">▲ 0.98%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty 50 TRI: 02 Dec 2026">
+        <div><div class="name">Nifty 50 TRI</div><span class="asof">02 Dec 2026</span></div>
+        <span class="pill ">▲ 0.97%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty 500 TRI: 02 Dec 2026">
+        <div><div class="name">Nifty 500 TRI</div><span class="asof">02 Dec 2026</span></div>
+        <span class="pill ">▲ 0.97%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty Midcap 150 TRI: 02 Dec 2026">
+        <div><div class="name">Nifty Midcap 150 TRI</div><span class="asof">02 Dec 2026</span></div>
+        <span class="pill ">▲ 1.35%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty Smallcap 250 TRI: 02 Dec 2026">
+        <div><div class="name">Nifty Smallcap 250 TRI</div><span class="asof">02 Dec 2026</span></div>
+        <span class="pill ">▲ 2.19%</span>
+      </div>
+      
+      <div class="nav"><button type="button" data-tick-step="-1" aria-label="Previous index">‹</button><button type="button" data-tick-step="1" aria-label="Next index">›</button></div>
+    </div>
+    
+    <div class="v2-side-foot">
+      <span>Demo viewer</span>
+      <div>
+        <button type="button" class="v2-side-tour" data-tour-start>Take the tour</button>
+        <a href="../account.html">Account</a>
+      </div>
+    </div>
+    <a class="v2-menu-close" href="#" data-site-menu-close>Close menu</a>
+    </div>
+  </aside>
+  <div class="v2-main">
+    <header class="v2-top">
+      <form class="search-box desk-search" method="get" action="portfolio.html" data-demo-action="/v2/portfolio" role="search" data-desk-search>
+        <label class="sr-only" for="desk-search-q">Search your book</label>
+        <input id="desk-search-q" type="search" name="q" value=""
+               placeholder="Search name, ISIN, code, entity…"
+               aria-label="Search holdings, ISINs, codes or entities"
+               aria-autocomplete="list" aria-controls="desk-search-results" aria-expanded="false"
+               autocomplete="off" spellcheck="false" data-desk-search-input>
+        <div id="desk-search-results" class="desk-search-results" role="listbox" hidden></div>
+        <kbd class="desk-search-hint" aria-hidden="true">/</kbd>
+      </form>
+      <button type="button" class="btn tour-header-btn no-print" data-tour-start title="Product walkthrough">Take the 60-second tour</button>
+      <div class="spacer"></div>
+      
+      <a class="hygiene-pill" href="../review.html" title="3 item(s) need your input">
+        <span>⚠ 3<span class="hp-words"> need review</span></span>
+        <span class="go">→</span>
+      </a>
+      
+      
+      <a class="price-strip is-late" href="../settings.html#prices" title="Every day at 07:30 and 23:15 IST. 23:15: the day&#39;s mutual fund NAVs (AMFI publishes them by about 23:00) and NSE / BSE closing prices; 07:30: catches anything published late. Weekends and holidays keep the last price.">
+        <span class="dot-inline red"></span>NAV 02 Dec 2026<span class="ps-next"> · next today 23:15</span></a>
+      
+      <form method="post" action="../self-hosted.html" data-demo-action="/v2/prefs" class="no-print">
+        <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="next" value="/v2/reports">
+        <input type="hidden" name="privacy" value="1">
+        <button class="btn" type="submit" title="Hide rupee amounts for screen sharing">Hide ₹</button>
+      </form>
+      <details class="v2-pick no-print">
+        <summary class="btn primary">+ Add</summary>
+        <div class="menu wide">
+          <a href="../holdings/new.html">+ New holding</a>
+          <a href="../transactions.html#add">⇄ Record transaction / CSV</a>
+          <a href="../import.html">⇩ Import sheet</a>
+          <a href="../export.xlsx">📊 Export workbook</a>
+        </div>
+      </details>
+      <form method="post" action="../self-hosted.html" data-demo-action="/v2/prefs" class="no-print">
+  <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="next" value="/v2/reports">
+  <input type="hidden" name="detail" value="1">
+  <button class="v2-pick" type="submit" title="Show codes, sources, ratios and the notes under each name">Details</button>
+</form>
+      <a class="avatar" href="../account.html" title="Account &amp; security">D</a>
+    </header>
+    <main class="v2-content v2-record">
+      <div class="demo-ribbon no-print" role="note">
+  <span class="demo-tag">Demo</span>
+  <span>A made-up family portfolio. Names, prices and index levels are simulated, rebuilt 03 Dec 2026. Read-only: changes are not saved.</span>
+  <a class="demo-version" href="https://github.com/quantvero/portfolio-demo/blob/main/CHANGELOG.md" rel="noopener">v1.2.0 · what's new</a>
+  <a href="https://github.com/quantvero/portfolio-demo#self-hosting" rel="noopener">Get the self-hosted version →</a>
+</div>
+      
+        
+      
+      
+      
+<div class="v2-head"><div><h1>Reports</h1><p>The whole family, every holding in it, alternates included. Each one prints (or saves as PDF from the print dialog) and downloads as Excel.</p></div></div>
+<div class="v2-grid c2">
+  
+  <div class="v2-card flush">
+    <div class="v2-card-head"><h2>Performance</h2></div>
+    <div class="v2-table-wrap"><table class="v2t">
+      <tbody>
+        <tr class="rowlink" data-href="reports/summary.html"><td><a class="name" href="reports/summary.html">Portfolio summary</a><span class="sub">What every portfolio held and was worth on any date.</span></td>
+          <td class="num no-print"><a class="btn sm" href="reports/summary.xlsx" title="Portfolio summary as Excel, with its default dates">Excel</a></td></tr>
+      
+        <tr class="rowlink" data-href="reports/xirr.html"><td><a class="name" href="reports/xirr.html">XIRR report</a><span class="sub">XIRR all to date: the whole portfolio, each asset class and each holding.</span></td>
+          <td class="num no-print"><a class="btn sm" href="reports/xirr.xlsx" title="XIRR report as Excel, with its default dates">Excel</a></td></tr>
+      </tbody>
+    </table></div>
+  </div>
+  
+  <div class="v2-card flush">
+    <div class="v2-card-head"><h2>Capital gains</h2></div>
+    <div class="v2-table-wrap"><table class="v2t">
+      <tbody>
+        <tr class="rowlink" data-href="reports/cg_summary.html"><td><a class="name" href="reports/cg_summary.html">Capital gains summary</a><span class="sub">A financial year&#39;s realised gains by tax type, short and long term.</span></td>
+          <td class="num no-print"><a class="btn sm" href="reports/cg_summary.xlsx" title="Capital gains summary as Excel, with its default dates">Excel</a></td></tr>
+      
+        <tr class="rowlink" data-href="reports/cg_detail.html"><td><a class="name" href="reports/cg_detail.html">Capital gains detailed</a><span class="sub">Every sale in a financial year lot by lot, with the Sec 112A grandfathered cost.</span></td>
+          <td class="num no-print"><a class="btn sm" href="reports/cg_detail.xlsx" title="Capital gains detailed as Excel, with its default dates">Excel</a></td></tr>
+      
+        <tr class="rowlink" data-href="reports/unrealised.html"><td><a class="name" href="reports/unrealised.html">Unrealised capital gains</a><span class="sub">Open lots: notional gain, short or long term, and when each turns long term.</span></td>
+          <td class="num no-print"><a class="btn sm" href="reports/unrealised.xlsx" title="Unrealised capital gains as Excel, with its default dates">Excel</a></td></tr>
+      </tbody>
+    </table></div>
+  </div>
+  
+  <div class="v2-card flush">
+    <div class="v2-card-head"><h2>Transactions</h2></div>
+    <div class="v2-table-wrap"><table class="v2t">
+      <tbody>
+        <tr class="rowlink" data-href="reports/holding_period.html"><td><a class="name" href="reports/holding_period.html">Holding period</a><span class="sub">How long each open lot has been held.</span></td>
+          <td class="num no-print"><a class="btn sm" href="reports/holding_period.xlsx" title="Holding period as Excel, with its default dates">Excel</a></td></tr>
+      
+        <tr class="rowlink" data-href="reports/transactions.html"><td><a class="name" href="reports/transactions.html">Transaction register</a><span class="sub">Every transaction between two dates.</span></td>
+          <td class="num no-print"><a class="btn sm" href="reports/transactions.xlsx" title="Transaction register as Excel, with its default dates">Excel</a></td></tr>
+      
+        <tr class="rowlink" data-href="reports/stock_register.html"><td><a class="name" href="reports/stock_register.html">Stock register</a><span class="sub">Each holding over a period: opening, bought, sold, income, closing and gain.</span></td>
+          <td class="num no-print"><a class="btn sm" href="reports/stock_register.xlsx" title="Stock register as Excel, with its default dates">Excel</a></td></tr>
+      </tbody>
+    </table></div>
+  </div>
+  
+  <div class="v2-card flush">
+    <div class="v2-card-head"><h2>Income</h2></div>
+    <div class="v2-table-wrap"><table class="v2t">
+      <tbody>
+        <tr class="rowlink" data-href="reports/income.html"><td><a class="name" href="reports/income.html">Income report</a><span class="sub">Dividends, interest and distributions received between two dates.</span></td>
+          <td class="num no-print"><a class="btn sm" href="reports/income.xlsx" title="Income report as Excel, with its default dates">Excel</a></td></tr>
+      </tbody>
+    </table></div>
+  </div>
+  
+  <div class="v2-card flush">
+    <div class="v2-card-head"><h2>Other pages</h2></div>
+    <div class="v2-table-wrap"><table class="v2t"><tbody>
+      <tr><td><a class="name" href="../tax.html">Tax harvesting</a><span class="sub">losses to book and the LTCG exemption left this year</span></td></tr>
+      <tr><td><a class="name" href="../performance.html">Benchmark, holding by holding</a><span class="sub">each holding against its own index</span></td></tr>
+      <tr><td><a class="name" href="advisors.html">Manage advisors</a><span class="sub">tag holdings to an advisor; Holdings and Performance group by it</span></td></tr>
+      <tr><td><a class="name" href="../export.xlsx">Full workbook</a><span class="sub">everything, to rebuild the portfolio elsewhere</span></td></tr>
+    </tbody></table></div>
+  </div>
+</div>
+
+    </main>
+  </div>
+</div>
+
+
+<script src="../static/chart.umd.min.js"></script>
+<script src="../static/demo.js"></script>
+<script src="../static/app.js"></script>
+<script src="../static/driver.js"></script>
+<script src="../static/tour.js"></script>
+</body>
+</html>

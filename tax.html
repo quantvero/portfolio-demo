@@ -1,0 +1,308 @@
+
+<!doctype html>
+<html data-demo-static="1" data-demo-root="." lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  
+  <title>Tax harvesting · Quantvero Portfolio</title>
+  <link rel="stylesheet" href="static/app.css">
+  <link rel="stylesheet" href="static/v2.css">
+  
+  <link rel="stylesheet" href="static/v3_exec.css">
+  <link rel="stylesheet" href="static/driver.css">
+  <link rel="stylesheet" href="static/demo.css">
+  <link rel="icon" href="static/favicon.svg" type="image/svg+xml">
+</head>
+
+
+
+
+
+<body class="v2 v3 v3-light">
+<div class="v2-shell">
+  
+  <aside class="v2-side">
+    <a class="v2-brand" href="v3/index.html" data-tour="brand"><span class="mark">Q</span>Quantvero Portfolio</a>
+    
+    <a class="v2-menu-btn no-print" href="#site-menu" role="button" aria-controls="site-menu" aria-expanded="false" data-site-menu-toggle>
+      <svg class="ico-open" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M3 5.5h14M3 10h14M3 14.5h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+      <svg class="ico-close" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+      <span>Menu</span><span class="count" aria-label="3 need review">3</span>
+    </a>
+    <div class="v2-side-menu" id="site-menu" data-site-menu>
+    <nav class="v2-nav" aria-label="Primary">
+      <div class="v2-nav-label">Core desk</div>
+      <a href="v3/index.html" data-tour="nav-overview" class=""><span class="ico">◔</span>Overview &amp; alpha</a>
+      <a href="v2/portfolio.html" data-tour="nav-holdings" class=""><span class="ico">▦</span>Holdings explorer</a>
+
+      <div class="v2-nav-label">Intelligence</div>
+      <a href="v2/exposure__view-stock.html" class=""><span class="ico">⌬</span>Risk &amp; look-through</a>
+      <div class="v2-subnav">
+        <a href="v2/exposure__view-stock.html" class="">By stock &amp; sector</a>
+        <a href="lookthrough.html" class="">Overlap &amp; managers</a>
+        <a href="allocation.html" class="">Allocation &amp; IPS</a>
+        <a href="v2/advisors.html" class="">Advisor scorecard</a>
+      </div>
+
+      <a href="v2/reports.html" data-tour="nav-reports" class="on"><span class="ico">▤</span>Tax &amp; reports</a>
+      <div class="v2-subnav">
+        <a href="tax.html" class="on">Tax harvesting</a>
+        <a href="v2/reports/cg_summary.html">Capital gains</a>
+        <a href="v2/reports/xirr.html">XIRR &amp; cashflows</a>
+        <a href="v2/reports/income.html">Income &amp; dividends</a>
+        <a href="v2/payouts.html" class="">Payouts</a>
+        <a href="history.html" class="">Net worth history</a>
+        <a href="redemptions.html" class="">Redemptions</a>
+        <a href="v2/alternates.html" class="">Alternates &amp; statements</a>
+      </div>
+
+      <div class="v2-nav-label">Back office</div>
+      <a href="review.html" data-tour="nav-hygiene" class="">
+        <span class="ico">✓</span>Data hygiene
+        <span class="count" title="3 item(s) need your input">3</span>
+      </a>
+      <div class="v2-subnav">
+        <a href="transactions.html" class="">Transactions</a>
+        <a href="import.html" class="">Import &amp; reconcile</a>
+        
+        
+        <a href="due-dates.html" class="">Due dates</a>
+        
+        <a href="settings.html" data-tour="nav-settings" class="">Settings &amp; health</a>
+      </div>
+    </nav>
+    
+    
+    <div class="v2-ticker" data-ticker>
+      
+      <div class="tick" data-tick title="BSE Sensex: 02 Dec 2026">
+        <div><div class="name">BSE Sensex</div><span class="asof">02 Dec 2026</span></div>
+        <span class="pill ">▲ 0.98%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty 50 TRI: 02 Dec 2026">
+        <div><div class="name">Nifty 50 TRI</div><span class="asof">02 Dec 2026</span></div>
+        <span class="pill ">▲ 0.97%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty 500 TRI: 02 Dec 2026">
+        <div><div class="name">Nifty 500 TRI</div><span class="asof">02 Dec 2026</span></div>
+        <span class="pill ">▲ 0.97%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty Midcap 150 TRI: 02 Dec 2026">
+        <div><div class="name">Nifty Midcap 150 TRI</div><span class="asof">02 Dec 2026</span></div>
+        <span class="pill ">▲ 1.35%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty Smallcap 250 TRI: 02 Dec 2026">
+        <div><div class="name">Nifty Smallcap 250 TRI</div><span class="asof">02 Dec 2026</span></div>
+        <span class="pill ">▲ 2.19%</span>
+      </div>
+      
+      <div class="nav"><button type="button" data-tick-step="-1" aria-label="Previous index">‹</button><button type="button" data-tick-step="1" aria-label="Next index">›</button></div>
+    </div>
+    
+    <div class="v2-side-foot">
+      <span>Demo viewer</span>
+      <div>
+        <button type="button" class="v2-side-tour" data-tour-start>Take the tour</button>
+        <a href="account.html">Account</a>
+      </div>
+    </div>
+    <a class="v2-menu-close" href="#" data-site-menu-close>Close menu</a>
+    </div>
+  </aside>
+  <div class="v2-main">
+    <header class="v2-top">
+      <form class="search-box desk-search" method="get" action="v2/portfolio.html" data-demo-action="/v2/portfolio" role="search" data-desk-search>
+        <label class="sr-only" for="desk-search-q">Search your book</label>
+        <input id="desk-search-q" type="search" name="q" value=""
+               placeholder="Search name, ISIN, code, entity…"
+               aria-label="Search holdings, ISINs, codes or entities"
+               aria-autocomplete="list" aria-controls="desk-search-results" aria-expanded="false"
+               autocomplete="off" spellcheck="false" data-desk-search-input>
+        <div id="desk-search-results" class="desk-search-results" role="listbox" hidden></div>
+        <kbd class="desk-search-hint" aria-hidden="true">/</kbd>
+      </form>
+      <button type="button" class="btn tour-header-btn no-print" data-tour-start title="Product walkthrough">Take the 60-second tour</button>
+      <div class="spacer"></div>
+      
+      <a class="hygiene-pill" href="review.html" title="3 item(s) need your input">
+        <span>⚠ 3<span class="hp-words"> need review</span></span>
+        <span class="go">→</span>
+      </a>
+      
+      
+      <a class="price-strip is-late" href="settings.html#prices" title="Every day at 07:30 and 23:15 IST. 23:15: the day&#39;s mutual fund NAVs (AMFI publishes them by about 23:00) and NSE / BSE closing prices; 07:30: catches anything published late. Weekends and holidays keep the last price.">
+        <span class="dot-inline red"></span>NAV 02 Dec 2026<span class="ps-next"> · next today 23:15</span></a>
+      
+      <form method="post" action="self-hosted.html" data-demo-action="/v2/prefs" class="no-print">
+        <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="next" value="/tax">
+        <input type="hidden" name="privacy" value="1">
+        <button class="btn" type="submit" title="Hide rupee amounts for screen sharing">Hide ₹</button>
+      </form>
+      <details class="v2-pick no-print">
+        <summary class="btn primary">+ Add</summary>
+        <div class="menu wide">
+          <a href="holdings/new.html">+ New holding</a>
+          <a href="transactions.html#add">⇄ Record transaction / CSV</a>
+          <a href="import.html">⇩ Import sheet</a>
+          <a href="export.xlsx">📊 Export workbook</a>
+        </div>
+      </details>
+      <form method="post" action="self-hosted.html" data-demo-action="/v2/prefs" class="no-print">
+  <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="next" value="/tax">
+  <input type="hidden" name="detail" value="1">
+  <button class="v2-pick" type="submit" title="Show codes, sources, ratios and the notes under each name">Details</button>
+</form>
+      <a class="avatar" href="account.html" title="Account &amp; security">D</a>
+    </header>
+    <main class="v2-content v2-record">
+      <div class="demo-ribbon no-print" role="note">
+  <span class="demo-tag">Demo</span>
+  <span>A made-up family portfolio. Names, prices and index levels are simulated, rebuilt 03 Dec 2026. Read-only: changes are not saved.</span>
+  <a class="demo-version" href="https://github.com/quantvero/portfolio-demo/blob/main/CHANGELOG.md" rel="noopener">v1.2.0 · what's new</a>
+  <a href="https://github.com/quantvero/portfolio-demo#self-hosting" rel="noopener">Get the self-hosted version →</a>
+</div>
+      
+        
+      
+      
+      
+
+<div class="page-head"><div><h1>Tax harvesting</h1>
+  <p>Book losses (and up to the yearly LTCG exemption in gains), buy back the next day, and the cost base resets. FY 2026-27.</p></div></div>
+
+<div class="flash info">Rules applied: listed equity &amp; equity funds STCG 20% / LTCG 12.5% after 12 months with ₹125,000 exempt per year; debt funds bought after 1-Apr-2023 at slab; other assets LTCG 12.5% after 12 (listed) or 24 months; a Category III AIF is taxed at the fund level, so nothing is counted for you on it. India has no wash-sale rule today. Tax is per PAN: harvest within each entity. Verify with your CA before acting.</div>
+
+<div class="grid g-4">
+  <div class="card kpi"><div class="label">Harvestable losses</div><div class="value neg">₹3.35 L</div>
+    <div class="meta">short term ₹25,211 · long term ₹3.10 L</div></div>
+  <div class="card kpi"><div class="label">Tax saved this year</div><div class="value pos">₹21,756</div>
+    <div class="meta">against gains already booked; ₹1.61 L carried forward (8 years)</div></div>
+  <div class="card kpi"><div class="label">LTCG exemption left</div><div class="value">₹0</div>
+    <div class="meta">of ₹1.25 L · equity LTCG booked ₹2.99 L</div></div>
+  <div class="card kpi"><div class="label">Exemption harvest</div><div class="value pos">₹0</div>
+    <div class="meta">gains to book tax-free · future tax saved ≈ ₹0</div></div>
+</div>
+
+<div class="card mt">
+  <div class="card-head"><h2>Realised this financial year</h2></div>
+  <div class="card-body flush table-wrap">
+    <table class="data compact">
+      <thead><tr><th></th><th class="num">Short term</th><th class="num">Long term</th></tr></thead>
+      <tbody>
+        <tr><td>Equity (111A / 112A)</td><td class="num ">₹0</td><td class="num pos">₹2,99,052</td></tr>
+        <tr><td>Other assets</td><td class="num ">₹0</td><td class="num ">₹0</td></tr>
+        
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="grid g-2 mt">
+  <div class="card">
+    <div class="card-head"><h2>1. Book these losses</h2><span class="sub">sell, then buy back the next day · alternates (AIF, PMS), unlisted holdings and property are not listed: they cannot be sold and bought back</span></div>
+    <div class="card-body flush table-wrap">
+      
+      <table class="data compact sortable">
+        <thead><tr><th>Holding</th><th>Bought</th><th class="num">Units</th><th class="num">Loss</th><th>Term</th></tr></thead>
+        <tbody><tr><td><a href="holdings/37.html">Malabar Pharma Ltd</a><span class="sub keep">Varma HUF</span></td>
+          <td>04 Sep 2024</td><td class="num">493.535</td><td class="num neg" data-v="-142658.38536338997">−₹1,42,658</td>
+          <td><span class="badge green">LT</span></td></tr><tr><td><a href="holdings/39.html">Vidarbha Steel Ltd</a><span class="sub keep">Rohan Varma</span></td>
+          <td>11 Apr 2025</td><td class="num">453.964</td><td class="num neg" data-v="-96347.60316955997">−₹96,348</td>
+          <td><span class="badge green">LT</span></td></tr><tr><td><a href="holdings/40.html">Sundarban Chemicals Ltd</a><span class="sub keep">Varma Ventures LLP</span></td>
+          <td>11 Jun 2025</td><td class="num">117.228</td><td class="num neg" data-v="-42370.02182268002">−₹42,370</td>
+          <td><span class="badge green">LT</span></td></tr><tr><td><a href="holdings/34.html">Indus Valley Power Ltd</a><span class="sub keep">Aditi Varma</span></td>
+          <td>29 Oct 2025</td><td class="num">790.162</td><td class="num neg" data-v="-28177.543678220012">−₹28,178</td>
+          <td><span class="badge green">LT</span></td></tr><tr><td><a href="holdings/1.html">Aravalli Flexi Cap Fund - Direct Plan - Growth</a><span class="sub keep">Aditi Varma</span></td>
+          <td>29 Jun 2026</td><td class="num">895.454</td><td class="num neg" data-v="-8643.3651942">−₹8,643</td>
+          <td><span class="badge amber">ST</span></td></tr><tr><td><a href="holdings/1.html">Aravalli Flexi Cap Fund - Direct Plan - Growth</a><span class="sub keep">Aditi Varma</span></td>
+          <td>30 Jul 2026</td><td class="num">924.422</td><td class="num neg" data-v="-5687.971620600001">−₹5,688</td>
+          <td><span class="badge amber">ST</span></td></tr><tr><td><a href="holdings/1.html">Aravalli Flexi Cap Fund - Direct Plan - Growth</a><span class="sub keep">Aditi Varma</span></td>
+          <td>28 Sep 2026</td><td class="num">928.404</td><td class="num neg" data-v="-5281.696824660001">−₹5,282</td>
+          <td><span class="badge amber">ST</span></td></tr><tr><td><a href="holdings/1.html">Aravalli Flexi Cap Fund - Direct Plan - Growth</a><span class="sub keep">Aditi Varma</span></td>
+          <td>28 Aug 2026</td><td class="num">948.791</td><td class="num neg" data-v="-3201.790646570007">−₹3,202</td>
+          <td><span class="badge amber">ST</span></td></tr><tr><td><a href="holdings/1.html">Aravalli Flexi Cap Fund - Direct Plan - Growth</a><span class="sub keep">Aditi Varma</span></td>
+          <td>29 May 2026</td><td class="num">956.685</td><td class="num neg" data-v="-2396.4030482300004">−₹2,396</td>
+          <td><span class="badge amber">ST</span></td></tr><tr><td><a href="holdings/3.html">Konark Mid Cap Fund - Direct Plan - Growth</a><span class="sub keep">Varma HUF</span></td>
+          <td>15 Aug 2025</td><td class="num">286.720</td><td class="num neg" data-v="-281.53043557999627">−₹282</td>
+          <td><span class="badge green">LT</span></td></tr></tbody>
+      </table>
+      
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-head"><h2>2. Use the LTCG exemption</h2><span class="sub">book gains up to ₹0 tax-free, then buy back</span></div>
+    <div class="card-body flush table-wrap">
+      <div class="empty">This year's exemption is used up.</div>
+    </div>
+  </div>
+</div>
+
+<div class="card mt">
+  <div class="card-head"><h2>3. Wait before selling these</h2><span class="sub">turn long-term within 60 days: selling now pays the higher short-term rate</span></div>
+  <div class="card-body flush table-wrap">
+    
+    <table class="data compact">
+      <thead><tr><th>Holding</th><th>Bought</th><th class="num">Gain</th><th>Long-term on</th><th class="num">Days left</th></tr></thead>
+      <tbody><tr><td>NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund<span class="sub keep">Aditi Varma</span></td><td>03 Dec 2024</td>
+        <td class="num pos">₹1,194</td><td>03 Dec 2026</td><td class="num">0</td></tr><tr><td>Public Provident Fund account<span class="sub keep">Aditi Varma</span></td><td>03 Dec 2024</td>
+        <td class="num pos">₹41,998</td><td>03 Dec 2026</td><td class="num">0</td></tr><tr><td>NPS Tier I · Scheme E (equity) · Demo Pension Fund<span class="sub keep">Aditi Varma</span></td><td>04 Dec 2025</td>
+        <td class="num pos">₹4,186</td><td>04 Dec 2026</td><td class="num">1</td></tr><tr><td>Sukanya Samriddhi account<span class="sub keep">Kiara Varma</span></td><td>13 Dec 2024</td>
+        <td class="num pos">₹32,964</td><td>13 Dec 2026</td><td class="num">10</td></tr><tr><td>Konark Mid Cap Fund - Direct Plan - Growth<span class="sub keep">Varma HUF</span></td><td>15 Dec 2025</td>
+        <td class="num pos">₹4,100</td><td>15 Dec 2026</td><td class="num">12</td></tr><tr><td>Aravalli Flexi Cap Fund - Direct Plan - Growth<span class="sub keep">Aditi Varma</span></td><td>29 Dec 2025</td>
+        <td class="num pos">₹8,683</td><td>29 Dec 2026</td><td class="num">26</td></tr><tr><td>NPS Tier I · Scheme E (equity) · Demo Pension Fund<span class="sub keep">Aditi Varma</span></td><td>02 Jan 2026</td>
+        <td class="num pos">₹4,186</td><td>02 Jan 2027</td><td class="num">30</td></tr><tr><td>NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund<span class="sub keep">Aditi Varma</span></td><td>03 Jan 2025</td>
+        <td class="num pos">₹1,194</td><td>03 Jan 2027</td><td class="num">31</td></tr><tr><td>Ganga ELSS Tax Saver Fund - Direct Plan - Growth<span class="sub keep">Rohan Varma</span></td><td>07 Jan 2026</td>
+        <td class="num pos">₹12,710</td><td>07 Jan 2027</td><td class="num">35</td></tr><tr><td>Konark Mid Cap Fund - Direct Plan - Growth<span class="sub keep">Varma HUF</span></td><td>15 Jan 2026</td>
+        <td class="num pos">₹3,133</td><td>15 Jan 2027</td><td class="num">43</td></tr><tr><td>Aravalli Flexi Cap Fund - Direct Plan - Growth<span class="sub keep">Aditi Varma</span></td><td>28 Jan 2026</td>
+        <td class="num pos">₹11,148</td><td>28 Jan 2027</td><td class="num">56</td></tr><tr><td>NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund<span class="sub keep">Aditi Varma</span></td><td>31 Jan 2025</td>
+        <td class="num pos">₹1,194</td><td>31 Jan 2027</td><td class="num">59</td></tr></tbody>
+    </table>
+    
+  </div>
+</div>
+
+
+<div class="card mt">
+  <div class="card-head"><h2>Taxed at the fund level</h2><span class="sub"><span class="tip" tabindex="0" title="Tax is handled at the fund level: a Category III AIF pays the tax on its income and gains itself, so its NAV and what it pays out are after tax. The tracker counts no capital-gains tax for you on it, and it is never offered for harvesting. Check with your CA.">Category III AIFs</span>: the fund pays the tax, so these are left out of every figure above</span></div>
+  <div class="card-body flush table-wrap">
+    <table class="data compact">
+      <thead><tr><th>Holding</th><th class="num">Cost</th><th class="num">Value</th><th class="num">Gain (after the fund's tax)</th></tr></thead>
+      <tbody><tr><td><a href="holdings/26.html">Indus Long-Short Fund · Category III AIF</a><span class="sub keep">Aditi Varma · close-ended</span></td>
+        <td class="num">₹1,00,00,000</td><td class="num">₹1,20,66,892</td><td class="num pos">₹20,66,892</td></tr></tbody>
+    </table>
+  </div>
+</div>
+
+
+
+<div class="card mt">
+  <div class="card-head"><h2>Sales this year</h2></div>
+  <div class="card-body flush table-wrap">
+    <table class="data compact">
+      <thead><tr><th>Sold</th><th>Holding</th><th>Bought</th><th class="num">Units</th><th class="num">Gain</th><th>Term</th><th>Treatment</th></tr></thead>
+      <tbody><tr><td>05 Jun 2026</td><td>Lakshadweep Telecom Ltd</td><td>01 Nov 2024</td><td class="num">314.341</td>
+        <td class="num neg">−₹1,36,609</td><td>LT</td><td class="muted">Equity (Sec 111A / 112A)</td></tr><tr><td>05 Aug 2026</td><td>Indus Valley Power Ltd</td><td>08 Mar 2024</td><td class="num">742.245</td>
+        <td class="num pos">₹4,35,661</td><td>LT</td><td class="muted">Equity (Sec 111A / 112A)</td></tr></tbody>
+    </table>
+  </div>
+</div>
+
+
+    </main>
+  </div>
+</div>
+
+
+<script src="static/chart.umd.min.js"></script>
+<script src="static/demo.js"></script>
+<script src="static/app.js"></script>
+<script src="static/driver.js"></script>
+<script src="static/tour.js"></script>
+</body>
+</html>
