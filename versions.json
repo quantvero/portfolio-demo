@@ -83,5 +83,18 @@
         "The home page's income figure now adds fund payouts to dividends and interest, so it matches the breakdown shown under it; the weight bars in the breakdown now show; and on a phone the page no longer scrolls sideways."
       ]
     }
+  },
+  {
+    "version": "1.1.6",
+    "date": "2026-12-03",
+    "sections": {
+      "changed": [
+        "Improvements to screens and layout."
+      ],
+      "fixed": [
+        "On a phone or small tablet the menu now folds behind a Menu button in a slim bar that stays at the top, and opens as a drawer; pages start straight away instead of below the whole menu, and the top bar takes two short rows.",
+        "The index card in the side menu no longer has a thick black bar under it."
+      ]
+    }
   }
 ]

@@ -4,6 +4,17 @@ Every update to Quantvero Portfolio, newest first. The live demo always runs the
 
 Versions follow MAJOR.MINOR.PATCH: a new feature raises MINOR, fixes and improvements raise PATCH.
 
+## [1.1.6] - 2026-12-03
+
+### Changed
+
+- Improvements to screens and layout.
+
+### Fixed
+
+- On a phone or small tablet the menu now folds behind a Menu button in a slim bar that stays at the top, and opens as a drawer; pages start straight away instead of below the whole menu, and the top bar takes two short rows.
+- The index card in the side menu no longer has a thick black bar under it.
+
 ## [1.1.5] - 2026-12-03
 
 ### Changed
