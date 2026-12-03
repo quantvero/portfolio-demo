@@ -96,5 +96,20 @@
         "The index card in the side menu no longer has a thick black bar under it."
       ]
     }
+  },
+  {
+    "version": "1.2.0",
+    "date": "2026-12-03",
+    "sections": {
+      "added": [
+        "Alternates: record an AIF's category (I, II or III) and whether it is close- or open-ended. A Category III AIF gets its own block on the Alternates page and a tooltip saying its tax is handled at the fund level; the tax page, the fund page and the capital-gains reports list it separately and never count tax or harvesting on it."
+      ],
+      "changed": [
+        "Improvements to holdings and valuation, price and NAV updates, reports, screens and layout, spreadsheet import, storage, tax and capital gains and the public demo."
+      ],
+      "fixed": [
+        "Saving a holding's edit form no longer changes its benchmark: a benchmark name such as 'BSE 500' was saved as a Yahoo symbol 'YF:BSE 500'. Benchmark names from a spreadsheet are now matched to the built-in benchmark they name, so their comparison has data."
+      ]
+    }
   }
 ]

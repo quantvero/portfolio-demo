@@ -4,6 +4,20 @@ Every update to Quantvero Portfolio, newest first. The live demo always runs the
 
 Versions follow MAJOR.MINOR.PATCH: a new feature raises MINOR, fixes and improvements raise PATCH.
 
+## [1.2.0] - 2026-12-03
+
+### Added
+
+- Alternates: record an AIF's category (I, II or III) and whether it is close- or open-ended. A Category III AIF gets its own block on the Alternates page and a tooltip saying its tax is handled at the fund level; the tax page, the fund page and the capital-gains reports list it separately and never count tax or harvesting on it.
+
+### Changed
+
+- Improvements to holdings and valuation, price and NAV updates, reports, screens and layout, spreadsheet import, storage, tax and capital gains and the public demo.
+
+### Fixed
+
+- Saving a holding's edit form no longer changes its benchmark: a benchmark name such as 'BSE 500' was saved as a Yahoo symbol 'YF:BSE 500'. Benchmark names from a spreadsheet are now matched to the built-in benchmark they name, so their comparison has data.
+
 ## [1.1.6] - 2026-12-03
 
 ### Changed
