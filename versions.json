@@ -131,5 +131,18 @@
         "Transaction reasons never carry a folio, PAN or bank account number: the statement reader writes '<fund> SOA <date>: <line>', older reasons were cleaned, and a typed reason that contains one is refused."
       ]
     }
+  },
+  {
+    "version": "1.4.0",
+    "date": "2026-12-07",
+    "sections": {
+      "added": [
+        "A holding page now has an asset-class dropdown, so a fund filed as Alternate can be moved into Indian Equity and Allocation counts it there.",
+        "A holding page now has an asset-class dropdown, so a fund filed as Alternate can be moved into Indian Equity and Allocation counts it there."
+      ],
+      "changed": [
+        "Improvements to holdings and valuation and screens and layout."
+      ]
+    }
   }
 ]

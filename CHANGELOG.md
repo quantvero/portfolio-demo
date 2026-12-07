@@ -4,6 +4,17 @@ Every update to Quantvero Portfolio, newest first. The live demo always runs the
 
 Versions follow MAJOR.MINOR.PATCH: a new feature raises MINOR, fixes and improvements raise PATCH.
 
+## [1.4.0] - 2026-12-07
+
+### Added
+
+- A holding page now has an asset-class dropdown, so a fund filed as Alternate can be moved into Indian Equity and Allocation counts it there.
+- A holding page now has an asset-class dropdown, so a fund filed as Alternate can be moved into Indian Equity and Allocation counts it there.
+
+### Changed
+
+- Improvements to holdings and valuation and screens and layout.
+
 ## [1.3.0] - 2026-12-07
 
 ### Added
