@@ -4,6 +4,16 @@ Every update to Quantvero Portfolio, newest first. The live demo always runs the
 
 Versions follow MAJOR.MINOR.PATCH: a new feature raises MINOR, fixes and improvements raise PATCH.
 
+## [1.5.3] - 2026-12-07
+
+### Changed
+
+- Internal improvements.
+
+### Fixed
+
+- A fund statement a little longer than one local read is now split and read by the model on this server, instead of being refused.
+
 ## [1.5.2] - 2026-12-07
 
 ### Changed

@@ -181,5 +181,17 @@
         "On Overview, the filter row now sits fully under the search bar while scrolling, with no overlap."
       ]
     }
+  },
+  {
+    "version": "1.5.3",
+    "date": "2026-12-07",
+    "sections": {
+      "changed": [
+        "Internal improvements."
+      ],
+      "fixed": [
+        "A fund statement a little longer than one local read is now split and read by the model on this server, instead of being refused."
+      ]
+    }
   }
 ]
