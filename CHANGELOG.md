@@ -4,6 +4,26 @@ Every update to Quantvero Portfolio, newest first. The live demo always runs the
 
 Versions follow MAJOR.MINOR.PATCH: a new feature raises MINOR, fixes and improvements raise PATCH.
 
+## [1.3.0] - 2026-12-07
+
+### Added
+
+- Alternates have three transaction types of their own: capital returned (it goes back to uncalled and is not a sale), TDS paid by cancelling units (counted as TDS, not a sale) and expenses a fund recovers (they lower the income paid out). Statements and the record form use them.
+- Any recorded transaction can be edited in place: every field, with the same checks as a new one (duplicates included), and each change is logged.
+
+### Changed
+
+- Improvements to command line tools, holdings and valuation, reading AIF and PMS statements, recording transactions, reports, returns and XIRR, screens and layout, spreadsheet import and storage.
+- Internal improvements.
+
+### Fixed
+
+- Statement reader: income lines are saved with their TDS (gross in Amount, TDS in Charges) and must add up to the statement's total income payout; reading a statement again offers to replace payouts saved without their TDS.
+
+### Security
+
+- Transaction reasons never carry a folio, PAN or bank account number: the statement reader writes '<fund> SOA <date>: <line>', older reasons were cleaned, and a typed reason that contains one is refused.
+
 ## [1.2.0] - 2026-12-03
 
 ### Added

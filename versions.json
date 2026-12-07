@@ -111,5 +111,25 @@
         "Saving a holding's edit form no longer changes its benchmark: a benchmark name such as 'BSE 500' was saved as a Yahoo symbol 'YF:BSE 500'. Benchmark names from a spreadsheet are now matched to the built-in benchmark they name, so their comparison has data."
       ]
     }
+  },
+  {
+    "version": "1.3.0",
+    "date": "2026-12-07",
+    "sections": {
+      "added": [
+        "Alternates have three transaction types of their own: capital returned (it goes back to uncalled and is not a sale), TDS paid by cancelling units (counted as TDS, not a sale) and expenses a fund recovers (they lower the income paid out). Statements and the record form use them.",
+        "Any recorded transaction can be edited in place: every field, with the same checks as a new one (duplicates included), and each change is logged."
+      ],
+      "changed": [
+        "Improvements to command line tools, holdings and valuation, reading AIF and PMS statements, recording transactions, reports, returns and XIRR, screens and layout, spreadsheet import and storage.",
+        "Internal improvements."
+      ],
+      "fixed": [
+        "Statement reader: income lines are saved with their TDS (gross in Amount, TDS in Charges) and must add up to the statement's total income payout; reading a statement again offers to replace payouts saved without their TDS."
+      ],
+      "security": [
+        "Transaction reasons never carry a folio, PAN or bank account number: the statement reader writes '<fund> SOA <date>: <line>', older reasons were cleaned, and a typed reason that contains one is refused."
+      ]
+    }
   }
 ]
