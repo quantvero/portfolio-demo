@@ -160,5 +160,14 @@
         "On Overview and similar pages, the filter row now stays under the top bar while scrolling instead of covering the search box."
       ]
     }
+  },
+  {
+    "version": "1.5.1",
+    "date": "2026-12-07",
+    "sections": {
+      "changed": [
+        "Improvements to screens and layout."
+      ]
+    }
   }
 ]
