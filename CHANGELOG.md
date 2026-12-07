@@ -4,6 +4,21 @@ Every update to Quantvero Portfolio, newest first. The live demo always runs the
 
 Versions follow MAJOR.MINOR.PATCH: a new feature raises MINOR, fixes and improvements raise PATCH.
 
+## [1.5.0] - 2026-12-07
+
+### Added
+
+- Each holding page now says how to change the asset class: pick it in the list next to Holdings; Allocation then counts the holding in that class.
+
+### Changed
+
+- Improvements to screens and layout.
+
+### Fixed
+
+- Saving allocation targets that do not add up to 100% no longer clears the boxes. The running total is shown as you type.
+- On Overview and similar pages, the filter row now stays under the top bar while scrolling instead of covering the search box.
+
 ## [1.4.0] - 2026-12-07
 
 ### Added

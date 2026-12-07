@@ -144,5 +144,21 @@
         "Improvements to holdings and valuation and screens and layout."
       ]
     }
+  },
+  {
+    "version": "1.5.0",
+    "date": "2026-12-07",
+    "sections": {
+      "added": [
+        "Each holding page now says how to change the asset class: pick it in the list next to Holdings; Allocation then counts the holding in that class."
+      ],
+      "changed": [
+        "Improvements to screens and layout."
+      ],
+      "fixed": [
+        "Saving allocation targets that do not add up to 100% no longer clears the boxes. The running total is shown as you type.",
+        "On Overview and similar pages, the filter row now stays under the top bar while scrolling instead of covering the search box."
+      ]
+    }
   }
 ]
