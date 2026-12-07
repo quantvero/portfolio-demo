@@ -1,0 +1,38 @@
+name: Request the self-hosted version
+description: Ask for the free self-hosted version of Quantvero Portfolio
+title: "Self-hosted request: "
+labels: ["self-hosted request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for trying the demo. Tell us a little about your setup and we will reply here.
+        Please do not post any real portfolio data, PAN, folio or account numbers.
+  - type: dropdown
+    id: who
+    attributes:
+      label: Who will use it?
+      options:
+        - Just me
+        - My family
+        - A family office or clients (advisor / CA)
+        - Other
+    validations:
+      required: true
+  - type: checkboxes
+    id: assets
+    attributes:
+      label: What do you want to track?
+      options:
+        - label: Mutual funds
+        - label: Listed shares / ETFs
+        - label: PMS / AIF
+        - label: NPS / PPF
+        - label: Gold bonds / REITs / InvITs / bonds / deposits
+  - type: textarea
+    id: setup
+    attributes:
+      label: Your setup
+      description: Where will you run it (VPS, home server, NAS)? Anything else we should know?
+    validations:
+      required: true
