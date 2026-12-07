@@ -4,6 +4,16 @@ Every update to Quantvero Portfolio, newest first. The live demo always runs the
 
 Versions follow MAJOR.MINOR.PATCH: a new feature raises MINOR, fixes and improvements raise PATCH.
 
+## [1.5.2] - 2026-12-07
+
+### Changed
+
+- Improvements to screens and layout.
+
+### Fixed
+
+- On Overview, the filter row now sits fully under the search bar while scrolling, with no overlap.
+
 ## [1.5.1] - 2026-12-07
 
 ### Changed

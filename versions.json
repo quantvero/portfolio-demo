@@ -169,5 +169,17 @@
         "Improvements to screens and layout."
       ]
     }
+  },
+  {
+    "version": "1.5.2",
+    "date": "2026-12-07",
+    "sections": {
+      "changed": [
+        "Improvements to screens and layout."
+      ],
+      "fixed": [
+        "On Overview, the filter row now sits fully under the search bar while scrolling, with no overlap."
+      ]
+    }
   }
 ]
