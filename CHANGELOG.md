@@ -4,6 +4,13 @@ Every update to Quantvero Portfolio, newest first. The live demo always runs the
 
 Versions follow MAJOR.MINOR.PATCH: a new feature raises MINOR, fixes and improvements raise PATCH.
 
+## [1.5.4] - 2026-12-07
+
+### Changed
+
+- Improvements to reading AIF and PMS statements and screens and layout.
+- Internal improvements.
+
 ## [1.5.3] - 2026-12-07
 
 ### Changed

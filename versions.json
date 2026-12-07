@@ -193,5 +193,15 @@
         "A fund statement a little longer than one local read is now split and read by the model on this server, instead of being refused."
       ]
     }
+  },
+  {
+    "version": "1.5.4",
+    "date": "2026-12-07",
+    "sections": {
+      "changed": [
+        "Improvements to reading AIF and PMS statements and screens and layout.",
+        "Internal improvements."
+      ]
+    }
   }
 ]
