@@ -4,6 +4,23 @@ Every update to Quantvero Portfolio, newest first. The live demo always runs the
 
 Versions follow MAJOR.MINOR.PATCH: a new feature raises MINOR, fixes and improvements raise PATCH.
 
+## [1.6.0] - 2026-12-08
+
+### Added
+
+- Counts in allocation as: a holding can stay in its own asset class (for example an alternate fund, with its statements and TVPI) while Allocation and the investment policy count it in another class, such as Debt. Set it beside the asset class on the holding's page or in Edit holding.
+- Review list: flag a holding to discuss from its page, with a note on what the issue is. The list sits under Intelligence with each holding's value, return and benchmark verdict, a count in the menu, and Discussed / Remove buttons.
+
+### Changed
+
+- Table filters are simpler: number columns offer largest / smallest, gainers / losers and value bands instead of every exact amount; dates filter by year or month; name columns get a Find box. The Holdings explorer filters by Entity and by Advisor / custodian, and its totals and group rows add up only the rows a filter leaves.
+- Improvements to data hygiene, holdings and valuation, screens and layout, storage and the public demo.
+- Internal improvements.
+
+### Fixed
+
+- Forms keep what you typed: when adding or editing a holding or recording a transaction is refused, the form comes back filled in with the reason inside it instead of an error page. Amount boxes show the number in lakh / crore while you type (40000000 reads Rs 4.00 Cr).
+
 ## [1.5.6] - 2026-12-08
 
 ### Changed
