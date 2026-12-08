@@ -4,6 +4,16 @@ Every update to Quantvero Portfolio, newest first. The live demo always runs the
 
 Versions follow MAJOR.MINOR.PATCH: a new feature raises MINOR, fixes and improvements raise PATCH.
 
+## [1.7.0] - 2026-12-08
+
+### Added
+
+- What-if scenario (Intelligence menu, and from Allocation & IPS and Look-through): type up to five changes - money into a fund, stock or holding, or out of a holding, with amounts like 2cr or 50L - and see the equity large / mid / small cap split and Allocation & IPS now and after. Funds are read through to the stocks they hold (the latest disclosed portfolio, fetched when not already held); a name that is not found is estimated from its type. Nothing is saved.
+
+### Changed
+
+- Improvements to command line tools, look-through, screens and layout and what-if scenario.
+
 ## [1.6.0] - 2026-12-08
 
 ### Added

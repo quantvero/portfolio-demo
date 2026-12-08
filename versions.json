@@ -243,5 +243,17 @@
         "Forms keep what you typed: when adding or editing a holding or recording a transaction is refused, the form comes back filled in with the reason inside it instead of an error page. Amount boxes show the number in lakh / crore while you type (40000000 reads Rs 4.00 Cr)."
       ]
     }
+  },
+  {
+    "version": "1.7.0",
+    "date": "2026-12-08",
+    "sections": {
+      "added": [
+        "What-if scenario (Intelligence menu, and from Allocation & IPS and Look-through): type up to five changes - money into a fund, stock or holding, or out of a holding, with amounts like 2cr or 50L - and see the equity large / mid / small cap split and Allocation & IPS now and after. Funds are read through to the stocks they hold (the latest disclosed portfolio, fetched when not already held); a name that is not found is estimated from its type. Nothing is saved."
+      ],
+      "changed": [
+        "Improvements to command line tools, look-through, screens and layout and what-if scenario."
+      ]
+    }
   }
 ]
