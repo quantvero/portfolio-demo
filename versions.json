@@ -203,5 +203,18 @@
         "Internal improvements."
       ]
     }
+  },
+  {
+    "version": "1.5.5",
+    "date": "2026-12-08",
+    "sections": {
+      "changed": [
+        "Improvements to benchmark comparisons, price and NAV updates, screens and layout and storage.",
+        "Internal improvements."
+      ],
+      "fixed": [
+        "Multi-asset funds that listed CRISIL Multi Asset Indices now compare against the balanced-advantage peer instead of showing No data"
+      ]
+    }
   }
 ]

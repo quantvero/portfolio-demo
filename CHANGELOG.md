@@ -4,6 +4,17 @@ Every update to Quantvero Portfolio, newest first. The live demo always runs the
 
 Versions follow MAJOR.MINOR.PATCH: a new feature raises MINOR, fixes and improvements raise PATCH.
 
+## [1.5.5] - 2026-12-08
+
+### Changed
+
+- Improvements to benchmark comparisons, price and NAV updates, screens and layout and storage.
+- Internal improvements.
+
+### Fixed
+
+- Multi-asset funds that listed CRISIL Multi Asset Indices now compare against the balanced-advantage peer instead of showing No data
+
 ## [1.5.4] - 2026-12-07
 
 ### Changed
