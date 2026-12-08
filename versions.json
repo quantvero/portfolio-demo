@@ -216,5 +216,14 @@
         "Multi-asset funds that listed CRISIL Multi Asset Indices now compare against the balanced-advantage peer instead of showing No data"
       ]
     }
+  },
+  {
+    "version": "1.5.6",
+    "date": "2026-12-08",
+    "sections": {
+      "changed": [
+        "Improvements to price and NAV updates and storage."
+      ]
+    }
   }
 ]
