@@ -4,6 +4,13 @@ Every update to Quantvero Portfolio, newest first. The live demo always runs the
 
 Versions follow MAJOR.MINOR.PATCH: a new feature raises MINOR, fixes and improvements raise PATCH.
 
+## [1.7.1] - 2026-12-09
+
+### Changed
+
+- A fund's page, Fund portfolio tab: instead of a long filterable table of every line, it now shows the fund's top 10 holdings (each with its sector, market cap and weight) next to two pie charts, one by industry and one by market cap (large / mid / small, global, and cash or other), read the same way as the Look-through page.
+- Improvements to look-through and screens and layout.
+
 ## [1.7.0] - 2026-12-08
 
 ### Added
