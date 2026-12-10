@@ -4,6 +4,21 @@ Every update to Quantvero Portfolio, newest first. The live demo always runs the
 
 Versions follow MAJOR.MINOR.PATCH: a new feature raises MINOR, fixes and improvements raise PATCH.
 
+## [1.8.0] - 2026-12-10
+
+### Added
+
+- Alternate fund page: DPI is the highlighted tile with TVPI under it, and clicking the XIRR tile swaps the money in and out chart for the fund's value against the same money in its benchmark.
+- Review list: an Invested for column (months since the first investment, or since the last SIP instalment for a SIP) and a Who to ask column (the advisor, else the custodian); the actions sit on one line.
+- Versus benchmark: a new page listing every holding against the same money in its own benchmark, grouped Underperforming, On par and Outperforming with the furthest behind first, with filters by asset class, advisor or custodian and name.
+
+### Changed
+
+- Allocation and IPS: a class off its target now says Under-allocated or Over-allocated (On target inside the band), on Allocation and IPS, the What-if page and the overview.
+- Benchmarks: the spreadsheet import no longer stores a benchmark, so a holding starts on Auto; benchmarks an import stored earlier go back to Auto (ones a person picked stay), and the fund page says how its benchmark was found.
+- What-if: every asset class can be picked (InvIT, real estate and the rest), the equity funds' own cash and debt is worked out on its own, and before and after are drawn as charts, the whole portfolio first and then the equity inside it.
+- Improvements to benchmark comparisons, command line tools, data hygiene, price and NAV updates, review list, screens and layout, spreadsheet import, storage, versus benchmark and what-if scenario.
+
 ## [1.7.1] - 2026-12-09
 
 ### Changed
