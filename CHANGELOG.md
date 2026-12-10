@@ -4,6 +4,14 @@ Every update to Quantvero Portfolio, newest first. The live demo always runs the
 
 Versions follow MAJOR.MINOR.PATCH: a new feature raises MINOR, fixes and improvements raise PATCH.
 
+## [1.8.1] - 2026-12-10
+
+### Changed
+
+- A fund's Details tab: a Benchmark card (how it was matched, the fund's category, the exact data series and how often it refreshes, why it was chosen) above the scheme details in two columns.
+- Review list: restyled with four summary cards (value under review, unrealised gain with the combined XIRR, holdings pending discussion, main contact), To discuss / Discussed / All tabs, filters by benchmark verdict and by who to ask, a Tenure column showing the first investment and the last SIP date under the months, and Copy brief to paste the list into a message.
+- Improvements to benchmark comparisons, price and NAV updates, review list and screens and layout.
+
 ## [1.8.0] - 2026-12-10
 
 ### Added
