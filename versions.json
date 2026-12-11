@@ -293,5 +293,20 @@
         "Improvements to benchmark comparisons, price and NAV updates, review list and screens and layout."
       ]
     }
+  },
+  {
+    "version": "1.9.0",
+    "date": "2026-12-11",
+    "sections": {
+      "added": [
+        "Allocation & IPS: large, mid and small cap targets for Indian equity, shown against the look-through with drift, status and an amount to rebalance; What-if shows where a new investment leaves them",
+        "ETF holdings now show their stocks, sectors and market caps, read from an index fund on the same index, with the source named on the fund page"
+      ],
+      "changed": [
+        "Alternate funds: the DPI and XIRR tiles switch between money in/out with payouts and the value against the same money in the benchmark (shown first); both totals now count payouts",
+        "Versus benchmark: every column sorts, and Held shows months (or years with the switch)",
+        "Improvements to benchmark comparisons, command line tools, look-through, reports, screens and layout, storage, the public demo, versus benchmark and what-if scenario."
+      ]
+    }
   }
 ]

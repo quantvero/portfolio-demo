@@ -4,6 +4,19 @@ Every update to Quantvero Portfolio, newest first. The live demo always runs the
 
 Versions follow MAJOR.MINOR.PATCH: a new feature raises MINOR, fixes and improvements raise PATCH.
 
+## [1.9.0] - 2026-12-11
+
+### Added
+
+- Allocation & IPS: large, mid and small cap targets for Indian equity, shown against the look-through with drift, status and an amount to rebalance; What-if shows where a new investment leaves them
+- ETF holdings now show their stocks, sectors and market caps, read from an index fund on the same index, with the source named on the fund page
+
+### Changed
+
+- Alternate funds: the DPI and XIRR tiles switch between money in/out with payouts and the value against the same money in the benchmark (shown first); both totals now count payouts
+- Versus benchmark: every column sorts, and Held shows months (or years with the switch)
+- Improvements to benchmark comparisons, command line tools, look-through, reports, screens and layout, storage, the public demo, versus benchmark and what-if scenario.
+
 ## [1.8.1] - 2026-12-10
 
 ### Changed
