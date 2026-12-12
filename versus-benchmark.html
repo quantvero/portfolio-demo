@@ -1,0 +1,832 @@
+
+<!doctype html>
+<html data-demo-static="1" data-demo-root="." lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  
+  <title>Versus benchmark · Quantvero Portfolio</title>
+  <link rel="stylesheet" href="static/app.css">
+  <link rel="stylesheet" href="static/v2.css">
+  
+  <link rel="stylesheet" href="static/v3_exec.css">
+  <link rel="stylesheet" href="static/driver.css">
+  <link rel="stylesheet" href="static/demo.css">
+  <link rel="icon" href="static/favicon.svg" type="image/svg+xml">
+</head>
+
+
+
+
+
+<body class="v2 v3 v3-light">
+<div class="v2-shell">
+  
+  <aside class="v2-side">
+    <a class="v2-brand" href="v3/index.html" data-tour="brand"><span class="mark">Q</span>Quantvero Portfolio</a>
+    
+    <a class="v2-menu-btn no-print" href="#site-menu" role="button" aria-controls="site-menu" aria-expanded="false" data-site-menu-toggle>
+      <svg class="ico-open" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M3 5.5h14M3 10h14M3 14.5h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+      <svg class="ico-close" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+      <span>Menu</span><span class="count" aria-label="3 need review">3</span>
+    </a>
+    <div class="v2-side-menu" id="site-menu" data-site-menu>
+    <nav class="v2-nav" aria-label="Primary">
+      <div class="v2-nav-label">Core desk</div>
+      <a href="v3/index.html" data-tour="nav-overview" class=""><span class="ico">◔</span>Overview &amp; alpha</a>
+      <a href="v2/portfolio.html" data-tour="nav-holdings" class=""><span class="ico">▦</span>Holdings explorer</a>
+
+      <div class="v2-nav-label">Intelligence</div>
+      <a href="v2/exposure__view-stock.html" class=""><span class="ico">⌬</span>Risk &amp; look-through</a>
+      <div class="v2-subnav">
+        <a href="v2/exposure__view-stock.html" class="">By stock &amp; sector</a>
+        <a href="lookthrough.html" class="">Overlap &amp; managers</a>
+        <a href="allocation.html" class="">Allocation &amp; IPS</a>
+        <a href="v2/advisors.html" class="">Advisor scorecard</a>
+      </div>
+      
+      <a href="versus-benchmark.html" data-tour="nav-versus" class="on"><span class="ico">↗</span>Versus benchmark</a>
+      
+      <a href="review-list.html" data-tour="nav-review-list" class="">
+        <span class="ico">⚑</span>Review list
+        <span class="count" title="2 holding(s) to discuss">2</span>
+      </a>
+      
+      <a href="what-if.html" data-tour="nav-what-if" class=""><span class="ico">⇄</span>What-if scenario</a>
+
+      <a href="v2/reports.html" data-tour="nav-reports" class=""><span class="ico">▤</span>Tax &amp; reports</a>
+      <div class="v2-subnav">
+        <a href="tax.html" class="">Tax harvesting</a>
+        <a href="v2/reports/cg_summary.html">Capital gains</a>
+        <a href="v2/reports/xirr.html">XIRR &amp; cashflows</a>
+        <a href="v2/reports/income.html">Income &amp; dividends</a>
+        <a href="v2/payouts.html" class="">Payouts</a>
+        <a href="history.html" class="">Net worth history</a>
+        <a href="redemptions.html" class="">Redemptions</a>
+        <a href="v2/alternates.html" class="">Alternates &amp; statements</a>
+      </div>
+
+      <div class="v2-nav-label">Back office</div>
+      <a href="review.html" data-tour="nav-hygiene" class="">
+        <span class="ico">✓</span>Data hygiene
+        <span class="count" title="3 item(s) need your input">3</span>
+      </a>
+      <div class="v2-subnav">
+        <a href="transactions.html" class="">Transactions</a>
+        <a href="import.html" class="">Import &amp; reconcile</a>
+        
+        
+        <a href="due-dates.html" class="">Due dates</a>
+        
+        <a href="settings.html" data-tour="nav-settings" class="">Settings &amp; health</a>
+      </div>
+    </nav>
+    
+    
+    <div class="v2-ticker" data-ticker>
+      
+      <div class="tick" data-tick title="BSE Sensex: 11 Dec 2026">
+        <div><div class="name">BSE Sensex</div><span class="asof">11 Dec 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty 50 TRI: 11 Dec 2026">
+        <div><div class="name">Nifty 50 TRI</div><span class="asof">11 Dec 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty 500 TRI: 11 Dec 2026">
+        <div><div class="name">Nifty 500 TRI</div><span class="asof">11 Dec 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty Midcap 150 TRI: 11 Dec 2026">
+        <div><div class="name">Nifty Midcap 150 TRI</div><span class="asof">11 Dec 2026</span></div>
+        <span class="pill neg">▼ 0.84%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty Smallcap 250 TRI: 11 Dec 2026">
+        <div><div class="name">Nifty Smallcap 250 TRI</div><span class="asof">11 Dec 2026</span></div>
+        <span class="pill neg">▼ 1.82%</span>
+      </div>
+      
+      <div class="nav"><button type="button" data-tick-step="-1" aria-label="Previous index">‹</button><button type="button" data-tick-step="1" aria-label="Next index">›</button></div>
+    </div>
+    
+    <div class="v2-side-foot">
+      <span>Demo viewer</span>
+      <div>
+        <button type="button" class="v2-side-tour" data-tour-start>Take the tour</button>
+        <a href="account.html">Account</a>
+      </div>
+    </div>
+    <a class="v2-menu-close" href="#" data-site-menu-close>Close menu</a>
+    </div>
+  </aside>
+  <div class="v2-main">
+    <header class="v2-top">
+      <form class="search-box desk-search" method="get" action="v2/portfolio.html" data-demo-action="/v2/portfolio" role="search" data-desk-search>
+        <label class="sr-only" for="desk-search-q">Search your book</label>
+        <input id="desk-search-q" type="search" name="q" value=""
+               placeholder="Search name, ISIN, code, entity…"
+               aria-label="Search holdings, ISINs, codes or entities"
+               aria-autocomplete="list" aria-controls="desk-search-results" aria-expanded="false"
+               autocomplete="off" spellcheck="false" data-desk-search-input>
+        <div id="desk-search-results" class="desk-search-results" role="listbox" hidden></div>
+        <kbd class="desk-search-hint" aria-hidden="true">/</kbd>
+      </form>
+      <button type="button" class="btn tour-header-btn no-print" data-tour-start title="Product walkthrough">Take the 60-second tour</button>
+      <div class="spacer"></div>
+      
+      <a class="hygiene-pill" href="review.html" title="3 item(s) need your input">
+        <span>⚠ 3<span class="hp-words"> need review</span></span>
+        <span class="go">→</span>
+      </a>
+      
+      
+      <a class="price-strip is-late" href="settings.html#prices" title="Every day at 07:30 and 23:15 IST. 23:15: the day&#39;s mutual fund NAVs (AMFI publishes them by about 23:00) and NSE / BSE closing prices; 07:30: catches anything published late. Weekends and holidays keep the last price.">
+        <span class="dot-inline red"></span>NAV 11 Dec 2026<span class="ps-next"> · next today 23:15</span></a>
+      
+      <form method="post" action="self-hosted.html" data-demo-action="/v2/prefs" class="no-print">
+        <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="next" value="/versus-benchmark">
+        <input type="hidden" name="privacy" value="1">
+        <button class="btn" type="submit" title="Hide rupee amounts for screen sharing">Hide ₹</button>
+      </form>
+      <details class="v2-pick no-print">
+        <summary class="btn primary">+ Add</summary>
+        <div class="menu wide">
+          <a href="holdings/new.html">+ New holding</a>
+          <a href="transactions.html#add">⇄ Record transaction / CSV</a>
+          <a href="import.html">⇩ Import sheet</a>
+          <a href="export.xlsx">📊 Export workbook</a>
+        </div>
+      </details>
+      <form method="post" action="self-hosted.html" data-demo-action="/v2/prefs" class="no-print">
+  <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="next" value="/versus-benchmark">
+  <input type="hidden" name="detail" value="1">
+  <button class="v2-pick" type="submit" title="Show codes, sources, ratios and the notes under each name">Details</button>
+</form>
+      <a class="avatar" href="account.html" title="Account &amp; security">D</a>
+    </header>
+    <main class="v2-content v2-record">
+      <div class="demo-ribbon no-print" role="note">
+  <span class="demo-tag">Demo</span>
+  <span>A made-up family portfolio. Names, prices and index levels are simulated, rebuilt 12 Dec 2026. Read-only: changes are not saved.</span>
+  <a class="demo-version" href="https://github.com/quantvero/portfolio-demo/blob/main/CHANGELOG.md" rel="noopener">v1.11.2 · what's new</a>
+  <a href="https://github.com/quantvero/portfolio-demo#self-hosting" rel="noopener">Get the self-hosted version →</a>
+</div>
+      
+        
+      
+      
+      
+<div class="page-head">
+  <div><h1>Versus benchmark</h1>
+    <p>Every holding against the same money put into its own benchmark on the same dates, the furthest behind first. More than ±1% a year away from its benchmark is Outperforming or Underperforming; held under 180 days is Too early.</p></div>
+  <div class="actions"><a class="btn" href="performance.html">By asset class</a>
+    <a class="btn" href="review-list.html">Review list</a></div>
+</div>
+
+<section class="vb-tiles" aria-label="Holdings by verdict">
+  
+  <a class="vb-tile vb-under" href="versus-benchmark__v-under.html" data-vb-tile="under"
+     aria-pressed="false" title="Show only underperforming">
+    <span class="vb-l">Underperforming</span><span class="vb-n">10</span>
+    <span class="vb-s">₹2.69 Cr</span></a>
+  
+  <a class="vb-tile vb-par" href="versus-benchmark__v-par.html" data-vb-tile="par"
+     aria-pressed="false" title="Show only on par">
+    <span class="vb-l">On par</span><span class="vb-n">11</span>
+    <span class="vb-s">₹7.48 Cr</span></a>
+  
+  <a class="vb-tile vb-out" href="versus-benchmark__v-out.html" data-vb-tile="out"
+     aria-pressed="false" title="Show only outperforming">
+    <span class="vb-l">Outperforming</span><span class="vb-n">15</span>
+    <span class="vb-s">₹6.52 Cr</span></a>
+  
+  <a class="vb-tile vb-early" href="versus-benchmark__v-early.html" data-vb-tile="early"
+     aria-pressed="false" title="Show only too early">
+    <span class="vb-l">Too early</span><span class="vb-n">0</span>
+    <span class="vb-s">₹0</span></a>
+  
+  <a class="vb-tile vb-none" href="versus-benchmark__v-none.html" data-vb-tile="none"
+     aria-pressed="false" title="Show only no verdict">
+    <span class="vb-l">No verdict</span><span class="vb-n">5</span>
+    <span class="vb-s">₹2.66 Cr</span></a>
+  
+</section>
+<p class="vb-line" data-vb-behind><strong>10 of 36</strong> holdings with a verdict are underperforming: together they are <strong class="neg">₹16.98 L behind</strong> the same money in their benchmarks.</p>
+
+<form method="get" action="versus-benchmark.html" data-demo-action="/versus-benchmark" class="vb-filters no-print" role="search" aria-label="Filter the holdings">
+  
+  <label>Asset class
+    <select name="cls" data-autosubmit><option value="">All</option><option value="Alternate">Alternate</option><option value="Cash">Cash</option><option value="Debt">Debt</option><option value="Global Equity">Global Equity</option><option value="Gold-Silver">Gold-Silver</option><option value="Indian Equity">Indian Equity</option><option value="InvIT">InvIT</option><option value="Real Estate">Real Estate</option></select></label>
+  <label>Advisor / custodian
+    <select name="who" data-autosubmit><option value="">All</option><option value="Arcadia Securities">Arcadia Securities</option><option value="Arcadia Wealth">Arcadia Wealth</option><option value="CAMS">CAMS</option><option value="KFintech">KFintech</option><option value="Malabar Co-operative Bank">Malabar Co-operative Bank</option><option value="NPS (CRA)">NPS (CRA)</option><option value="Overseas broker">Overseas broker</option><option value="Sahyadri Bank">Sahyadri Bank</option><option value="Self">Self</option><option value="Western Ghats Capital">Western Ghats Capital</option></select></label>
+  <label>Find <input type="search" name="q" value="" placeholder="Name, ISIN or benchmark"></label>
+  <button class="btn sm" type="submit">Apply</button>
+  
+</form>
+
+<div class="card mt">
+  
+  <div class="card-head"><h2>Holdings</h2>
+    <div class="vb-head-r"><div class="vb-held no-print" role="group" aria-label="Show how long each is held in">
+      <span class="vb-held-l">Held in</span><button type="button" class="btn sm" data-held="m" aria-pressed="true">Months</button><button type="button" class="btn sm" data-held="y" aria-pressed="false">Years</button></div>
+    <span class="sub">41 of 41 · ₹19.35 Cr · click a heading to sort</span></div></div>
+  <div class="card-body flush table-wrap">
+    <table class="data vb-table" id="versus-table" data-nofilter>
+      <thead><tr><th>Holding</th><th>Benchmark</th><th class="num">Value</th><th class="num">Held</th><th class="num">XIRR</th>
+        <th class="num">Benchmark XIRR</th><th class="num">A year</th><th class="num">Vs the same money</th><th>Verdict</th></tr></thead>
+      
+      <tbody>
+        <tr class="group expandable vb-group" data-expand="vb-under" tabindex="0" aria-expanded="true" aria-controls="vb-under" data-vb-group="under">
+          <td colspan="2"><span class="caret" aria-hidden="true"></span><strong>Underperforming</strong> <span class="badge red">10</span></td>
+          <td class="num"><strong>₹2.69 Cr</strong></td><td></td><td></td><td></td><td></td>
+          <td class="num neg"><strong>−₹16.98 L</strong></td><td></td></tr>
+      </tbody>
+      <tbody id="vb-under">
+        
+        <tr data-vb-row="under">
+          <td><a href="holdings/39.html">Vidarbha Steel Ltd</a>
+            <span class="sub keep">Rohan Varma · Indian Equity · Self</span></td>
+          <td>Nifty 500 TRI<span class="sub">asset-class default</span></td>
+          <td class="num">₹6.01 L</td>
+          <td class="num nowrap" data-v="19" data-vb-held><span data-held-m>19 mo</span><span data-held-y hidden>1.6 yrs</span><span class="sub">since 21 Apr 2025</span></td>
+          <td class="num neg">−8.0%</td>
+          <td class="num">4.5%</td>
+          <td class="num neg"><strong>−12.5%</strong></td>
+          <td class="num neg">−₹1.42 L<span class="sub keep">vs ₹7.43 L</span></td>
+          <td><span class="badge red">Underperforming</span></td>
+        </tr>
+        
+        <tr data-vb-row="under">
+          <td><a href="holdings/40.html">Sundarban Chemicals Ltd</a>
+            <span class="sub keep">Varma Ventures LLP · Indian Equity · Self</span></td>
+          <td>Nifty 500 TRI<span class="sub">asset-class default</span></td>
+          <td class="num">₹5.59 L</td>
+          <td class="num nowrap" data-v="17" data-vb-held><span data-held-m>17 mo</span><span data-held-y hidden>1.5 yrs</span><span class="sub">since 20 Jun 2025</span></td>
+          <td class="num neg">−3.8%</td>
+          <td class="num">4.8%</td>
+          <td class="num neg"><strong>−8.7%</strong></td>
+          <td class="num neg">−₹76,659<span class="sub keep">vs ₹6.36 L</span></td>
+          <td><span class="badge red">Underperforming</span></td>
+        </tr>
+        
+        <tr data-vb-row="under">
+          <td><a href="holdings/37.html">Malabar Pharma Ltd</a>
+            <span class="sub keep">Varma HUF · Indian Equity · Self</span></td>
+          <td>Nifty 500 TRI<span class="sub">asset-class default</span></td>
+          <td class="num">₹7.73 L</td>
+          <td class="num nowrap" data-v="26" data-vb-held><span data-held-m>26 mo</span><span data-held-y hidden>2.2 yrs</span><span class="sub">since 13 Sep 2024</span></td>
+          <td class="num neg">−5.5%</td>
+          <td class="num">2.4%</td>
+          <td class="num neg"><strong>−7.9%</strong></td>
+          <td class="num neg">−₹1.55 L<span class="sub keep">vs ₹9.27 L</span></td>
+          <td><span class="badge red">Underperforming</span></td>
+        </tr>
+        
+        <tr data-vb-row="under">
+          <td><a href="holdings/8.html">Godavari Multi Cap Fund - Direct Plan - Growth</a>
+            <span class="sub keep">Varma HUF · Indian Equity · Arcadia Wealth</span></td>
+          <td>Nifty 500 TRI<span class="sub">chosen for this holding</span></td>
+          <td class="num">₹36.40 L</td>
+          <td class="num nowrap" data-v="24" data-vb-held><span data-held-m>24 mo</span><span data-held-y hidden>2.0 yrs</span><span class="sub">since 12 Dec 2024</span></td>
+          <td class="num pos">2.0%</td>
+          <td class="num">7.7%</td>
+          <td class="num neg"><strong>−5.7%</strong></td>
+          <td class="num neg">−₹4.18 L<span class="sub keep">vs ₹40.58 L</span></td>
+          <td><span class="badge red">Underperforming</span></td>
+        </tr>
+        
+        <tr data-vb-row="under">
+          <td><a href="holdings/21.html">Savings account · Sahyadri Bank</a>
+            <span class="sub keep">Aditi Varma · Cash · Sahyadri Bank</span></td>
+          <td>Liquid fund<span class="sub">auto: cash: liquid fund</span></td>
+          <td class="num">₹12.20 L</td>
+          <td class="num nowrap" data-v="6" data-vb-held><span data-held-m>6 mo</span><span data-held-y hidden>0.5 yrs</span><span class="sub">since 26 May 2026</span></td>
+          <td class="num pos">3.0%</td>
+          <td class="num">7.2%</td>
+          <td class="num neg"><strong>−4.2%</strong></td>
+          <td class="num neg">−₹27,012<span class="sub keep">vs ₹12.47 L</span></td>
+          <td><span class="badge red">Underperforming</span></td>
+        </tr>
+        
+        <tr data-vb-row="under">
+          <td><a href="holdings/32.html">Sahyadri Bank Ltd</a>
+            <span class="sub keep">Aditi Varma · Indian Equity · Self</span></td>
+          <td>Nifty Bank TRI<span class="sub">auto: tracks Nifty Bank</span></td>
+          <td class="num">₹27.23 L</td>
+          <td class="num nowrap" data-v="47" data-vb-held><span data-held-m>47 mo</span><span data-held-y hidden>4.0 yrs</span><span class="sub">since 13 Dec 2022</span></td>
+          <td class="num pos">8.7%</td>
+          <td class="num">10.6%</td>
+          <td class="num neg"><strong>−1.9%</strong></td>
+          <td class="num neg">−₹1.99 L<span class="sub keep">vs ₹29.22 L</span></td>
+          <td><span class="badge red">Underperforming</span></td>
+        </tr>
+        
+        <tr data-vb-row="under">
+          <td><a href="holdings/7.html">Vindhya Value Fund - Direct Plan - Growth</a>
+            <span class="sub keep">Varma Family Trust · Indian Equity · Arcadia Wealth</span></td>
+          <td>Nifty 500 TRI<span class="sub">chosen for this holding</span></td>
+          <td class="num">₹75.46 L</td>
+          <td class="num nowrap" data-v="36" data-vb-held><span data-held-m>36 mo</span><span data-held-y hidden>3.0 yrs</span><span class="sub">since 08 Dec 2023</span></td>
+          <td class="num pos">7.9%</td>
+          <td class="num">9.4%</td>
+          <td class="num neg"><strong>−1.5%</strong></td>
+          <td class="num neg">−₹3.19 L<span class="sub keep">vs ₹78.65 L</span></td>
+          <td><span class="badge red">Underperforming</span></td>
+        </tr>
+        
+        <tr data-vb-row="under">
+          <td><a href="holdings/33.html">Deccan Infotech Ltd</a>
+            <span class="sub keep">Rohan Varma · Indian Equity · Self</span></td>
+          <td>Nifty 500 TRI<span class="sub">asset-class default</span></td>
+          <td class="num">₹22.20 L</td>
+          <td class="num nowrap" data-v="42" data-vb-held><span data-held-m>42 mo</span><span data-held-y hidden>3.6 yrs</span><span class="sub">since 22 May 2023</span></td>
+          <td class="num pos">12.9%</td>
+          <td class="num">14.4%</td>
+          <td class="num neg"><strong>−1.5%</strong></td>
+          <td class="num neg">−₹1.06 L<span class="sub keep">vs ₹23.26 L</span></td>
+          <td><span class="badge red">Underperforming</span></td>
+        </tr>
+        
+        <tr data-vb-row="under">
+          <td><a href="holdings/22.html">Pacific US Equity Fund of Fund - Direct Plan - Growth</a>
+            <span class="sub keep">Aditi Varma · Global Equity · Self</span></td>
+          <td>S&amp;P 500 in INR<span class="sub">chosen for this holding</span></td>
+          <td class="num">₹53.43 L</td>
+          <td class="num nowrap" data-v="35" data-vb-held><span data-held-m>35 mo</span><span data-held-y hidden>3.0 yrs</span><span class="sub">since 13 Dec 2023</span></td>
+          <td class="num pos">10.1%</td>
+          <td class="num">11.4%</td>
+          <td class="num neg"><strong>−1.3%</strong></td>
+          <td class="num neg">−₹1.93 L<span class="sub keep">vs ₹55.36 L</span></td>
+          <td><span class="badge red">Underperforming</span></td>
+        </tr>
+        
+        <tr data-vb-row="under">
+          <td><a href="holdings/23.html">Silk Route Emerging Markets Fund of Fund - Direct Growth</a>
+            <span class="sub keep">Varma HUF · Global Equity · Arcadia Wealth</span></td>
+          <td>Emerging markets in INR (peer)<span class="sub">chosen for this holding</span></td>
+          <td class="num">₹23.00 L</td>
+          <td class="num nowrap" data-v="32" data-vb-held><span data-held-m>32 mo</span><span data-held-y hidden>2.7 yrs</span><span class="sub">since 15 Mar 2024</span></td>
+          <td class="num pos">5.2%</td>
+          <td class="num">6.2%</td>
+          <td class="num neg"><strong>−1.0%</strong></td>
+          <td class="num neg">−₹62,072<span class="sub keep">vs ₹23.62 L</span></td>
+          <td><span class="badge red">Underperforming</span></td>
+        </tr>
+        
+      </tbody>
+      
+      <tbody>
+        <tr class="group expandable vb-group" data-expand="vb-par" tabindex="0" aria-expanded="true" aria-controls="vb-par" data-vb-group="par">
+          <td colspan="2"><span class="caret" aria-hidden="true"></span><strong>On par</strong> <span class="badge blue">11</span></td>
+          <td class="num"><strong>₹7.48 Cr</strong></td><td></td><td></td><td></td><td></td>
+          <td class="num neg"><strong>−₹5.12 L</strong></td><td></td></tr>
+      </tbody>
+      <tbody id="vb-par">
+        
+        <tr data-vb-row="par">
+          <td><a href="holdings/5.html">Kaveri Nifty 50 Index Fund - Direct Plan - Growth</a>
+            <span class="sub keep">Varma Family Trust · Indian Equity · Self</span></td>
+          <td>Nifty 50 TRI<span class="sub">chosen for this holding</span></td>
+          <td class="num">₹2.03 Cr</td>
+          <td class="num nowrap" data-v="60" data-vb-held><span data-held-m>60 mo</span><span data-held-y hidden>5.0 yrs</span><span class="sub">since 08 Dec 2021</span></td>
+          <td class="num pos">15.2%</td>
+          <td class="num">15.0%</td>
+          <td class="num pos"><strong>+0.2%</strong></td>
+          <td class="num pos">₹1.45 L<span class="sub keep">vs ₹2.01 Cr</span></td>
+          <td><span class="badge blue">On par</span></td>
+        </tr>
+        
+        <tr data-vb-row="par">
+          <td><a href="holdings/14.html">Narmada Corporate Bond Fund - Direct Plan - Growth</a>
+            <span class="sub keep">Varma Family Trust · Debt · Arcadia Wealth</span></td>
+          <td>Corporate bond (peer)<span class="sub">chosen for this holding</span></td>
+          <td class="num">₹1.23 Cr</td>
+          <td class="num nowrap" data-v="35" data-vb-held><span data-held-m>35 mo</span><span data-held-y hidden>3.0 yrs</span><span class="sub">since 13 Dec 2023</span></td>
+          <td class="num pos">7.1%</td>
+          <td class="num">7.6%</td>
+          <td class="num neg"><strong>−0.5%</strong></td>
+          <td class="num neg">−₹1.82 L<span class="sub keep">vs ₹1.25 Cr</span></td>
+          <td><span class="badge blue">On par</span></td>
+        </tr>
+        
+        <tr data-vb-row="par">
+          <td><a href="holdings/2.html">Sahyadri Large Cap Fund - Direct Plan - Growth</a>
+            <span class="sub keep">Rohan Varma · Indian Equity · Arcadia Wealth</span></td>
+          <td>Nifty 100 TRI<span class="sub">chosen for this holding</span></td>
+          <td class="num">₹1.07 Cr</td>
+          <td class="num nowrap" data-v="47" data-vb-held><span data-held-m>47 mo</span><span data-held-y hidden>4.0 yrs</span><span class="sub">since 13 Dec 2022</span></td>
+          <td class="num pos">9.4%</td>
+          <td class="num">10.2%</td>
+          <td class="num neg"><strong>−0.8%</strong></td>
+          <td class="num neg">−₹3.30 L<span class="sub keep">vs ₹1.11 Cr</span></td>
+          <td><span class="badge blue">On par</span></td>
+        </tr>
+        
+        <tr data-vb-row="par">
+          <td><a href="holdings/20.html">Ganga Liquid Fund - Direct Plan - Growth</a>
+            <span class="sub keep">Varma Ventures LLP · Cash · CAMS</span></td>
+          <td>Liquid fund<span class="sub">chosen for this holding</span></td>
+          <td class="num">₹86.06 L</td>
+          <td class="num nowrap" data-v="13" data-vb-held><span data-held-m>13 mo</span><span data-held-y hidden>1.1 yrs</span><span class="sub">since 07 Nov 2025</span></td>
+          <td class="num pos">6.9%</td>
+          <td class="num">6.9%</td>
+          <td class="num pos"><strong>+0.0%</strong></td>
+          <td class="num pos">₹1,011<span class="sub keep">vs ₹86.05 L</span></td>
+          <td><span class="badge blue">On par</span></td>
+        </tr>
+        
+        <tr data-vb-row="par">
+          <td><a href="holdings/12.html">Konkan Gold ETF</a>
+            <span class="sub keep">Varma HUF · Gold-Silver · Arcadia Securities</span></td>
+          <td>Gold<span class="sub">chosen for this holding</span></td>
+          <td class="num">₹60.98 L</td>
+          <td class="num nowrap" data-v="53" data-vb-held><span data-held-m>53 mo</span><span data-held-y hidden>4.5 yrs</span><span class="sub">since 16 Jun 2022</span></td>
+          <td class="num pos">12.7%</td>
+          <td class="num">13.3%</td>
+          <td class="num neg"><strong>−0.6%</strong></td>
+          <td class="num neg">−₹1.24 L<span class="sub keep">vs ₹62.21 L</span></td>
+          <td><span class="badge blue">On par</span></td>
+        </tr>
+        
+        <tr data-vb-row="par">
+          <td><a href="holdings/16.html">Fixed Deposit 7.25% 3Y · Malabar Co-operative Bank</a>
+            <span class="sub keep">Rohan Varma · Debt · Malabar Co-operative Bank</span></td>
+          <td>Corporate bond (peer)<span class="sub">asset-class default</span></td>
+          <td class="num">₹58.62 L</td>
+          <td class="num nowrap" data-v="27" data-vb-held><span data-held-m>27 mo</span><span data-held-y hidden>2.3 yrs</span><span class="sub">since 03 Sep 2024</span></td>
+          <td class="num pos">7.3%</td>
+          <td class="num">7.6%</td>
+          <td class="num neg"><strong>−0.4%</strong></td>
+          <td class="num neg">−₹48,771<span class="sub keep">vs ₹59.11 L</span></td>
+          <td><span class="badge blue">On par</span></td>
+        </tr>
+        
+        <tr data-vb-row="par">
+          <td><a href="holdings/15.html">Chambal Gilt Fund - Direct Plan - Growth</a>
+            <span class="sub keep">Varma HUF · Debt · KFintech</span></td>
+          <td>Gilt (8-13 yr G-Sec)<span class="sub">chosen for this holding</span></td>
+          <td class="num">₹46.63 L</td>
+          <td class="num nowrap" data-v="25" data-vb-held><span data-held-m>25 mo</span><span data-held-y hidden>2.1 yrs</span><span class="sub">since 12 Nov 2024</span></td>
+          <td class="num pos">7.6%</td>
+          <td class="num">7.5%</td>
+          <td class="num pos"><strong>+0.1%</strong></td>
+          <td class="num pos">₹12,083<span class="sub keep">vs ₹46.51 L</span></td>
+          <td><span class="badge blue">On par</span></td>
+        </tr>
+        
+        <tr data-vb-row="par">
+          <td><a href="holdings/18.html">Coastal Infra Finance 7.00% Tax-free Bond 2031</a>
+            <span class="sub keep">Varma Family Trust · Debt · Arcadia Securities</span></td>
+          <td>Corporate bond (peer)<span class="sub">asset-class default</span></td>
+          <td class="num">₹31.81 L</td>
+          <td class="num nowrap" data-v="42" data-vb-held><span data-held-m>42 mo</span><span data-held-y hidden>3.6 yrs</span><span class="sub">since 22 May 2023</span></td>
+          <td class="num pos">7.0%</td>
+          <td class="num">6.8%</td>
+          <td class="num pos"><strong>+0.2%</strong></td>
+          <td class="num pos">₹17,743<span class="sub keep">vs ₹31.63 L</span></td>
+          <td><span class="badge blue">On par</span></td>
+        </tr>
+        
+        <tr data-vb-row="par">
+          <td><a href="holdings/10.html">Kaveri Nifty Next 50 Index Fund - Direct Plan - Growth</a>
+            <span class="sub keep">Kiara Varma · Indian Equity · Self</span></td>
+          <td>Nifty Next 50 TRI<span class="sub">chosen for this holding</span></td>
+          <td class="num">₹11.64 L</td>
+          <td class="num nowrap" data-v="24" data-vb-held><span data-held-m>24 mo</span><span data-held-y hidden>2.0 yrs</span><span class="sub">since 12 Dec 2024</span></td>
+          <td class="num pos">7.9%</td>
+          <td class="num">8.8%</td>
+          <td class="num neg"><strong>−0.9%</strong></td>
+          <td class="num neg">−₹19,634<span class="sub keep">vs ₹11.84 L</span></td>
+          <td><span class="badge blue">On par</span></td>
+        </tr>
+        
+        <tr data-vb-row="par">
+          <td><a href="holdings/17.html">Public Provident Fund account</a>
+            <span class="sub keep">Aditi Varma · Debt · Sahyadri Bank</span></td>
+          <td>Corporate bond (peer)<span class="sub">asset-class default</span></td>
+          <td class="num">₹11.52 L</td>
+          <td class="num nowrap" data-v="72" data-vb-held><span data-held-m>72 mo</span><span data-held-y hidden>6.0 yrs</span><span class="sub">since 11 Dec 2020</span></td>
+          <td class="num pos">7.1%</td>
+          <td class="num">7.0%</td>
+          <td class="num pos"><strong>+0.1%</strong></td>
+          <td class="num pos">₹3,564<span class="sub keep">vs ₹11.48 L</span></td>
+          <td><span class="badge blue">On par</span></td>
+        </tr>
+        
+        <tr data-vb-row="par">
+          <td><a href="holdings/19.html">Sukanya Samriddhi account</a>
+            <span class="sub keep">Kiara Varma · Debt · Sahyadri Bank</span></td>
+          <td>Corporate bond (peer)<span class="sub">asset-class default</span></td>
+          <td class="num">₹7.32 L</td>
+          <td class="num nowrap" data-v="47" data-vb-held><span data-held-m>47 mo</span><span data-held-y hidden>4.0 yrs</span><span class="sub">since 23 Dec 2022</span></td>
+          <td class="num pos">8.2%</td>
+          <td class="num">7.5%</td>
+          <td class="num pos"><strong>+0.7%</strong></td>
+          <td class="num pos">₹11,921<span class="sub keep">vs ₹7.20 L</span></td>
+          <td><span class="badge blue">On par</span></td>
+        </tr>
+        
+      </tbody>
+      
+      <tbody>
+        <tr class="group expandable vb-group" data-expand="vb-out" tabindex="0" aria-expanded="true" aria-controls="vb-out" data-vb-group="out">
+          <td colspan="2"><span class="caret" aria-hidden="true"></span><strong>Outperforming</strong> <span class="badge green">15</span></td>
+          <td class="num"><strong>₹6.52 Cr</strong></td><td></td><td></td><td></td><td></td>
+          <td class="num pos"><strong>₹93.70 L</strong></td><td></td></tr>
+      </tbody>
+      <tbody id="vb-out">
+        
+        <tr data-vb-row="out">
+          <td><a href="holdings/36.html">Brahmaputra Consumer Ltd</a>
+            <span class="sub keep">Rohan Varma · Indian Equity · Self</span></td>
+          <td>Nifty 500 TRI<span class="sub">asset-class default</span></td>
+          <td class="num">₹36.70 L</td>
+          <td class="num nowrap" data-v="55" data-vb-held><span data-held-m>55 mo</span><span data-held-y hidden>4.7 yrs</span><span class="sub">since 15 Apr 2022</span></td>
+          <td class="num pos">34.1%</td>
+          <td class="num">11.0%</td>
+          <td class="num pos"><strong>+23.1%</strong></td>
+          <td class="num pos">₹22.22 L<span class="sub keep">vs ₹14.48 L</span></td>
+          <td><span class="badge green">Outperforming</span></td>
+        </tr>
+        
+        <tr data-vb-row="out">
+          <td><a href="holdings/41.html">Thar Renewable Energy Ltd</a>
+            <span class="sub keep">Aditi Varma · Indian Equity · Self</span></td>
+          <td>Nifty 500 TRI<span class="sub">asset-class default</span></td>
+          <td class="num">₹6.45 L</td>
+          <td class="num nowrap" data-v="14" data-vb-held><span data-held-m>14 mo</span><span data-held-y hidden>1.2 yrs</span><span class="sub">since 18 Sep 2025</span></td>
+          <td class="num pos">24.2%</td>
+          <td class="num">5.9%</td>
+          <td class="num pos"><strong>+18.3%</strong></td>
+          <td class="num pos">₹1.16 L<span class="sub keep">vs ₹5.29 L</span></td>
+          <td><span class="badge green">Outperforming</span></td>
+        </tr>
+        
+        <tr data-vb-row="out">
+          <td><a href="holdings/34.html">Indus Valley Power Ltd</a>
+            <span class="sub keep">Aditi Varma · Indian Equity · Self</span></td>
+          <td>Nifty 500 TRI<span class="sub">asset-class default</span></td>
+          <td class="num">₹21.88 L</td>
+          <td class="num nowrap" data-v="32" data-vb-held><span data-held-m>32 mo</span><span data-held-y hidden>2.7 yrs</span><span class="sub">since 15 Mar 2024</span></td>
+          <td class="num pos">23.9%</td>
+          <td class="num">8.0%</td>
+          <td class="num pos"><strong>+15.8%</strong></td>
+          <td class="num pos">₹7.65 L<span class="sub keep">vs ₹14.22 L</span></td>
+          <td><span class="badge green">Outperforming</span></td>
+        </tr>
+        
+        <tr data-vb-row="out">
+          <td><a href="holdings/38.html">Kutch Cement Ltd</a>
+            <span class="sub keep">Aditi Varma · Indian Equity · Self</span></td>
+          <td>Nifty 500 TRI<span class="sub">asset-class default</span></td>
+          <td class="num">₹14.46 L</td>
+          <td class="num nowrap" data-v="23" data-vb-held><span data-held-m>23 mo</span><span data-held-y hidden>1.9 yrs</span><span class="sub">since 10 Jan 2025</span></td>
+          <td class="num pos">16.1%</td>
+          <td class="num">5.8%</td>
+          <td class="num pos"><strong>+10.3%</strong></td>
+          <td class="num pos">₹2.39 L<span class="sub keep">vs ₹12.07 L</span></td>
+          <td><span class="badge green">Outperforming</span></td>
+        </tr>
+        
+        <tr data-vb-row="out">
+          <td><a href="holdings/9.html">Tapti Focused Equity Fund - Direct Plan - Growth</a>
+            <span class="sub keep">Varma Ventures LLP · Indian Equity · Self</span></td>
+          <td>Nifty 500 TRI<span class="sub">chosen for this holding</span></td>
+          <td class="num">₹59.75 L</td>
+          <td class="num nowrap" data-v="17" data-vb-held><span data-held-m>17 mo</span><span data-held-y hidden>1.5 yrs</span><span class="sub">since 13 Jun 2025</span></td>
+          <td class="num pos">12.6%</td>
+          <td class="num">4.5%</td>
+          <td class="num pos"><strong>+8.1%</strong></td>
+          <td class="num pos">₹6.36 L<span class="sub keep">vs ₹53.39 L</span></td>
+          <td><span class="badge green">Outperforming</span></td>
+        </tr>
+        
+        <tr data-vb-row="out">
+          <td><a href="holdings/11.html">Western Ghats Value Portfolio (PMS)</a>
+            <span class="sub keep">Rohan Varma · Indian Equity · Western Ghats Capital</span></td>
+          <td>Nifty 500 TRI<span class="sub">asset-class default</span></td>
+          <td class="num">₹1.05 Cr</td>
+          <td class="num nowrap" data-v="32" data-vb-held><span data-held-m>32 mo</span><span data-held-y hidden>2.7 yrs</span><span class="sub">since 15 Mar 2024</span></td>
+          <td class="num pos">13.0%</td>
+          <td class="num">6.9%</td>
+          <td class="num pos"><strong>+6.1%</strong></td>
+          <td class="num pos">₹14.76 L<span class="sub keep">vs ₹90.12 L</span></td>
+          <td><span class="badge green">Outperforming</span></td>
+        </tr>
+        
+        <tr data-vb-row="out">
+          <td><a href="holdings/13.html">Sovereign Gold Bond 2029 Series III (demo)</a>
+            <span class="sub keep">Varma Family Trust · Gold-Silver · Arcadia Securities</span></td>
+          <td>Gold<span class="sub">chosen for this holding</span></td>
+          <td class="num">₹58.31 L</td>
+          <td class="num nowrap" data-v="49" data-vb-held><span data-held-m>49 mo</span><span data-held-y hidden>4.1 yrs</span><span class="sub">since 03 Nov 2022</span></td>
+          <td class="num pos">20.5%</td>
+          <td class="num">15.3%</td>
+          <td class="num pos"><strong>+5.2%</strong></td>
+          <td class="num pos">₹10.16 L<span class="sub keep">vs ₹48.15 L</span></td>
+          <td><span class="badge green">Outperforming</span></td>
+        </tr>
+        
+        <tr data-vb-row="out">
+          <td><a href="holdings/4.html">Nilgiri Small Cap Fund - Direct Plan - Growth</a>
+            <span class="sub keep">Aditi Varma · Indian Equity · Self</span></td>
+          <td>Nifty Smallcap 250 TRI<span class="sub">chosen for this holding</span></td>
+          <td class="num">₹33.04 L</td>
+          <td class="num nowrap" data-v="29" data-vb-held><span data-held-m>29 mo</span><span data-held-y hidden>2.5 yrs</span><span class="sub">since 14 Jun 2024</span></td>
+          <td class="num pos">3.9%</td>
+          <td class="num">−0.7%</td>
+          <td class="num pos"><strong>+4.6%</strong></td>
+          <td class="num pos">₹3.56 L<span class="sub keep">vs ₹29.48 L</span></td>
+          <td><span class="badge green">Outperforming</span></td>
+        </tr>
+        
+        <tr data-vb-row="out">
+          <td><a href="holdings/1.html">Aravalli Flexi Cap Fund - Direct Plan - Growth</a>
+            <span class="sub keep">Aditi Varma · Indian Equity · Self</span></td>
+          <td>Nifty 500 TRI<span class="sub">chosen for this holding</span></td>
+          <td class="num">₹1.62 Cr</td>
+          <td class="num nowrap" data-v="60" data-vb-held><span data-held-m>60 mo</span><span data-held-y hidden>5.0 yrs</span><span class="sub">since 08 Dec 2021</span></td>
+          <td class="num pos">18.0%</td>
+          <td class="num">14.3%</td>
+          <td class="num pos"><strong>+3.7%</strong></td>
+          <td class="num pos">₹19.53 L<span class="sub keep">vs ₹1.42 Cr</span></td>
+          <td><span class="badge green">Outperforming</span></td>
+        </tr>
+        
+        <tr data-vb-row="out">
+          <td><a href="holdings/6.html">Ganga ELSS Tax Saver Fund - Direct Plan - Growth</a>
+            <span class="sub keep">Rohan Varma · Indian Equity · Self</span></td>
+          <td>Nifty 500 TRI<span class="sub">chosen for this holding</span></td>
+          <td class="num">₹11.35 L</td>
+          <td class="num nowrap" data-v="58" data-vb-held><span data-held-m>58 mo</span><span data-held-y hidden>4.9 yrs</span><span class="sub">since 17 Jan 2022</span></td>
+          <td class="num pos">14.6%</td>
+          <td class="num">11.7%</td>
+          <td class="num pos"><strong>+2.9%</strong></td>
+          <td class="num pos">₹88,716<span class="sub keep">vs ₹10.47 L</span></td>
+          <td><span class="badge green">Outperforming</span></td>
+        </tr>
+        
+        <tr data-vb-row="out">
+          <td><a href="holdings/24.html">Atlas World Equity ETF (US listed)</a>
+            <span class="sub keep">Rohan Varma · Global Equity · Overseas broker</span></td>
+          <td>S&amp;P 500 in INR<span class="sub">chosen for this holding</span></td>
+          <td class="num">₹38.35 L</td>
+          <td class="num nowrap" data-v="26" data-vb-held><span data-held-m>26 mo</span><span data-held-y hidden>2.2 yrs</span><span class="sub">since 13 Sep 2024</span></td>
+          <td class="num pos">11.5%</td>
+          <td class="num">9.0%</td>
+          <td class="num pos"><strong>+2.6%</strong></td>
+          <td class="num pos">₹1.95 L<span class="sub keep">vs ₹36.40 L</span></td>
+          <td><span class="badge green">Outperforming</span></td>
+        </tr>
+        
+        <tr data-vb-row="out">
+          <td><a href="holdings/30.html">NPS Tier I · Scheme E (equity) · Demo Pension Fund</a>
+            <span class="sub keep">Aditi Varma · Indian Equity · NPS (CRA)</span></td>
+          <td>Nifty 500 TRI<span class="sub">asset-class default</span></td>
+          <td class="num">₹10.01 L</td>
+          <td class="num nowrap" data-v="59" data-vb-held><span data-held-m>59 mo</span><span data-held-y hidden>5.0 yrs</span><span class="sub">since 13 Dec 2021</span></td>
+          <td class="num pos">11.5%</td>
+          <td class="num">9.4%</td>
+          <td class="num pos"><strong>+2.1%</strong></td>
+          <td class="num pos">₹51,111<span class="sub keep">vs ₹9.50 L</span></td>
+          <td><span class="badge green">Outperforming</span></td>
+        </tr>
+        
+        <tr data-vb-row="out">
+          <td><a href="holdings/31.html">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</a>
+            <span class="sub keep">Aditi Varma · Debt · NPS (CRA)</span></td>
+          <td>Corporate bond (peer)<span class="sub">asset-class default</span></td>
+          <td class="num">₹3.72 L</td>
+          <td class="num nowrap" data-v="59" data-vb-held><span data-held-m>59 mo</span><span data-held-y hidden>5.0 yrs</span><span class="sub">since 13 Dec 2021</span></td>
+          <td class="num pos">8.5%</td>
+          <td class="num">7.1%</td>
+          <td class="num pos"><strong>+1.4%</strong></td>
+          <td class="num pos">₹12,401<span class="sub keep">vs ₹3.59 L</span></td>
+          <td><span class="badge green">Outperforming</span></td>
+        </tr>
+        
+        <tr data-vb-row="out">
+          <td><a href="holdings/3.html">Konark Mid Cap Fund - Direct Plan - Growth</a>
+            <span class="sub keep">Varma HUF · Indian Equity · Arcadia Wealth</span></td>
+          <td>Nifty Midcap 150 TRI<span class="sub">chosen for this holding</span></td>
+          <td class="num">₹71.43 L</td>
+          <td class="num nowrap" data-v="35" data-vb-held><span data-held-m>35 mo</span><span data-held-y hidden>3.0 yrs</span><span class="sub">since 13 Dec 2023</span></td>
+          <td class="num pos">12.6%</td>
+          <td class="num">11.4%</td>
+          <td class="num pos"><strong>+1.1%</strong></td>
+          <td class="num pos">₹1.94 L<span class="sub keep">vs ₹69.49 L</span></td>
+          <td><span class="badge green">Outperforming</span></td>
+        </tr>
+        
+        <tr data-vb-row="out">
+          <td><a href="holdings/35.html">Coromandel Motors Ltd</a>
+            <span class="sub keep">Varma Ventures LLP · Indian Equity · Self</span></td>
+          <td>Nifty 500 TRI<span class="sub">asset-class default</span></td>
+          <td class="num">₹19.85 L</td>
+          <td class="num nowrap" data-v="29" data-vb-held><span data-held-m>29 mo</span><span data-held-y hidden>2.5 yrs</span><span class="sub">since 25 Jun 2024</span></td>
+          <td class="num pos">4.9%</td>
+          <td class="num">3.9%</td>
+          <td class="num pos"><strong>+1.1%</strong></td>
+          <td class="num pos">₹50,169<span class="sub keep">vs ₹19.35 L</span></td>
+          <td><span class="badge green">Outperforming</span></td>
+        </tr>
+        
+      </tbody>
+      
+      <tbody>
+        <tr class="group expandable vb-group" data-expand="vb-none" tabindex="0" aria-expanded="true" aria-controls="vb-none" data-vb-group="none">
+          <td colspan="2"><span class="caret" aria-hidden="true"></span><strong>No verdict</strong> <span class="badge amber">5</span></td>
+          <td class="num"><strong>₹2.66 Cr</strong></td><td></td><td></td><td></td><td></td>
+          <td class="num "></td><td></td></tr>
+      </tbody>
+      <tbody id="vb-none">
+        
+        <tr data-vb-row="none">
+          <td><a href="holdings/26.html">Indus Long-Short Fund · Category III AIF</a>
+            <span class="sub keep">Aditi Varma · Alternate · Arcadia Wealth</span></td>
+          <td>—<span class="sub">alternates are judged on TVPI / IRR (Alternates page)</span></td>
+          <td class="num">₹1.21 Cr</td>
+          <td class="num nowrap" data-v="23" data-vb-held><span data-held-m>23 mo</span><span data-held-y hidden>2.0 yrs</span><span class="sub">since 20 Dec 2024</span></td>
+          <td class="num ">—</td>
+          <td class="num">—</td>
+          <td class="num "><strong>—</strong></td>
+          <td class="num ">—</td>
+          <td><span class="badge">No benchmark</span><span class="sub keep">alternates are judged on TVPI / IRR (Alternates page)</span></td>
+        </tr>
+        
+        <tr data-vb-row="none">
+          <td><a href="holdings/25.html">Himalaya Credit Opportunities Fund · Category II AIF</a>
+            <span class="sub keep">Varma Family Trust · Alternate · Arcadia Wealth</span></td>
+          <td>—<span class="sub">alternates are judged on TVPI / IRR (Alternates page)</span></td>
+          <td class="num">₹69.52 L</td>
+          <td class="num nowrap" data-v="36" data-vb-held><span data-held-m>36 mo</span><span data-held-y hidden>3.0 yrs</span><span class="sub">since 08 Dec 2023</span></td>
+          <td class="num ">—</td>
+          <td class="num">—</td>
+          <td class="num "><strong>—</strong></td>
+          <td class="num ">—</td>
+          <td><span class="badge">No benchmark</span><span class="sub keep">alternates are judged on TVPI / IRR (Alternates page)</span></td>
+        </tr>
+        
+        <tr data-vb-row="none">
+          <td><a href="holdings/27.html">Aravalli Real Estate Fund · Category II AIF</a>
+            <span class="sub keep">Varma Ventures LLP · Alternate · Self</span></td>
+          <td>—<span class="sub">alternates are judged on TVPI / IRR (Alternates page)</span></td>
+          <td class="num">₹33.00 L</td>
+          <td class="num nowrap" data-v="29" data-vb-held><span data-held-m>29 mo</span><span data-held-y hidden>2.5 yrs</span><span class="sub">since 25 Jun 2024</span></td>
+          <td class="num ">—</td>
+          <td class="num">—</td>
+          <td class="num "><strong>—</strong></td>
+          <td class="num ">—</td>
+          <td><span class="badge">No benchmark</span><span class="sub keep">alternates are judged on TVPI / IRR (Alternates page)</span></td>
+        </tr>
+        
+        <tr data-vb-row="none">
+          <td><a href="holdings/28.html">Coastal Office REIT</a>
+            <span class="sub keep">Varma Family Trust · Real Estate · Arcadia Securities</span></td>
+          <td>—<span class="sub">no index fund tracks this asset class</span></td>
+          <td class="num">₹26.02 L</td>
+          <td class="num nowrap" data-v="39" data-vb-held><span data-held-m>39 mo</span><span data-held-y hidden>3.3 yrs</span><span class="sub">since 30 Aug 2023</span></td>
+          <td class="num ">—</td>
+          <td class="num">—</td>
+          <td class="num "><strong>—</strong></td>
+          <td class="num ">—</td>
+          <td><span class="badge">No benchmark</span><span class="sub keep">no index fund tracks this asset class</span></td>
+        </tr>
+        
+        <tr data-vb-row="none">
+          <td><a href="holdings/29.html">Golden Quadrilateral Highways InvIT</a>
+            <span class="sub keep">Varma HUF · InvIT · Arcadia Securities</span></td>
+          <td>—<span class="sub">no index fund tracks this asset class</span></td>
+          <td class="num">₹16.54 L</td>
+          <td class="num nowrap" data-v="32" data-vb-held><span data-held-m>32 mo</span><span data-held-y hidden>2.7 yrs</span><span class="sub">since 05 Apr 2024</span></td>
+          <td class="num ">—</td>
+          <td class="num">—</td>
+          <td class="num "><strong>—</strong></td>
+          <td class="num ">—</td>
+          <td><span class="badge">No benchmark</span><span class="sub keep">no index fund tracks this asset class</span></td>
+        </tr>
+        
+      </tbody>
+      
+    </table>
+  </div>
+</div>
+<p class="muted mt-sm">Vs the same money: the holding's value now minus what its purchases and sales would be worth in its benchmark today. Pick a holding's benchmark on its page (Details tab); Auto follows its category or name.</p>
+
+    </main>
+  </div>
+</div>
+
+
+<script src="static/chart.umd.min.js"></script>
+<script src="static/demo.js"></script>
+<script src="static/app.js"></script>
+<script src="static/driver.js"></script>
+<script src="static/tour.js"></script>
+</body>
+</html>

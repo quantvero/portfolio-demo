@@ -1,0 +1,693 @@
+
+<!doctype html>
+<html data-demo-static="1" data-demo-root="../.." lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  
+  <title>Holding period · Quantvero Portfolio</title>
+  <link rel="stylesheet" href="../../static/app.css">
+  <link rel="stylesheet" href="../../static/v2.css">
+  
+  <link rel="stylesheet" href="../../static/v3_exec.css">
+  <link rel="stylesheet" href="../../static/driver.css">
+  <link rel="stylesheet" href="../../static/demo.css">
+  <link rel="icon" href="../../static/favicon.svg" type="image/svg+xml">
+</head>
+
+
+
+
+
+<body class="v2 v3 v3-light">
+<div class="v2-shell">
+  
+  <aside class="v2-side">
+    <a class="v2-brand" href="../../v3/index.html" data-tour="brand"><span class="mark">Q</span>Quantvero Portfolio</a>
+    
+    <a class="v2-menu-btn no-print" href="#site-menu" role="button" aria-controls="site-menu" aria-expanded="false" data-site-menu-toggle>
+      <svg class="ico-open" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M3 5.5h14M3 10h14M3 14.5h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+      <svg class="ico-close" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+      <span>Menu</span><span class="count" aria-label="3 need review">3</span>
+    </a>
+    <div class="v2-side-menu" id="site-menu" data-site-menu>
+    <nav class="v2-nav" aria-label="Primary">
+      <div class="v2-nav-label">Core desk</div>
+      <a href="../../v3/index.html" data-tour="nav-overview" class=""><span class="ico">◔</span>Overview &amp; alpha</a>
+      <a href="../portfolio.html" data-tour="nav-holdings" class=""><span class="ico">▦</span>Holdings explorer</a>
+
+      <div class="v2-nav-label">Intelligence</div>
+      <a href="../exposure__view-stock.html" class=""><span class="ico">⌬</span>Risk &amp; look-through</a>
+      <div class="v2-subnav">
+        <a href="../exposure__view-stock.html" class="">By stock &amp; sector</a>
+        <a href="../../lookthrough.html" class="">Overlap &amp; managers</a>
+        <a href="../../allocation.html" class="">Allocation &amp; IPS</a>
+        <a href="../advisors.html" class="">Advisor scorecard</a>
+      </div>
+      
+      <a href="../../versus-benchmark.html" data-tour="nav-versus" class=""><span class="ico">↗</span>Versus benchmark</a>
+      
+      <a href="../../review-list.html" data-tour="nav-review-list" class="">
+        <span class="ico">⚑</span>Review list
+        <span class="count" title="2 holding(s) to discuss">2</span>
+      </a>
+      
+      <a href="../../what-if.html" data-tour="nav-what-if" class=""><span class="ico">⇄</span>What-if scenario</a>
+
+      <a href="../reports.html" data-tour="nav-reports" class="on"><span class="ico">▤</span>Tax &amp; reports</a>
+      <div class="v2-subnav">
+        <a href="../../tax.html" class="">Tax harvesting</a>
+        <a href="cg_summary.html">Capital gains</a>
+        <a href="xirr.html">XIRR &amp; cashflows</a>
+        <a href="income.html">Income &amp; dividends</a>
+        <a href="../payouts.html" class="">Payouts</a>
+        <a href="../../history.html" class="">Net worth history</a>
+        <a href="../../redemptions.html" class="">Redemptions</a>
+        <a href="../alternates.html" class="">Alternates &amp; statements</a>
+      </div>
+
+      <div class="v2-nav-label">Back office</div>
+      <a href="../../review.html" data-tour="nav-hygiene" class="">
+        <span class="ico">✓</span>Data hygiene
+        <span class="count" title="3 item(s) need your input">3</span>
+      </a>
+      <div class="v2-subnav">
+        <a href="../../transactions.html" class="">Transactions</a>
+        <a href="../../import.html" class="">Import &amp; reconcile</a>
+        
+        
+        <a href="../../due-dates.html" class="">Due dates</a>
+        
+        <a href="../../settings.html" data-tour="nav-settings" class="">Settings &amp; health</a>
+      </div>
+    </nav>
+    
+    
+    <div class="v2-ticker" data-ticker>
+      
+      <div class="tick" data-tick title="BSE Sensex: 11 Dec 2026">
+        <div><div class="name">BSE Sensex</div><span class="asof">11 Dec 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty 50 TRI: 11 Dec 2026">
+        <div><div class="name">Nifty 50 TRI</div><span class="asof">11 Dec 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty 500 TRI: 11 Dec 2026">
+        <div><div class="name">Nifty 500 TRI</div><span class="asof">11 Dec 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty Midcap 150 TRI: 11 Dec 2026">
+        <div><div class="name">Nifty Midcap 150 TRI</div><span class="asof">11 Dec 2026</span></div>
+        <span class="pill neg">▼ 0.84%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty Smallcap 250 TRI: 11 Dec 2026">
+        <div><div class="name">Nifty Smallcap 250 TRI</div><span class="asof">11 Dec 2026</span></div>
+        <span class="pill neg">▼ 1.82%</span>
+      </div>
+      
+      <div class="nav"><button type="button" data-tick-step="-1" aria-label="Previous index">‹</button><button type="button" data-tick-step="1" aria-label="Next index">›</button></div>
+    </div>
+    
+    <div class="v2-side-foot">
+      <span>Demo viewer</span>
+      <div>
+        <button type="button" class="v2-side-tour" data-tour-start>Take the tour</button>
+        <a href="../../account.html">Account</a>
+      </div>
+    </div>
+    <a class="v2-menu-close" href="#" data-site-menu-close>Close menu</a>
+    </div>
+  </aside>
+  <div class="v2-main">
+    <header class="v2-top">
+      <form class="search-box desk-search" method="get" action="../portfolio.html" data-demo-action="/v2/portfolio" role="search" data-desk-search>
+        <label class="sr-only" for="desk-search-q">Search your book</label>
+        <input id="desk-search-q" type="search" name="q" value=""
+               placeholder="Search name, ISIN, code, entity…"
+               aria-label="Search holdings, ISINs, codes or entities"
+               aria-autocomplete="list" aria-controls="desk-search-results" aria-expanded="false"
+               autocomplete="off" spellcheck="false" data-desk-search-input>
+        <div id="desk-search-results" class="desk-search-results" role="listbox" hidden></div>
+        <kbd class="desk-search-hint" aria-hidden="true">/</kbd>
+      </form>
+      <button type="button" class="btn tour-header-btn no-print" data-tour-start title="Product walkthrough">Take the 60-second tour</button>
+      <div class="spacer"></div>
+      
+      <a class="hygiene-pill" href="../../review.html" title="3 item(s) need your input">
+        <span>⚠ 3<span class="hp-words"> need review</span></span>
+        <span class="go">→</span>
+      </a>
+      
+      
+      <a class="price-strip is-late" href="../../settings.html#prices" title="Every day at 07:30 and 23:15 IST. 23:15: the day&#39;s mutual fund NAVs (AMFI publishes them by about 23:00) and NSE / BSE closing prices; 07:30: catches anything published late. Weekends and holidays keep the last price.">
+        <span class="dot-inline red"></span>NAV 11 Dec 2026<span class="ps-next"> · next today 23:15</span></a>
+      
+      <form method="post" action="../../self-hosted.html" data-demo-action="/v2/prefs" class="no-print">
+        <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="next" value="/v2/reports/holding_period">
+        <input type="hidden" name="privacy" value="1">
+        <button class="btn" type="submit" title="Hide rupee amounts for screen sharing">Hide ₹</button>
+      </form>
+      <details class="v2-pick no-print">
+        <summary class="btn primary">+ Add</summary>
+        <div class="menu wide">
+          <a href="../../holdings/new.html">+ New holding</a>
+          <a href="../../transactions.html#add">⇄ Record transaction / CSV</a>
+          <a href="../../import.html">⇩ Import sheet</a>
+          <a href="../../export.xlsx">📊 Export workbook</a>
+        </div>
+      </details>
+      <form method="post" action="../../self-hosted.html" data-demo-action="/v2/prefs" class="no-print">
+  <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="next" value="/v2/reports/holding_period">
+  <input type="hidden" name="detail" value="1">
+  <button class="v2-pick" type="submit" title="Show codes, sources, ratios and the notes under each name">Details</button>
+</form>
+      <a class="avatar" href="../../account.html" title="Account &amp; security">D</a>
+    </header>
+    <main class="v2-content v2-record">
+      <div class="demo-ribbon no-print" role="note">
+  <span class="demo-tag">Demo</span>
+  <span>A made-up family portfolio. Names, prices and index levels are simulated, rebuilt 12 Dec 2026. Read-only: changes are not saved.</span>
+  <a class="demo-version" href="https://github.com/quantvero/portfolio-demo/blob/main/CHANGELOG.md" rel="noopener">v1.11.2 · what's new</a>
+  <a href="https://github.com/quantvero/portfolio-demo#self-hosting" rel="noopener">Get the self-hosted version →</a>
+</div>
+      
+        
+      
+      
+      
+<nav class="v2-crumb no-print" aria-label="Breadcrumb"><a href="../reports.html" title="All reports">←</a>
+  <a href="../reports.html">Reports</a><span>/</span><span class="v2-tag soft">Transactions</span></nav>
+<div class="v2-head">
+  <div><h1>Holding period</h1><p>Family · Open lots as on 12 Dec 2026, longest held first</p></div>
+  <form method="get" class="v2-filters no-print">
+    
+    
+    <button class="btn sm" type="button" data-print title="Print, or save as PDF from the print dialog">Print / PDF</button>
+    <a class="btn sm primary" href="holding_period.xlsx">Excel</a>
+  </form>
+</div>
+
+
+<div class="v2-card flush report-sec">
+  <div class="v2-card-head"><div><h2>Open lots</h2><span class="sub">236 rows</span></div></div>
+  <div class="v2-table-wrap">
+    <table class="v2t report">
+      <thead><tr><th class="">Holding</th><th class="">Portfolio</th><th class="">Asset class</th><th class="">Bought</th><th class="num">Days held</th><th class="num">Years</th><th class="num">Units</th><th class="num">Cost</th><th class="num">Value</th><th class="">Term</th></tr></thead>
+      <tbody>
+        <tr><td class="">Public Provident Fund account</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">11 Dec 2020</td><td class="num">2,192</td><td class="num">6.000</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹1,50,000</span></td><td class="num"><span class="">₹1,91,994</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">08 Dec 2021</td><td class="num">1,830</td><td class="num">5.010</td><td class="num">117,886.438</td><td class="num"><span class="">₹50,00,000</span></td><td class="num"><span class="">₹1,20,24,971</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Kaveri Nifty 50 Index Fund - Direct Plan - Growth</td><td class="">Varma Family Trust</td><td class="">Indian Equity</td><td class="nowrap">08 Dec 2021</td><td class="num">1,830</td><td class="num">5.010</td><td class="num">84,355.796</td><td class="num"><span class="">₹1,00,00,000</span></td><td class="num"><span class="">₹2,02,94,495</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">13 Dec 2021</td><td class="num">1,825</td><td class="num">5.000</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Public Provident Fund account</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">13 Dec 2021</td><td class="num">1,825</td><td class="num">5.000</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹1,50,000</span></td><td class="num"><span class="">₹1,91,994</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">13 Dec 2021</td><td class="num">1,825</td><td class="num">5.000</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">12 Jan 2022</td><td class="num">1,795</td><td class="num">4.910</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">12 Jan 2022</td><td class="num">1,795</td><td class="num">4.910</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Ganga ELSS Tax Saver Fund - Direct Plan - Growth</td><td class="">Rohan Varma</td><td class="">Indian Equity</td><td class="nowrap">17 Jan 2022</td><td class="num">1,790</td><td class="num">4.900</td><td class="num">1,515.501</td><td class="num"><span class="">₹1,50,000</span></td><td class="num"><span class="">₹3,18,507</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">11 Feb 2022</td><td class="num">1,765</td><td class="num">4.830</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">11 Feb 2022</td><td class="num">1,765</td><td class="num">4.830</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">14 Mar 2022</td><td class="num">1,734</td><td class="num">4.750</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">14 Mar 2022</td><td class="num">1,734</td><td class="num">4.750</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">13 Apr 2022</td><td class="num">1,704</td><td class="num">4.670</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">13 Apr 2022</td><td class="num">1,704</td><td class="num">4.670</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Brahmaputra Consumer Ltd</td><td class="">Rohan Varma</td><td class="">Indian Equity</td><td class="nowrap">15 Apr 2022</td><td class="num">1,702</td><td class="num">4.660</td><td class="num">1,095.835</td><td class="num"><span class="">₹10,00,000</span></td><td class="num"><span class="">₹36,70,065</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">13 May 2022</td><td class="num">1,674</td><td class="num">4.580</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">13 May 2022</td><td class="num">1,674</td><td class="num">4.580</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">13 Jun 2022</td><td class="num">1,643</td><td class="num">4.500</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">13 Jun 2022</td><td class="num">1,643</td><td class="num">4.500</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Konkan Gold ETF</td><td class="">Varma HUF</td><td class="">Gold-Silver</td><td class="nowrap">16 Jun 2022</td><td class="num">1,640</td><td class="num">4.490</td><td class="num">48,906.930</td><td class="num"><span class="">₹25,00,000</span></td><td class="num"><span class="">₹43,56,766</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">14 Jul 2022</td><td class="num">1,612</td><td class="num">4.410</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">14 Jul 2022</td><td class="num">1,612</td><td class="num">4.410</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">12 Aug 2022</td><td class="num">1,583</td><td class="num">4.330</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">12 Aug 2022</td><td class="num">1,583</td><td class="num">4.330</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">12 Sep 2022</td><td class="num">1,552</td><td class="num">4.250</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">12 Sep 2022</td><td class="num">1,552</td><td class="num">4.250</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">13 Oct 2022</td><td class="num">1,521</td><td class="num">4.160</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">13 Oct 2022</td><td class="num">1,521</td><td class="num">4.160</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Sovereign Gold Bond 2029 Series III (demo)</td><td class="">Varma Family Trust</td><td class="">Gold-Silver</td><td class="nowrap">03 Nov 2022</td><td class="num">1,500</td><td class="num">4.110</td><td class="num">520.712</td><td class="num"><span class="">₹30,00,000</span></td><td class="num"><span class="">₹58,30,877</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">11 Nov 2022</td><td class="num">1,492</td><td class="num">4.080</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">11 Nov 2022</td><td class="num">1,492</td><td class="num">4.080</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">13 Dec 2022</td><td class="num">1,460</td><td class="num">4.000</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Public Provident Fund account</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">13 Dec 2022</td><td class="num">1,460</td><td class="num">4.000</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹1,50,000</span></td><td class="num"><span class="">₹1,91,994</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">13 Dec 2022</td><td class="num">1,460</td><td class="num">4.000</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Sahyadri Bank Ltd</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">13 Dec 2022</td><td class="num">1,460</td><td class="num">4.000</td><td class="num">1,558.832</td><td class="num"><span class="">₹20,00,000</span></td><td class="num"><span class="">₹27,22,631</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Sahyadri Large Cap Fund - Direct Plan - Growth</td><td class="">Rohan Varma</td><td class="">Indian Equity</td><td class="nowrap">13 Dec 2022</td><td class="num">1,460</td><td class="num">4.000</td><td class="num">105,615.357</td><td class="num"><span class="">₹75,00,000</span></td><td class="num"><span class="">₹1,07,49,742</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Sukanya Samriddhi account</td><td class="">Kiara Varma</td><td class="">Debt</td><td class="nowrap">23 Dec 2022</td><td class="num">1,450</td><td class="num">3.970</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹1,50,000</span></td><td class="num"><span class="">₹1,82,985</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">12 Jan 2023</td><td class="num">1,430</td><td class="num">3.920</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">12 Jan 2023</td><td class="num">1,430</td><td class="num">3.920</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Ganga ELSS Tax Saver Fund - Direct Plan - Growth</td><td class="">Rohan Varma</td><td class="">Indian Equity</td><td class="nowrap">17 Jan 2023</td><td class="num">1,425</td><td class="num">3.900</td><td class="num">1,210.795</td><td class="num"><span class="">₹1,50,000</span></td><td class="num"><span class="">₹2,54,468</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">10 Feb 2023</td><td class="num">1,401</td><td class="num">3.840</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">10 Feb 2023</td><td class="num">1,401</td><td class="num">3.840</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">14 Mar 2023</td><td class="num">1,369</td><td class="num">3.750</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">14 Mar 2023</td><td class="num">1,369</td><td class="num">3.750</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">14 Apr 2023</td><td class="num">1,338</td><td class="num">3.660</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">14 Apr 2023</td><td class="num">1,338</td><td class="num">3.660</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">12 May 2023</td><td class="num">1,310</td><td class="num">3.590</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">12 May 2023</td><td class="num">1,310</td><td class="num">3.590</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Coastal Infra Finance 7.00% Tax-free Bond 2031</td><td class="">Varma Family Trust</td><td class="">Debt</td><td class="nowrap">22 May 2023</td><td class="num">1,300</td><td class="num">3.560</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹25,00,000</span></td><td class="num"><span class="">₹31,80,702</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">Deccan Infotech Ltd</td><td class="">Rohan Varma</td><td class="">Indian Equity</td><td class="nowrap">22 May 2023</td><td class="num">1,300</td><td class="num">3.560</td><td class="num">534.394</td><td class="num"><span class="">₹15,00,000</span></td><td class="num"><span class="">₹22,20,124</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">13 Jun 2023</td><td class="num">1,278</td><td class="num">3.500</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">13 Jun 2023</td><td class="num">1,278</td><td class="num">3.500</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">14 Jul 2023</td><td class="num">1,247</td><td class="num">3.410</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">14 Jul 2023</td><td class="num">1,247</td><td class="num">3.410</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">11 Aug 2023</td><td class="num">1,219</td><td class="num">3.340</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">11 Aug 2023</td><td class="num">1,219</td><td class="num">3.340</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Coastal Office REIT</td><td class="">Varma Family Trust</td><td class="">Real Estate</td><td class="nowrap">30 Aug 2023</td><td class="num">1,200</td><td class="num">3.290</td><td class="num">5,158.294</td><td class="num"><span class="">₹20,00,000</span></td><td class="num"><span class="">₹26,02,361</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">13 Sep 2023</td><td class="num">1,186</td><td class="num">3.250</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">13 Sep 2023</td><td class="num">1,186</td><td class="num">3.250</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">13 Oct 2023</td><td class="num">1,156</td><td class="num">3.160</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">13 Oct 2023</td><td class="num">1,156</td><td class="num">3.160</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">13 Nov 2023</td><td class="num">1,125</td><td class="num">3.080</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">13 Nov 2023</td><td class="num">1,125</td><td class="num">3.080</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Himalaya Credit Opportunities Fund · Category II AIF</td><td class="">Varma Family Trust</td><td class="">Alternate</td><td class="nowrap">08 Dec 2023</td><td class="num">1,100</td><td class="num">3.010</td><td class="num">3,000,000.000</td><td class="num"><span class="">₹30,00,000</span></td><td class="num"><span class="">₹29,79,369</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">08 Dec 2023</td><td class="num">1,100</td><td class="num">3.010</td><td class="num">1,448.262</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,47,729</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Vindhya Value Fund - Direct Plan - Growth</td><td class="">Varma Family Trust</td><td class="">Indian Equity</td><td class="nowrap">08 Dec 2023</td><td class="num">1,100</td><td class="num">3.010</td><td class="num">58,377.684</td><td class="num"><span class="">₹60,00,000</span></td><td class="num"><span class="">₹75,45,666</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">13 Dec 2023</td><td class="num">1,095</td><td class="num">3.000</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Narmada Corporate Bond Fund - Direct Plan - Growth</td><td class="">Varma Family Trust</td><td class="">Debt</td><td class="nowrap">13 Dec 2023</td><td class="num">1,095</td><td class="num">3.000</td><td class="num">271,076.172</td><td class="num"><span class="">₹1,00,00,000</span></td><td class="num"><span class="">₹1,22,75,440</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">Public Provident Fund account</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">13 Dec 2023</td><td class="num">1,095</td><td class="num">3.000</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹1,50,000</span></td><td class="num"><span class="">₹1,91,994</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Pacific US Equity Fund of Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Global Equity</td><td class="nowrap">13 Dec 2023</td><td class="num">1,095</td><td class="num">3.000</td><td class="num">229,123.945</td><td class="num"><span class="">₹40,00,000</span></td><td class="num"><span class="">₹53,42,964</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Indian Equity</td><td class="nowrap">13 Dec 2023</td><td class="num">1,095</td><td class="num">3.000</td><td class="num">33,842.465</td><td class="num"><span class="">₹40,00,000</span></td><td class="num"><span class="">₹58,44,550</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">13 Dec 2023</td><td class="num">1,095</td><td class="num">3.000</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Sukanya Samriddhi account</td><td class="">Kiara Varma</td><td class="">Debt</td><td class="nowrap">22 Dec 2023</td><td class="num">1,086</td><td class="num">2.970</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹1,50,000</span></td><td class="num"><span class="">₹1,82,985</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">05 Jan 2024</td><td class="num">1,072</td><td class="num">2.930</td><td class="num">1,538.005</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,56,884</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">12 Jan 2024</td><td class="num">1,065</td><td class="num">2.920</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">12 Jan 2024</td><td class="num">1,065</td><td class="num">2.920</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Ganga ELSS Tax Saver Fund - Direct Plan - Growth</td><td class="">Rohan Varma</td><td class="">Indian Equity</td><td class="nowrap">17 Jan 2024</td><td class="num">1,060</td><td class="num">2.900</td><td class="num">1,049.682</td><td class="num"><span class="">₹1,50,000</span></td><td class="num"><span class="">₹2,20,608</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">06 Feb 2024</td><td class="num">1,040</td><td class="num">2.850</td><td class="num">1,469.585</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,49,905</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">12 Feb 2024</td><td class="num">1,034</td><td class="num">2.830</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">12 Feb 2024</td><td class="num">1,034</td><td class="num">2.830</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">08 Mar 2024</td><td class="num">1,009</td><td class="num">2.760</td><td class="num">1,352.340</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,37,945</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">13 Mar 2024</td><td class="num">1,004</td><td class="num">2.750</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">13 Mar 2024</td><td class="num">1,004</td><td class="num">2.750</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Silk Route Emerging Markets Fund of Fund - Direct Growth</td><td class="">Varma HUF</td><td class="">Global Equity</td><td class="nowrap">15 Mar 2024</td><td class="num">1,002</td><td class="num">2.740</td><td class="num">140,740.011</td><td class="num"><span class="">₹20,00,000</span></td><td class="num"><span class="">₹22,99,973</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Indus Valley Power Ltd</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">15 Mar 2024</td><td class="num">1,002</td><td class="num">2.740</td><td class="num">1,418.027</td><td class="num"><span class="">₹7,85,621</span></td><td class="num"><span class="">₹13,82,496</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Western Ghats Value Portfolio (PMS)</td><td class="">Rohan Varma</td><td class="">Indian Equity</td><td class="nowrap">15 Mar 2024</td><td class="num">1,002</td><td class="num">2.740</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹75,00,000</span></td><td class="num"><span class="">₹1,04,87,519</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">05 Apr 2024</td><td class="num">981</td><td class="num">2.690</td><td class="num">1,216.141</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,24,052</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Golden Quadrilateral Highways InvIT</td><td class="">Varma HUF</td><td class="">InvIT</td><td class="nowrap">05 Apr 2024</td><td class="num">981</td><td class="num">2.690</td><td class="num">12,705.038</td><td class="num"><span class="">₹15,00,000</span></td><td class="num"><span class="">₹16,53,747</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">12 Apr 2024</td><td class="num">974</td><td class="num">2.670</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">12 Apr 2024</td><td class="num">974</td><td class="num">2.670</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">08 May 2024</td><td class="num">948</td><td class="num">2.600</td><td class="num">1,154.698</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,17,785</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">13 May 2024</td><td class="num">943</td><td class="num">2.580</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">13 May 2024</td><td class="num">943</td><td class="num">2.580</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">07 Jun 2024</td><td class="num">918</td><td class="num">2.510</td><td class="num">1,163.747</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,18,708</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">13 Jun 2024</td><td class="num">912</td><td class="num">2.500</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">13 Jun 2024</td><td class="num">912</td><td class="num">2.500</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Nilgiri Small Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">14 Jun 2024</td><td class="num">911</td><td class="num">2.490</td><td class="num">15,484.374</td><td class="num"><span class="">₹30,00,000</span></td><td class="num"><span class="">₹33,03,580</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Aravalli Real Estate Fund · Category II AIF</td><td class="">Varma Ventures LLP</td><td class="">Alternate</td><td class="nowrap">25 Jun 2024</td><td class="num">900</td><td class="num">2.460</td><td class="num">2,000,000.000</td><td class="num"><span class="">₹20,00,000</span></td><td class="num"><span class="">₹22,00,107</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Coromandel Motors Ltd</td><td class="">Varma Ventures LLP</td><td class="">Indian Equity</td><td class="nowrap">25 Jun 2024</td><td class="num">900</td><td class="num">2.460</td><td class="num">2,170.169</td><td class="num"><span class="">₹18,00,000</span></td><td class="num"><span class="">₹19,84,858</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Indian Equity</td><td class="nowrap">25 Jun 2024</td><td class="num">900</td><td class="num">2.460</td><td class="num">330.516</td><td class="num"><span class="">₹50,000</span></td><td class="num"><span class="">₹57,080</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">08 Jul 2024</td><td class="num">887</td><td class="num">2.430</td><td class="num">1,138.956</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,16,179</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">12 Jul 2024</td><td class="num">883</td><td class="num">2.420</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">12 Jul 2024</td><td class="num">883</td><td class="num">2.420</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Indian Equity</td><td class="nowrap">25 Jul 2024</td><td class="num">870</td><td class="num">2.380</td><td class="num">319.478</td><td class="num"><span class="">₹50,000</span></td><td class="num"><span class="">₹55,174</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">07 Aug 2024</td><td class="num">857</td><td class="num">2.350</td><td class="num">1,140.944</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,16,382</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">13 Aug 2024</td><td class="num">851</td><td class="num">2.330</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">13 Aug 2024</td><td class="num">851</td><td class="num">2.330</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Indian Equity</td><td class="nowrap">23 Aug 2024</td><td class="num">841</td><td class="num">2.300</td><td class="num">326.454</td><td class="num"><span class="">₹50,000</span></td><td class="num"><span class="">₹56,378</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Fixed Deposit 7.25% 3Y · Malabar Co-operative Bank</td><td class="">Rohan Varma</td><td class="">Debt</td><td class="nowrap">03 Sep 2024</td><td class="num">830</td><td class="num">2.270</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹50,00,000</span></td><td class="num"><span class="">₹58,61,993</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">06 Sep 2024</td><td class="num">827</td><td class="num">2.260</td><td class="num">1,164.831</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,18,818</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">12 Sep 2024</td><td class="num">821</td><td class="num">2.250</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">12 Sep 2024</td><td class="num">821</td><td class="num">2.250</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Atlas World Equity ETF (US listed)</td><td class="">Rohan Varma</td><td class="">Global Equity</td><td class="nowrap">13 Sep 2024</td><td class="num">820</td><td class="num">2.250</td><td class="num">356.971</td><td class="num"><span class="">₹30,00,000</span></td><td class="num"><span class="">₹38,34,947</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Malabar Pharma Ltd</td><td class="">Varma HUF</td><td class="">Indian Equity</td><td class="nowrap">13 Sep 2024</td><td class="num">820</td><td class="num">2.250</td><td class="num">492.172</td><td class="num"><span class="">₹9,00,000</span></td><td class="num"><span class="">₹7,72,546</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Indian Equity</td><td class="nowrap">24 Sep 2024</td><td class="num">809</td><td class="num">2.210</td><td class="num">311.628</td><td class="num"><span class="">₹50,000</span></td><td class="num"><span class="">₹53,818</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">07 Oct 2024</td><td class="num">796</td><td class="num">2.180</td><td class="num">1,168.055</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,19,147</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">11 Oct 2024</td><td class="num">792</td><td class="num">2.170</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">11 Oct 2024</td><td class="num">792</td><td class="num">2.170</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Indian Equity</td><td class="nowrap">24 Oct 2024</td><td class="num">779</td><td class="num">2.130</td><td class="num">320.154</td><td class="num"><span class="">₹50,000</span></td><td class="num"><span class="">₹55,290</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">06 Nov 2024</td><td class="num">766</td><td class="num">2.100</td><td class="num">1,218.956</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,24,339</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Himalaya Credit Opportunities Fund · Category II AIF</td><td class="">Varma Family Trust</td><td class="">Alternate</td><td class="nowrap">12 Nov 2024</td><td class="num">760</td><td class="num">2.080</td><td class="num">3,000,000.000</td><td class="num"><span class="">₹30,00,000</span></td><td class="num"><span class="">₹29,79,369</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Chambal Gilt Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Debt</td><td class="nowrap">12 Nov 2024</td><td class="num">760</td><td class="num">2.080</td><td class="num">46,614.179</td><td class="num"><span class="">₹40,00,000</span></td><td class="num"><span class="">₹46,63,231</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">12 Nov 2024</td><td class="num">760</td><td class="num">2.080</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">12 Nov 2024</td><td class="num">760</td><td class="num">2.080</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Indian Equity</td><td class="nowrap">22 Nov 2024</td><td class="num">750</td><td class="num">2.050</td><td class="num">340.893</td><td class="num"><span class="">₹50,000</span></td><td class="num"><span class="">₹58,872</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">06 Dec 2024</td><td class="num">736</td><td class="num">2.020</td><td class="num">1,236.718</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,26,151</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">12 Dec 2024</td><td class="num">730</td><td class="num">2.000</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">Public Provident Fund account</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">12 Dec 2024</td><td class="num">730</td><td class="num">2.000</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹1,50,000</span></td><td class="num"><span class="">₹1,91,994</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">Godavari Multi Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Indian Equity</td><td class="nowrap">12 Dec 2024</td><td class="num">730</td><td class="num">2.000</td><td class="num">69,020.462</td><td class="num"><span class="">₹35,00,000</span></td><td class="num"><span class="">₹36,39,794</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Kaveri Nifty Next 50 Index Fund - Direct Plan - Growth</td><td class="">Kiara Varma</td><td class="">Indian Equity</td><td class="nowrap">12 Dec 2024</td><td class="num">730</td><td class="num">2.000</td><td class="num">25,991.106</td><td class="num"><span class="">₹10,00,000</span></td><td class="num"><span class="">₹11,63,921</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">12 Dec 2024</td><td class="num">730</td><td class="num">2.000</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Indus Long-Short Fund · Category III AIF</td><td class="">Aditi Varma</td><td class="">Alternate</td><td class="nowrap">20 Dec 2024</td><td class="num">722</td><td class="num">1.980</td><td class="num">10,000,000.000</td><td class="num"><span class="">₹1,00,00,000</span></td><td class="num"><span class="">₹1,20,73,192</span></td><td class="">Taxed at the fund level</td></tr>
+      
+        <tr><td class="">Sukanya Samriddhi account</td><td class="">Kiara Varma</td><td class="">Debt</td><td class="nowrap">20 Dec 2024</td><td class="num">722</td><td class="num">1.980</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹1,50,000</span></td><td class="num"><span class="">₹1,82,985</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Indian Equity</td><td class="nowrap">24 Dec 2024</td><td class="num">718</td><td class="num">1.970</td><td class="num">324.713</td><td class="num"><span class="">₹50,000</span></td><td class="num"><span class="">₹56,077</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">06 Jan 2025</td><td class="num">705</td><td class="num">1.930</td><td class="num">1,218.548</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,24,298</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">10 Jan 2025</td><td class="num">701</td><td class="num">1.920</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">Kutch Cement Ltd</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">10 Jan 2025</td><td class="num">701</td><td class="num">1.920</td><td class="num">616.028</td><td class="num"><span class="">₹11,00,000</span></td><td class="num"><span class="">₹14,46,043</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">10 Jan 2025</td><td class="num">701</td><td class="num">1.920</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Ganga ELSS Tax Saver Fund - Direct Plan - Growth</td><td class="">Rohan Varma</td><td class="">Indian Equity</td><td class="nowrap">16 Jan 2025</td><td class="num">695</td><td class="num">1.900</td><td class="num">860.468</td><td class="num"><span class="">₹1,50,000</span></td><td class="num"><span class="">₹1,80,841</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Indian Equity</td><td class="nowrap">24 Jan 2025</td><td class="num">687</td><td class="num">1.880</td><td class="num">328.716</td><td class="num"><span class="">₹50,000</span></td><td class="num"><span class="">₹56,769</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">06 Feb 2025</td><td class="num">674</td><td class="num">1.850</td><td class="num">1,194.763</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,21,871</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">11 Feb 2025</td><td class="num">669</td><td class="num">1.830</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">11 Feb 2025</td><td class="num">669</td><td class="num">1.830</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Indian Equity</td><td class="nowrap">21 Feb 2025</td><td class="num">659</td><td class="num">1.800</td><td class="num">315.820</td><td class="num"><span class="">₹50,000</span></td><td class="num"><span class="">₹54,542</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">07 Mar 2025</td><td class="num">645</td><td class="num">1.770</td><td class="num">1,175.808</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,19,938</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">14 Mar 2025</td><td class="num">638</td><td class="num">1.750</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">14 Mar 2025</td><td class="num">638</td><td class="num">1.750</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Indian Equity</td><td class="nowrap">25 Mar 2025</td><td class="num">627</td><td class="num">1.720</td><td class="num">317.827</td><td class="num"><span class="">₹50,000</span></td><td class="num"><span class="">₹54,888</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">08 Apr 2025</td><td class="num">613</td><td class="num">1.680</td><td class="num">1,145.033</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,16,799</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">11 Apr 2025</td><td class="num">610</td><td class="num">1.670</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">11 Apr 2025</td><td class="num">610</td><td class="num">1.670</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Konkan Gold ETF</td><td class="">Varma HUF</td><td class="">Gold-Silver</td><td class="nowrap">21 Apr 2025</td><td class="num">600</td><td class="num">1.640</td><td class="num">19,544.178</td><td class="num"><span class="">₹15,00,000</span></td><td class="num"><span class="">₹17,41,050</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Vidarbha Steel Ltd</td><td class="">Rohan Varma</td><td class="">Indian Equity</td><td class="nowrap">21 Apr 2025</td><td class="num">600</td><td class="num">1.640</td><td class="num">448.973</td><td class="num"><span class="">₹7,00,000</span></td><td class="num"><span class="">₹6,01,404</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Indian Equity</td><td class="nowrap">25 Apr 2025</td><td class="num">596</td><td class="num">1.630</td><td class="num">317.968</td><td class="num"><span class="">₹50,000</span></td><td class="num"><span class="">₹54,913</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">08 May 2025</td><td class="num">583</td><td class="num">1.600</td><td class="num">1,113.546</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,13,587</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">14 May 2025</td><td class="num">577</td><td class="num">1.580</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">14 May 2025</td><td class="num">577</td><td class="num">1.580</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Indian Equity</td><td class="nowrap">23 May 2025</td><td class="num">568</td><td class="num">1.560</td><td class="num">307.211</td><td class="num"><span class="">₹50,000</span></td><td class="num"><span class="">₹53,055</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">06 Jun 2025</td><td class="num">554</td><td class="num">1.520</td><td class="num">1,155.399</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,17,856</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">13 Jun 2025</td><td class="num">547</td><td class="num">1.500</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">13 Jun 2025</td><td class="num">547</td><td class="num">1.500</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Tapti Focused Equity Fund - Direct Plan - Growth</td><td class="">Varma Ventures LLP</td><td class="">Indian Equity</td><td class="nowrap">13 Jun 2025</td><td class="num">547</td><td class="num">1.500</td><td class="num">49,163.435</td><td class="num"><span class="">₹50,00,000</span></td><td class="num"><span class="">₹59,74,606</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Sundarban Chemicals Ltd</td><td class="">Varma Ventures LLP</td><td class="">Indian Equity</td><td class="nowrap">20 Jun 2025</td><td class="num">540</td><td class="num">1.480</td><td class="num">118.302</td><td class="num"><span class="">₹6,00,000</span></td><td class="num"><span class="">₹5,58,879</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Indian Equity</td><td class="nowrap">25 Jun 2025</td><td class="num">535</td><td class="num">1.460</td><td class="num">310.200</td><td class="num"><span class="">₹50,000</span></td><td class="num"><span class="">₹53,571</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">08 Jul 2025</td><td class="num">522</td><td class="num">1.430</td><td class="num">1,158.863</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,18,209</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">11 Jul 2025</td><td class="num">519</td><td class="num">1.420</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">11 Jul 2025</td><td class="num">519</td><td class="num">1.420</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Indian Equity</td><td class="nowrap">25 Jul 2025</td><td class="num">505</td><td class="num">1.380</td><td class="num">303.215</td><td class="num"><span class="">₹50,000</span></td><td class="num"><span class="">₹52,365</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">07 Aug 2025</td><td class="num">492</td><td class="num">1.350</td><td class="num">1,080.979</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,10,265</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">13 Aug 2025</td><td class="num">486</td><td class="num">1.330</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">13 Aug 2025</td><td class="num">486</td><td class="num">1.330</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Indian Equity</td><td class="nowrap">25 Aug 2025</td><td class="num">474</td><td class="num">1.300</td><td class="num">287.298</td><td class="num"><span class="">₹50,000</span></td><td class="num"><span class="">₹49,616</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">05 Sep 2025</td><td class="num">463</td><td class="num">1.270</td><td class="num">1,130.549</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,15,321</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">12 Sep 2025</td><td class="num">456</td><td class="num">1.250</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">12 Sep 2025</td><td class="num">456</td><td class="num">1.250</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Aravalli Real Estate Fund · Category II AIF</td><td class="">Varma Ventures LLP</td><td class="">Alternate</td><td class="nowrap">18 Sep 2025</td><td class="num">450</td><td class="num">1.230</td><td class="num">1,000,000.000</td><td class="num"><span class="">₹10,00,000</span></td><td class="num"><span class="">₹11,00,054</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">Thar Renewable Energy Ltd</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">18 Sep 2025</td><td class="num">450</td><td class="num">1.230</td><td class="num">55.794</td><td class="num"><span class="">₹5,00,000</span></td><td class="num"><span class="">₹6,45,447</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Indian Equity</td><td class="nowrap">24 Sep 2025</td><td class="num">444</td><td class="num">1.220</td><td class="num">295.955</td><td class="num"><span class="">₹50,000</span></td><td class="num"><span class="">₹51,111</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">07 Oct 2025</td><td class="num">431</td><td class="num">1.180</td><td class="num">1,090.172</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,11,203</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">13 Oct 2025</td><td class="num">425</td><td class="num">1.160</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">13 Oct 2025</td><td class="num">425</td><td class="num">1.160</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Indian Equity</td><td class="nowrap">24 Oct 2025</td><td class="num">414</td><td class="num">1.130</td><td class="num">296.745</td><td class="num"><span class="">₹50,000</span></td><td class="num"><span class="">₹51,247</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Ganga Liquid Fund - Direct Plan - Growth</td><td class="">Varma Ventures LLP</td><td class="">Cash</td><td class="nowrap">07 Nov 2025</td><td class="num">400</td><td class="num">1.100</td><td class="num">1,855.409</td><td class="num"><span class="">₹80,00,000</span></td><td class="num"><span class="">₹86,05,749</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">07 Nov 2025</td><td class="num">400</td><td class="num">1.100</td><td class="num">1,081.113</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,10,279</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Indus Valley Power Ltd</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">07 Nov 2025</td><td class="num">400</td><td class="num">1.100</td><td class="num">825.807</td><td class="num"><span class="">₹8,00,000</span></td><td class="num"><span class="">₹8,05,115</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">12 Nov 2025</td><td class="num">395</td><td class="num">1.080</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">12 Nov 2025</td><td class="num">395</td><td class="num">1.080</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Indian Equity</td><td class="nowrap">24 Nov 2025</td><td class="num">383</td><td class="num">1.050</td><td class="num">310.401</td><td class="num"><span class="">₹50,000</span></td><td class="num"><span class="">₹53,606</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">Himalaya Credit Opportunities Fund · Category II AIF</td><td class="">Varma Family Trust</td><td class="">Alternate</td><td class="nowrap">27 Nov 2025</td><td class="num">380</td><td class="num">1.040</td><td class="num">1,000,000.000</td><td class="num"><span class="">₹10,00,000</span></td><td class="num"><span class="">₹9,93,123</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">05 Dec 2025</td><td class="num">372</td><td class="num">1.020</td><td class="num">1,123.786</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,14,631</span></td><td class="">Long term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">12 Dec 2025</td><td class="num">365</td><td class="num">1.000</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">Public Provident Fund account</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">12 Dec 2025</td><td class="num">365</td><td class="num">1.000</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹1,50,000</span></td><td class="num"><span class="">₹1,91,994</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">12 Dec 2025</td><td class="num">365</td><td class="num">1.000</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">Sukanya Samriddhi account</td><td class="">Kiara Varma</td><td class="">Debt</td><td class="nowrap">22 Dec 2025</td><td class="num">355</td><td class="num">0.970</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹1,50,000</span></td><td class="num"><span class="">₹1,82,985</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Indian Equity</td><td class="nowrap">24 Dec 2025</td><td class="num">353</td><td class="num">0.970</td><td class="num">311.049</td><td class="num"><span class="">₹50,000</span></td><td class="num"><span class="">₹53,718</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">07 Jan 2026</td><td class="num">339</td><td class="num">0.930</td><td class="num">1,061.874</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,08,316</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">12 Jan 2026</td><td class="num">334</td><td class="num">0.910</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">12 Jan 2026</td><td class="num">334</td><td class="num">0.910</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">Ganga ELSS Tax Saver Fund - Direct Plan - Growth</td><td class="">Rohan Varma</td><td class="">Indian Equity</td><td class="nowrap">16 Jan 2026</td><td class="num">330</td><td class="num">0.900</td><td class="num">765.672</td><td class="num"><span class="">₹1,50,000</span></td><td class="num"><span class="">₹1,60,918</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Indian Equity</td><td class="nowrap">23 Jan 2026</td><td class="num">323</td><td class="num">0.880</td><td class="num">308.087</td><td class="num"><span class="">₹50,000</span></td><td class="num"><span class="">₹53,206</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">06 Feb 2026</td><td class="num">309</td><td class="num">0.850</td><td class="num">1,079.266</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,10,090</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">12 Feb 2026</td><td class="num">303</td><td class="num">0.830</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">12 Feb 2026</td><td class="num">303</td><td class="num">0.830</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Indian Equity</td><td class="nowrap">23 Feb 2026</td><td class="num">292</td><td class="num">0.800</td><td class="num">313.355</td><td class="num"><span class="">₹50,000</span></td><td class="num"><span class="">₹54,116</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">06 Mar 2026</td><td class="num">281</td><td class="num">0.770</td><td class="num">1,011.620</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,03,190</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">13 Mar 2026</td><td class="num">274</td><td class="num">0.750</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">13 Mar 2026</td><td class="num">274</td><td class="num">0.750</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Indian Equity</td><td class="nowrap">26 Mar 2026</td><td class="num">261</td><td class="num">0.710</td><td class="num">292.798</td><td class="num"><span class="">₹50,000</span></td><td class="num"><span class="">₹50,566</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">08 Apr 2026</td><td class="num">248</td><td class="num">0.680</td><td class="num">1,007.249</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,02,744</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">13 Apr 2026</td><td class="num">243</td><td class="num">0.670</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">13 Apr 2026</td><td class="num">243</td><td class="num">0.670</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Indian Equity</td><td class="nowrap">24 Apr 2026</td><td class="num">232</td><td class="num">0.640</td><td class="num">319.332</td><td class="num"><span class="">₹50,000</span></td><td class="num"><span class="">₹55,148</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">08 May 2026</td><td class="num">218</td><td class="num">0.600</td><td class="num">970.067</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹98,951</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">14 May 2026</td><td class="num">212</td><td class="num">0.580</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">14 May 2026</td><td class="num">212</td><td class="num">0.580</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">Savings account · Sahyadri Bank</td><td class="">Aditi Varma</td><td class="">Cash</td><td class="nowrap">26 May 2026</td><td class="num">200</td><td class="num">0.550</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,00,000</span></td><td class="num"><span class="">₹12,19,581</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">Konark Mid Cap Fund - Direct Plan - Growth</td><td class="">Varma HUF</td><td class="">Indian Equity</td><td class="nowrap">26 May 2026</td><td class="num">200</td><td class="num">0.550</td><td class="num">310.552</td><td class="num"><span class="">₹50,000</span></td><td class="num"><span class="">₹53,632</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">08 Jun 2026</td><td class="num">187</td><td class="num">0.510</td><td class="num">954.077</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹97,320</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">12 Jun 2026</td><td class="num">183</td><td class="num">0.500</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">12 Jun 2026</td><td class="num">183</td><td class="num">0.500</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">08 Jul 2026</td><td class="num">157</td><td class="num">0.430</td><td class="num">894.571</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹91,250</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">14 Jul 2026</td><td class="num">151</td><td class="num">0.410</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">14 Jul 2026</td><td class="num">151</td><td class="num">0.410</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">07 Aug 2026</td><td class="num">127</td><td class="num">0.350</td><td class="num">918.591</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹93,701</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">13 Aug 2026</td><td class="num">121</td><td class="num">0.330</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">13 Aug 2026</td><td class="num">121</td><td class="num">0.330</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">07 Sep 2026</td><td class="num">96</td><td class="num">0.260</td><td class="num">941.187</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹96,006</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">11 Sep 2026</td><td class="num">92</td><td class="num">0.250</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">11 Sep 2026</td><td class="num">92</td><td class="num">0.250</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">07 Oct 2026</td><td class="num">66</td><td class="num">0.180</td><td class="num">920.058</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹93,850</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">13 Oct 2026</td><td class="num">60</td><td class="num">0.160</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">13 Oct 2026</td><td class="num">60</td><td class="num">0.160</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">Aravalli Flexi Cap Fund - Direct Plan - Growth</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">06 Nov 2026</td><td class="num">36</td><td class="num">0.100</td><td class="num">995.879</td><td class="num"><span class="">₹1,00,000</span></td><td class="num"><span class="">₹1,01,584</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Debt</td><td class="nowrap">12 Nov 2026</td><td class="num">30</td><td class="num">0.080</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹5,000</span></td><td class="num"><span class="">₹6,194</span></td><td class="">Short term</td></tr>
+      
+        <tr><td class="">NPS Tier I · Scheme E (equity) · Demo Pension Fund</td><td class="">Aditi Varma</td><td class="">Indian Equity</td><td class="nowrap">12 Nov 2026</td><td class="num">30</td><td class="num">0.080</td><td class="num"><span class="muted">—</span></td><td class="num"><span class="">₹12,500</span></td><td class="num"><span class="">₹16,686</span></td><td class="">Short term</td></tr>
+      </tbody>
+      <tfoot><tr><td class="">Total</td><td class=""></td><td class=""></td><td class=""></td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num"><span class="">₹14,24,85,621</span></td><td class="num"><span class="">₹19,34,89,150</span></td><td class=""></td></tr></tfoot>
+    </table>
+  </div>
+</div>
+
+
+
+    </main>
+  </div>
+</div>
+
+
+<script src="../../static/chart.umd.min.js"></script>
+<script src="../../static/demo.js"></script>
+<script src="../../static/app.js"></script>
+<script src="../../static/driver.js"></script>
+<script src="../../static/tour.js"></script>
+</body>
+</html>

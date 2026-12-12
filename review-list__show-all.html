@@ -1,0 +1,328 @@
+
+<!doctype html>
+<html data-demo-static="1" data-demo-root="." lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  
+  <title>Review list · Quantvero Portfolio</title>
+  <link rel="stylesheet" href="static/app.css">
+  <link rel="stylesheet" href="static/v2.css">
+  
+  <link rel="stylesheet" href="static/v3_exec.css">
+  <link rel="stylesheet" href="static/driver.css">
+  <link rel="stylesheet" href="static/demo.css">
+  <link rel="icon" href="static/favicon.svg" type="image/svg+xml">
+</head>
+
+
+
+
+
+<body class="v2 v3 v3-light">
+<div class="v2-shell">
+  
+  <aside class="v2-side">
+    <a class="v2-brand" href="v3/index.html" data-tour="brand"><span class="mark">Q</span>Quantvero Portfolio</a>
+    
+    <a class="v2-menu-btn no-print" href="#site-menu" role="button" aria-controls="site-menu" aria-expanded="false" data-site-menu-toggle>
+      <svg class="ico-open" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M3 5.5h14M3 10h14M3 14.5h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+      <svg class="ico-close" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+      <span>Menu</span><span class="count" aria-label="3 need review">3</span>
+    </a>
+    <div class="v2-side-menu" id="site-menu" data-site-menu>
+    <nav class="v2-nav" aria-label="Primary">
+      <div class="v2-nav-label">Core desk</div>
+      <a href="v3/index.html" data-tour="nav-overview" class=""><span class="ico">◔</span>Overview &amp; alpha</a>
+      <a href="v2/portfolio.html" data-tour="nav-holdings" class=""><span class="ico">▦</span>Holdings explorer</a>
+
+      <div class="v2-nav-label">Intelligence</div>
+      <a href="v2/exposure__view-stock.html" class=""><span class="ico">⌬</span>Risk &amp; look-through</a>
+      <div class="v2-subnav">
+        <a href="v2/exposure__view-stock.html" class="">By stock &amp; sector</a>
+        <a href="lookthrough.html" class="">Overlap &amp; managers</a>
+        <a href="allocation.html" class="">Allocation &amp; IPS</a>
+        <a href="v2/advisors.html" class="">Advisor scorecard</a>
+      </div>
+      
+      <a href="versus-benchmark.html" data-tour="nav-versus" class=""><span class="ico">↗</span>Versus benchmark</a>
+      
+      <a href="review-list.html" data-tour="nav-review-list" class="on">
+        <span class="ico">⚑</span>Review list
+        <span class="count" title="2 holding(s) to discuss">2</span>
+      </a>
+      
+      <a href="what-if.html" data-tour="nav-what-if" class=""><span class="ico">⇄</span>What-if scenario</a>
+
+      <a href="v2/reports.html" data-tour="nav-reports" class=""><span class="ico">▤</span>Tax &amp; reports</a>
+      <div class="v2-subnav">
+        <a href="tax.html" class="">Tax harvesting</a>
+        <a href="v2/reports/cg_summary.html">Capital gains</a>
+        <a href="v2/reports/xirr.html">XIRR &amp; cashflows</a>
+        <a href="v2/reports/income.html">Income &amp; dividends</a>
+        <a href="v2/payouts.html" class="">Payouts</a>
+        <a href="history.html" class="">Net worth history</a>
+        <a href="redemptions.html" class="">Redemptions</a>
+        <a href="v2/alternates.html" class="">Alternates &amp; statements</a>
+      </div>
+
+      <div class="v2-nav-label">Back office</div>
+      <a href="review.html" data-tour="nav-hygiene" class="">
+        <span class="ico">✓</span>Data hygiene
+        <span class="count" title="3 item(s) need your input">3</span>
+      </a>
+      <div class="v2-subnav">
+        <a href="transactions.html" class="">Transactions</a>
+        <a href="import.html" class="">Import &amp; reconcile</a>
+        
+        
+        <a href="due-dates.html" class="">Due dates</a>
+        
+        <a href="settings.html" data-tour="nav-settings" class="">Settings &amp; health</a>
+      </div>
+    </nav>
+    
+    
+    <div class="v2-ticker" data-ticker>
+      
+      <div class="tick" data-tick title="BSE Sensex: 11 Dec 2026">
+        <div><div class="name">BSE Sensex</div><span class="asof">11 Dec 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty 50 TRI: 11 Dec 2026">
+        <div><div class="name">Nifty 50 TRI</div><span class="asof">11 Dec 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty 500 TRI: 11 Dec 2026">
+        <div><div class="name">Nifty 500 TRI</div><span class="asof">11 Dec 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty Midcap 150 TRI: 11 Dec 2026">
+        <div><div class="name">Nifty Midcap 150 TRI</div><span class="asof">11 Dec 2026</span></div>
+        <span class="pill neg">▼ 0.84%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty Smallcap 250 TRI: 11 Dec 2026">
+        <div><div class="name">Nifty Smallcap 250 TRI</div><span class="asof">11 Dec 2026</span></div>
+        <span class="pill neg">▼ 1.82%</span>
+      </div>
+      
+      <div class="nav"><button type="button" data-tick-step="-1" aria-label="Previous index">‹</button><button type="button" data-tick-step="1" aria-label="Next index">›</button></div>
+    </div>
+    
+    <div class="v2-side-foot">
+      <span>Demo viewer</span>
+      <div>
+        <button type="button" class="v2-side-tour" data-tour-start>Take the tour</button>
+        <a href="account.html">Account</a>
+      </div>
+    </div>
+    <a class="v2-menu-close" href="#" data-site-menu-close>Close menu</a>
+    </div>
+  </aside>
+  <div class="v2-main">
+    <header class="v2-top">
+      <form class="search-box desk-search" method="get" action="v2/portfolio.html" data-demo-action="/v2/portfolio" role="search" data-desk-search>
+        <label class="sr-only" for="desk-search-q">Search your book</label>
+        <input id="desk-search-q" type="search" name="q" value=""
+               placeholder="Search name, ISIN, code, entity…"
+               aria-label="Search holdings, ISINs, codes or entities"
+               aria-autocomplete="list" aria-controls="desk-search-results" aria-expanded="false"
+               autocomplete="off" spellcheck="false" data-desk-search-input>
+        <div id="desk-search-results" class="desk-search-results" role="listbox" hidden></div>
+        <kbd class="desk-search-hint" aria-hidden="true">/</kbd>
+      </form>
+      <button type="button" class="btn tour-header-btn no-print" data-tour-start title="Product walkthrough">Take the 60-second tour</button>
+      <div class="spacer"></div>
+      
+      <a class="hygiene-pill" href="review.html" title="3 item(s) need your input">
+        <span>⚠ 3<span class="hp-words"> need review</span></span>
+        <span class="go">→</span>
+      </a>
+      
+      
+      <a class="price-strip is-late" href="settings.html#prices" title="Every day at 07:30 and 23:15 IST. 23:15: the day&#39;s mutual fund NAVs (AMFI publishes them by about 23:00) and NSE / BSE closing prices; 07:30: catches anything published late. Weekends and holidays keep the last price.">
+        <span class="dot-inline red"></span>NAV 11 Dec 2026<span class="ps-next"> · next today 23:15</span></a>
+      
+      <form method="post" action="self-hosted.html" data-demo-action="/v2/prefs" class="no-print">
+        <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="next" value="/review-list?show=all">
+        <input type="hidden" name="privacy" value="1">
+        <button class="btn" type="submit" title="Hide rupee amounts for screen sharing">Hide ₹</button>
+      </form>
+      <details class="v2-pick no-print">
+        <summary class="btn primary">+ Add</summary>
+        <div class="menu wide">
+          <a href="holdings/new.html">+ New holding</a>
+          <a href="transactions.html#add">⇄ Record transaction / CSV</a>
+          <a href="import.html">⇩ Import sheet</a>
+          <a href="export.xlsx">📊 Export workbook</a>
+        </div>
+      </details>
+      <form method="post" action="self-hosted.html" data-demo-action="/v2/prefs" class="no-print">
+  <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="next" value="/review-list?show=all">
+  <input type="hidden" name="detail" value="1">
+  <button class="v2-pick" type="submit" title="Show codes, sources, ratios and the notes under each name">Details</button>
+</form>
+      <a class="avatar" href="account.html" title="Account &amp; security">D</a>
+    </header>
+    <main class="v2-content v2-record">
+      <div class="demo-ribbon no-print" role="note">
+  <span class="demo-tag">Demo</span>
+  <span>A made-up family portfolio. Names, prices and index levels are simulated, rebuilt 12 Dec 2026. Read-only: changes are not saved.</span>
+  <a class="demo-version" href="https://github.com/quantvero/portfolio-demo/blob/main/CHANGELOG.md" rel="noopener">v1.11.2 · what's new</a>
+  <a href="https://github.com/quantvero/portfolio-demo#self-hosting" rel="noopener">Get the self-hosted version →</a>
+</div>
+      
+        
+      
+      
+      
+<div class="page-head rv-head">
+  <div>
+    <h1>Review list <span class="rv-chip">Portfolio watchlist</span></h1>
+    <p>Holdings flagged to discuss with their custodian or advisor. Add one from its page: <strong>Add to review list</strong>.</p>
+  </div>
+  <button type="button" class="btn no-print" data-copy-brief="#rv-brief" title="Copy the holdings shown as text, ready to paste into a message">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span data-copy-label>Copy brief</span></button>
+</div>
+
+<section class="rv-cards" aria-label="To discuss, in short" data-rv-cards>
+  <div class="rv-card">
+    <div class="rv-card-top"><span class="rv-k">Value under review</span><span class="rv-ic" aria-hidden="true">₹</span></div>
+    <div class="rv-v">₹2.31 Cr</div>
+    <div class="rv-m">Across 2 holdings to discuss</div>
+  </div>
+  <div class="rv-card">
+    <div class="rv-card-top"><span class="rv-k">Unrealised gain</span><span class="rv-ic pos" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></span></div>
+    <div class="rv-v pos">+₹75.42 L</div>
+    <div class="rv-m">Combined XIRR 16.5%</div>
+  </div>
+  <div class="rv-card">
+    <div class="rv-card-top"><span class="rv-k">Pending discussion</span><span class="rv-ic amber" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span></div>
+    <div class="rv-v" data-review-open>2 holdings</div>
+    <div class="rv-m">None behind its benchmark</div>
+  </div>
+  <div class="rv-card">
+    <div class="rv-card-top"><span class="rv-k">Main contact</span><span class="rv-ic blue" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14.5a6.5 6.5 0 0 1 3.5 5.5"/></svg></span></div>
+    <div class="rv-v">Self <span class="rv-n">(1)</span></div>
+    <div class="rv-m">Advisor · 1 of 2 to discuss</div>
+    
+  </div>
+</section>
+
+<div class="card rv-board">
+  <div class="rv-bar">
+    <nav class="rv-tabs" aria-label="Which holdings">
+      <a href="review-list__show-open.html" class="" data-rv-tab="open">To discuss <span class="rv-count">2</span></a><a href="review-list__show-done.html" class="" data-rv-tab="done">Discussed <span class="rv-count">0</span></a><a href="review-list__show-all.html" class="on" aria-current=page data-rv-tab="all">All <span class="rv-count">2</span></a>
+    </nav>
+    <form method="get" action="review-list.html" data-demo-action="/review-list" class="rv-filters no-print">
+      <input type="hidden" name="show" value="all">
+      <label>Benchmark <select name="v" data-autosubmit>
+        <option value="">All verdicts</option>
+        <option value="under" >Underperforming</option><option value="par" >On par</option><option value="out" >Outperforming</option><option value="early" >Too early</option><option value="none" >No verdict</option>
+      </select></label>
+      <label>Who to ask <select name="who" data-autosubmit>
+        <option value="">Everyone</option>
+        <option value="Arcadia Wealth" >Arcadia Wealth</option><option value="Self" >Self</option>
+      </select></label>
+      <noscript><button class="btn sm" type="submit">Apply</button></noscript>
+    </form>
+  </div>
+  <div class="table-wrap">
+    <table class="data rv-table" id="review-list-table" data-nofilter>
+      <thead><tr><th>Holding</th><th>Issue / note</th><th>Added</th><th>Who to ask</th><th class="num">Tenure</th><th class="num">Value</th><th class="num">Gain</th><th class="num">XIRR</th><th>Vs benchmark</th><th class="num no-print">Actions</th></tr></thead>
+      <tbody>
+      
+        <tr class="" data-review-row="1">
+          <td class="rv-holding"><a class="rv-name" href="holdings/1.html">Aravalli Flexi Cap Fund - Direct Plan - Growth</a>
+            <span class="rv-sub">Direct · Equity Flexi Cap · Aditi Varma</span></td>
+          <td class="review-note"><span class="rv-note">Trailing its benchmark for three years: discuss switching to an index fund.</span>
+            <a class="review-edit no-print" href="self-hosted.html#review-list" aria-label="Edit the note on Aravalli Flexi Cap Fund - Direct Plan - Growth">Edit note</a></td>
+          <td class="nowrap" title="Added by demo">12 Dec 2026</td>
+          
+          <td data-review-contact title="Custodian: CAMS"><span class="rv-who">Self</span><span class="rv-role">Advisor</span></td>
+          
+          
+          <td class="num nowrap" data-review-months title="Months since the last SIP instalment"><span class="rv-mo">1 mo</span><span class="rv-date from">since last SIP 06 Nov 2026</span><span class="rv-date">1st inv. 08 Dec 2021</span></td>
+          <td class="num rv-strong">₹1.62 Cr</td>
+          <td class="num"><span class="rv-strong pos">+₹75.90 L</span></td>
+          <td class="num"><span class="rv-strong pos">18.0%</span></td>
+          <td title="18.0% a year vs 14.3% in Nifty 500 TRI"><span class="rv-badge out"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg>Outperforming</span><span class="rv-sub">+3.7% vs Nifty 500 TRI</span></td>
+          <td class="num no-print"><div class="review-actions">
+            <form method="post" action="self-hosted.html" data-demo-action="/holdings/1/review-list/discussed" class="inline-form">
+              <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="back" value="list">
+              <input type="hidden" name="done" value="1">
+              <button class="btn sm rv-act" type="submit"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Discussed</button></form>
+            <form method="post" action="self-hosted.html" data-demo-action="/holdings/1/review-list/remove" class="inline-form">
+              <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="back" value="list">
+              <button class="btn sm rv-bin" type="submit" title="Remove from the review list" aria-label="Take Aravalli Flexi Cap Fund - Direct Plan - Growth off the review list" data-rv-remove><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg></button></form>
+          </div></td>
+        </tr>
+      
+        <tr class="" data-review-row="25">
+          <td class="rv-holding"><a class="rv-name" href="holdings/25.html">Himalaya Credit Opportunities Fund · Category II AIF</a>
+            <span class="rv-sub">Alternate · Varma Family Trust</span></td>
+          <td class="review-note"><span class="rv-note">Capital calls are slower than the plan: ask the manager for the deployment schedule.</span>
+            <a class="review-edit no-print" href="self-hosted.html#review-list" aria-label="Edit the note on Himalaya Credit Opportunities Fund · Category II AIF">Edit note</a></td>
+          <td class="nowrap" title="Added by demo">12 Dec 2026</td>
+          
+          <td data-review-contact title="Custodian: Himalaya Capital"><span class="rv-who">Arcadia Wealth</span><span class="rv-role">Advisor</span></td>
+          
+          
+          <td class="num nowrap" data-review-months title="Months since the first investment"><span class="rv-mo">36 mo</span><span class="rv-date from">since 1st inv. 08 Dec 2023</span><span class="rv-date">last buy 27 Nov 2025</span></td>
+          <td class="num rv-strong">₹69.52 L</td>
+          <td class="num"><span class="rv-strong neg">−₹48,139</span></td>
+          <td class="num"><span class="rv-strong pos">12.0%</span></td>
+          <td title="alternates are judged on TVPI / IRR (Alternates page)"><span class="rv-badge none">No benchmark</span><span class="rv-sub">alternates are judged on TVPI / IRR...</span></td>
+          <td class="num no-print"><div class="review-actions">
+            <form method="post" action="self-hosted.html" data-demo-action="/holdings/25/review-list/discussed" class="inline-form">
+              <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="back" value="list">
+              <input type="hidden" name="done" value="1">
+              <button class="btn sm rv-act" type="submit"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Discussed</button></form>
+            <form method="post" action="self-hosted.html" data-demo-action="/holdings/25/review-list/remove" class="inline-form">
+              <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="back" value="list">
+              <button class="btn sm rv-bin" type="submit" title="Remove from the review list" aria-label="Take Himalaya Credit Opportunities Fund · Category II AIF off the review list" data-rv-remove><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg></button></form>
+          </div></td>
+        </tr>
+      
+      </tbody>
+    </table>
+  </div>
+  <div class="rv-foot"><span data-rv-shown>Showing 2 of 2 holdings</span><span class="muted">Click a holding to open its page and notes.</span></div>
+</div>
+
+
+<textarea id="rv-brief" hidden readonly aria-hidden="true" tabindex="-1">
+Review list: 2 holdings (all), 12 Dec 2026
+
+1. Aravalli Flexi Cap Fund - Direct Plan - Growth
+   Issue: Trailing its benchmark for three years: discuss switching to an index fund.
+   Who to ask: Self (advisor)
+   Tenure: 1 months, first investment 08 Dec 2021, last SIP 06 Nov 2026
+   Value ₹1.62 Cr, gain ₹75.90 L, XIRR 18.0%
+   Vs benchmark: Outperforming, +3.7% a year vs Nifty 500 TRI
+
+2. Himalaya Credit Opportunities Fund · Category II AIF
+   Issue: Capital calls are slower than the plan: ask the manager for the deployment schedule.
+   Who to ask: Arcadia Wealth (advisor)
+   Tenure: 36 months, first investment 08 Dec 2023
+   Value ₹69.52 L, gain −₹48,139, XIRR 12.0%
+   Vs benchmark: No benchmark
+</textarea>
+
+    </main>
+  </div>
+</div>
+
+
+<script src="static/chart.umd.min.js"></script>
+<script src="static/demo.js"></script>
+<script src="static/app.js"></script>
+<script src="static/driver.js"></script>
+<script src="static/tour.js"></script>
+</body>
+</html>

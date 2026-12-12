@@ -1,0 +1,575 @@
+
+<!doctype html>
+<html data-demo-static="1" data-demo-root="." lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  
+  <title>Allocation & IPS · Quantvero Portfolio</title>
+  <link rel="stylesheet" href="static/app.css">
+  <link rel="stylesheet" href="static/v2.css">
+  
+  <link rel="stylesheet" href="static/v3_exec.css">
+  <link rel="stylesheet" href="static/driver.css">
+  <link rel="stylesheet" href="static/demo.css">
+  <link rel="icon" href="static/favicon.svg" type="image/svg+xml">
+</head>
+
+
+
+
+
+<body class="v2 v3 v3-light">
+<div class="v2-shell">
+  
+  <aside class="v2-side">
+    <a class="v2-brand" href="v3/index.html" data-tour="brand"><span class="mark">Q</span>Quantvero Portfolio</a>
+    
+    <a class="v2-menu-btn no-print" href="#site-menu" role="button" aria-controls="site-menu" aria-expanded="false" data-site-menu-toggle>
+      <svg class="ico-open" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M3 5.5h14M3 10h14M3 14.5h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+      <svg class="ico-close" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+      <span>Menu</span><span class="count" aria-label="3 need review">3</span>
+    </a>
+    <div class="v2-side-menu" id="site-menu" data-site-menu>
+    <nav class="v2-nav" aria-label="Primary">
+      <div class="v2-nav-label">Core desk</div>
+      <a href="v3/index.html" data-tour="nav-overview" class=""><span class="ico">◔</span>Overview &amp; alpha</a>
+      <a href="v2/portfolio.html" data-tour="nav-holdings" class=""><span class="ico">▦</span>Holdings explorer</a>
+
+      <div class="v2-nav-label">Intelligence</div>
+      <a href="v2/exposure__view-stock.html" class=""><span class="ico">⌬</span>Risk &amp; look-through</a>
+      <div class="v2-subnav">
+        <a href="v2/exposure__view-stock.html" class="">By stock &amp; sector</a>
+        <a href="lookthrough.html" class="">Overlap &amp; managers</a>
+        <a href="allocation.html" class="on">Allocation &amp; IPS</a>
+        <a href="v2/advisors.html" class="">Advisor scorecard</a>
+      </div>
+      
+      <a href="versus-benchmark.html" data-tour="nav-versus" class=""><span class="ico">↗</span>Versus benchmark</a>
+      
+      <a href="review-list.html" data-tour="nav-review-list" class="">
+        <span class="ico">⚑</span>Review list
+        <span class="count" title="2 holding(s) to discuss">2</span>
+      </a>
+      
+      <a href="what-if.html" data-tour="nav-what-if" class=""><span class="ico">⇄</span>What-if scenario</a>
+
+      <a href="v2/reports.html" data-tour="nav-reports" class=""><span class="ico">▤</span>Tax &amp; reports</a>
+      <div class="v2-subnav">
+        <a href="tax.html" class="">Tax harvesting</a>
+        <a href="v2/reports/cg_summary.html">Capital gains</a>
+        <a href="v2/reports/xirr.html">XIRR &amp; cashflows</a>
+        <a href="v2/reports/income.html">Income &amp; dividends</a>
+        <a href="v2/payouts.html" class="">Payouts</a>
+        <a href="history.html" class="">Net worth history</a>
+        <a href="redemptions.html" class="">Redemptions</a>
+        <a href="v2/alternates.html" class="">Alternates &amp; statements</a>
+      </div>
+
+      <div class="v2-nav-label">Back office</div>
+      <a href="review.html" data-tour="nav-hygiene" class="">
+        <span class="ico">✓</span>Data hygiene
+        <span class="count" title="3 item(s) need your input">3</span>
+      </a>
+      <div class="v2-subnav">
+        <a href="transactions.html" class="">Transactions</a>
+        <a href="import.html" class="">Import &amp; reconcile</a>
+        
+        
+        <a href="due-dates.html" class="">Due dates</a>
+        
+        <a href="settings.html" data-tour="nav-settings" class="">Settings &amp; health</a>
+      </div>
+    </nav>
+    
+    
+    <div class="v2-ticker" data-ticker>
+      
+      <div class="tick" data-tick title="BSE Sensex: 11 Dec 2026">
+        <div><div class="name">BSE Sensex</div><span class="asof">11 Dec 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty 50 TRI: 11 Dec 2026">
+        <div><div class="name">Nifty 50 TRI</div><span class="asof">11 Dec 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty 500 TRI: 11 Dec 2026">
+        <div><div class="name">Nifty 500 TRI</div><span class="asof">11 Dec 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty Midcap 150 TRI: 11 Dec 2026">
+        <div><div class="name">Nifty Midcap 150 TRI</div><span class="asof">11 Dec 2026</span></div>
+        <span class="pill neg">▼ 0.84%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty Smallcap 250 TRI: 11 Dec 2026">
+        <div><div class="name">Nifty Smallcap 250 TRI</div><span class="asof">11 Dec 2026</span></div>
+        <span class="pill neg">▼ 1.82%</span>
+      </div>
+      
+      <div class="nav"><button type="button" data-tick-step="-1" aria-label="Previous index">‹</button><button type="button" data-tick-step="1" aria-label="Next index">›</button></div>
+    </div>
+    
+    <div class="v2-side-foot">
+      <span>Demo viewer</span>
+      <div>
+        <button type="button" class="v2-side-tour" data-tour-start>Take the tour</button>
+        <a href="account.html">Account</a>
+      </div>
+    </div>
+    <a class="v2-menu-close" href="#" data-site-menu-close>Close menu</a>
+    </div>
+  </aside>
+  <div class="v2-main">
+    <header class="v2-top">
+      <form class="search-box desk-search" method="get" action="v2/portfolio.html" data-demo-action="/v2/portfolio" role="search" data-desk-search>
+        <label class="sr-only" for="desk-search-q">Search your book</label>
+        <input id="desk-search-q" type="search" name="q" value=""
+               placeholder="Search name, ISIN, code, entity…"
+               aria-label="Search holdings, ISINs, codes or entities"
+               aria-autocomplete="list" aria-controls="desk-search-results" aria-expanded="false"
+               autocomplete="off" spellcheck="false" data-desk-search-input>
+        <div id="desk-search-results" class="desk-search-results" role="listbox" hidden></div>
+        <kbd class="desk-search-hint" aria-hidden="true">/</kbd>
+      </form>
+      <button type="button" class="btn tour-header-btn no-print" data-tour-start title="Product walkthrough">Take the 60-second tour</button>
+      <div class="spacer"></div>
+      
+      <a class="hygiene-pill" href="review.html" title="3 item(s) need your input">
+        <span>⚠ 3<span class="hp-words"> need review</span></span>
+        <span class="go">→</span>
+      </a>
+      
+      
+      <a class="price-strip is-late" href="settings.html#prices" title="Every day at 07:30 and 23:15 IST. 23:15: the day&#39;s mutual fund NAVs (AMFI publishes them by about 23:00) and NSE / BSE closing prices; 07:30: catches anything published late. Weekends and holidays keep the last price.">
+        <span class="dot-inline red"></span>NAV 11 Dec 2026<span class="ps-next"> · next today 23:15</span></a>
+      
+      <form method="post" action="self-hosted.html" data-demo-action="/v2/prefs" class="no-print">
+        <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="next" value="/allocation">
+        <input type="hidden" name="privacy" value="1">
+        <button class="btn" type="submit" title="Hide rupee amounts for screen sharing">Hide ₹</button>
+      </form>
+      <details class="v2-pick no-print">
+        <summary class="btn primary">+ Add</summary>
+        <div class="menu wide">
+          <a href="holdings/new.html">+ New holding</a>
+          <a href="transactions.html#add">⇄ Record transaction / CSV</a>
+          <a href="import.html">⇩ Import sheet</a>
+          <a href="export.xlsx">📊 Export workbook</a>
+        </div>
+      </details>
+      <form method="post" action="self-hosted.html" data-demo-action="/v2/prefs" class="no-print">
+  <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="next" value="/allocation">
+  <input type="hidden" name="detail" value="1">
+  <button class="v2-pick" type="submit" title="Show codes, sources, ratios and the notes under each name">Details</button>
+</form>
+      <a class="avatar" href="account.html" title="Account &amp; security">D</a>
+    </header>
+    <main class="v2-content v2-record">
+      <div class="demo-ribbon no-print" role="note">
+  <span class="demo-tag">Demo</span>
+  <span>A made-up family portfolio. Names, prices and index levels are simulated, rebuilt 12 Dec 2026. Read-only: changes are not saved.</span>
+  <a class="demo-version" href="https://github.com/quantvero/portfolio-demo/blob/main/CHANGELOG.md" rel="noopener">v1.11.2 · what's new</a>
+  <a href="https://github.com/quantvero/portfolio-demo#self-hosting" rel="noopener">Get the self-hosted version →</a>
+</div>
+      
+        
+      
+      
+      
+<div class="page-head"><div><h1>Allocation &amp; investment policy</h1>
+  <p>Target vs actual for the whole family, with the rupee amount to move back inside the band.</p></div>
+  <div class="actions"><a class="btn" href="what-if.html" data-what-if-link>What-if: add money to a fund</a></div></div>
+
+
+
+<div class="grid g-3">
+  <div class="card span-2">
+    <div class="card-head"><h2>Actual vs target</h2><span class="sub">total ₹19.35 Cr · <a href="#targets">Edit targets</a></span></div>
+    <div class="card-body flush table-wrap">
+      <table class="data">
+        <thead><tr><th>Asset class</th><th class="num">Value</th><th class="num">Actual</th><th class="num">Target</th><th class="num">Band</th><th class="num">Drift</th><th class="num">To rebalance</th><th>Status</th></tr></thead>
+        <tbody>
+        
+          <tr><td>Indian Equity</td><td class="num">₹10.54 Cr</td><td class="num">54.5%</td>
+            <td class="num">45.0%</td><td class="num">±5%</td>
+            <td class="num neg">+9.5%</td>
+            <td class="num"><span class="neg">trim ₹1.84 Cr</span></td>
+            <td><span class="badge red" title="Above the target by more than the band">Over-allocated</span></td></tr>
+        
+          <tr><td>Debt</td><td class="num">₹2.82 Cr</td><td class="num">14.6%</td>
+            <td class="num">20.0%</td><td class="num">±5%</td>
+            <td class="num neg">−5.4%</td>
+            <td class="num"><span class="pos">add ₹1.05 Cr</span></td>
+            <td><span class="badge amber" title="Below the target by more than the band">Under-allocated</span></td></tr>
+        
+          <tr><td>Alternate</td><td class="num">₹2.23 Cr</td><td class="num">11.5%</td>
+            <td class="num">10.0%</td><td class="num">±3%</td>
+            <td class="num ">+1.5%</td>
+            <td class="num"><span class="neg">trim ₹29.76 L</span></td>
+            <td><span class="badge green" title="Inside the band around the target">On target</span></td></tr>
+        
+          <tr><td>Gold-Silver</td><td class="num">₹1.19 Cr</td><td class="num">6.2%</td>
+            <td class="num">8.0%</td><td class="num">±3%</td>
+            <td class="num ">−1.8%</td>
+            <td class="num"><span class="pos">add ₹35.50 L</span></td>
+            <td><span class="badge green" title="Inside the band around the target">On target</span></td></tr>
+        
+          <tr><td>Global Equity</td><td class="num">₹1.15 Cr</td><td class="num">5.9%</td>
+            <td class="num">10.0%</td><td class="num">±3%</td>
+            <td class="num neg">−4.1%</td>
+            <td class="num"><span class="pos">add ₹78.71 L</span></td>
+            <td><span class="badge amber" title="Below the target by more than the band">Under-allocated</span></td></tr>
+        
+          <tr><td>Cash</td><td class="num">₹98.25 L</td><td class="num">5.1%</td>
+            <td class="num">4.0%</td><td class="num">±2%</td>
+            <td class="num ">+1.1%</td>
+            <td class="num"><span class="neg">trim ₹20.86 L</span></td>
+            <td><span class="badge green" title="Inside the band around the target">On target</span></td></tr>
+        
+          <tr><td>Real Estate</td><td class="num">₹26.02 L</td><td class="num">1.3%</td>
+            <td class="num">2.0%</td><td class="num">±1%</td>
+            <td class="num ">−0.7%</td>
+            <td class="num"><span class="pos">add ₹12.67 L</span></td>
+            <td><span class="badge green" title="Inside the band around the target">On target</span></td></tr>
+        
+          <tr><td>InvIT</td><td class="num">₹16.54 L</td><td class="num">0.9%</td>
+            <td class="num">1.0%</td><td class="num">±1%</td>
+            <td class="num ">−0.1%</td>
+            <td class="num"><span class="pos">add ₹2.81 L</span></td>
+            <td><span class="badge green" title="Inside the band around the target">On target</span></td></tr>
+        
+        </tbody>
+      </table>
+    </div>
+    <div class="card-body muted">Alternates above are at their latest value (₹2.23 Cr).
+      On the Alternates page's rule (the whole commitment until 100% is called) they are ₹2.71 Cr,
+      13.7% of the portfolio counted that way; ₹50.00 L of the commitments is still to be called.</div>
+  </div>
+  <div class="card">
+    <div class="card-head"><h2>Chart</h2></div>
+    <div class="card-body"><div class="chart-box"><canvas data-chart="allocation" aria-label="Actual vs target allocation"></canvas></div></div>
+  </div>
+</div>
+
+
+<div class="card mt" id="cap-mix">
+  <div class="card-head"><h2>Indian equity by market cap</h2>
+    <span class="sub">large + mid + small = 100% · ₹10.15 Cr of Indian shares · <a href="#cap-targets">Edit cap targets</a></span></div>
+  
+  <div class="card-body flush table-wrap">
+    <table class="data" id="cap-mix-table" data-nofilter>
+      <thead><tr><th>Market cap</th><th class="num">Value</th><th class="num">Actual</th><th class="num">Target</th><th class="num">Band</th><th class="num">Drift</th><th class="num">To rebalance</th><th>Status</th></tr></thead>
+      <tbody>
+      
+        <tr data-cap-row="LargeCap"><td>Large cap</td><td class="num">₹4.54 Cr</td><td class="num">44.8%</td>
+          <td class="num">60%</td><td class="num">±5%</td>
+          <td class="num neg">−15.2%</td>
+          <td class="num"><span class="pos">add about ₹1.55 Cr</span></td>
+          <td><span class="badge amber" title="Below the target by more than the band">Under-allocated</span></td></tr>
+      
+        <tr data-cap-row="MidCap"><td>Mid cap</td><td class="num">₹2.85 Cr</td><td class="num">28.0%</td>
+          <td class="num">25%</td><td class="num">±5%</td>
+          <td class="num ">+3.0%</td>
+          <td class="num"><span class="neg">trim about ₹30.72 L</span></td>
+          <td><span class="badge green" title="Inside the band around the target">On target</span></td></tr>
+      
+        <tr data-cap-row="SmallCap"><td>Small cap</td><td class="num">₹2.76 Cr</td><td class="num">27.2%</td>
+          <td class="num">15%</td><td class="num">±5%</td>
+          <td class="num neg">+12.2%</td>
+          <td class="num"><span class="neg">trim about ₹1.24 Cr</span></td>
+          <td><span class="badge red" title="Above the target by more than the band">Over-allocated</span></td></tr>
+      
+      </tbody>
+    </table>
+  </div>
+  <div class="card-body"><p class="muted">Read through each fund's portfolio and the NSE cap lists as of 30 Nov 2026; 9% of equity is estimated from fund categories or indices.
+    The funds' own cash, global shares and REIT / InvIT units are not part of the split, nor ₹10.01 L that is not classified (<a href="lookthrough.html">load those portfolios</a>).
+     <a href="what-if.html">What-if</a> shows how a new investment moves these.</p></div>
+</div>
+
+<form method="post" action="self-hosted.html" data-demo-action="/allocation/targets" class="card mt medium" id="targets" data-sum-100>
+  <input type="hidden" name="csrf_token" value="demo-readonly">
+  <div class="card-head"><h2>Targets for the family</h2>
+    <span class="sub" id="targets-sum" data-targets-sum>must add up to 100% · currently 100.0%</span></div>
+  <p class="hint targets-hint">Type a target % for each class you use. Blank counts as 0. The running total updates as you type. Save when the total is 100%.</p>
+  <div class="card-body flush">
+    <table class="data">
+      <thead><tr><th>Asset class</th><th>Target %</th><th>Band ± %</th></tr></thead>
+      <tbody>
+      
+        
+        <tr><td>Indian Equity</td>
+          <td><input type="number" step="0.1" min="0" max="100" name="target_Indian_Equity" data-target-pct
+                     value="45.0" aria-label="Indian Equity target"></td>
+          <td><input type="number" step="0.5" min="0" max="50" name="band_Indian_Equity"
+                     value="5.0" placeholder="5" aria-label="Indian Equity band"></td></tr>
+      
+        
+        <tr><td>Global Equity</td>
+          <td><input type="number" step="0.1" min="0" max="100" name="target_Global_Equity" data-target-pct
+                     value="10.0" aria-label="Global Equity target"></td>
+          <td><input type="number" step="0.5" min="0" max="50" name="band_Global_Equity"
+                     value="3.0" placeholder="5" aria-label="Global Equity band"></td></tr>
+      
+        
+        <tr><td>Debt</td>
+          <td><input type="number" step="0.1" min="0" max="100" name="target_Debt" data-target-pct
+                     value="20.0" aria-label="Debt target"></td>
+          <td><input type="number" step="0.5" min="0" max="50" name="band_Debt"
+                     value="5.0" placeholder="5" aria-label="Debt band"></td></tr>
+      
+        
+        <tr><td>Gold-Silver</td>
+          <td><input type="number" step="0.1" min="0" max="100" name="target_Gold-Silver" data-target-pct
+                     value="8.0" aria-label="Gold-Silver target"></td>
+          <td><input type="number" step="0.5" min="0" max="50" name="band_Gold-Silver"
+                     value="3.0" placeholder="5" aria-label="Gold-Silver band"></td></tr>
+      
+        
+        <tr><td>Cash</td>
+          <td><input type="number" step="0.1" min="0" max="100" name="target_Cash" data-target-pct
+                     value="4.0" aria-label="Cash target"></td>
+          <td><input type="number" step="0.5" min="0" max="50" name="band_Cash"
+                     value="2.0" placeholder="5" aria-label="Cash band"></td></tr>
+      
+        
+        <tr><td>Alternate</td>
+          <td><input type="number" step="0.1" min="0" max="100" name="target_Alternate" data-target-pct
+                     value="10.0" aria-label="Alternate target"></td>
+          <td><input type="number" step="0.5" min="0" max="50" name="band_Alternate"
+                     value="3.0" placeholder="5" aria-label="Alternate band"></td></tr>
+      
+        
+        <tr><td>Real Estate</td>
+          <td><input type="number" step="0.1" min="0" max="100" name="target_Real_Estate" data-target-pct
+                     value="2.0" aria-label="Real Estate target"></td>
+          <td><input type="number" step="0.5" min="0" max="50" name="band_Real_Estate"
+                     value="1.0" placeholder="5" aria-label="Real Estate band"></td></tr>
+      
+        
+        <tr><td>InvIT</td>
+          <td><input type="number" step="0.1" min="0" max="100" name="target_InvIT" data-target-pct
+                     value="1.0" aria-label="InvIT target"></td>
+          <td><input type="number" step="0.5" min="0" max="50" name="band_InvIT"
+                     value="1.0" placeholder="5" aria-label="InvIT band"></td></tr>
+      
+      </tbody>
+    </table>
+  </div>
+  <div class="card-head"><span class="sub">Pick an entity in the top bar to set that entity's own policy.</span><button class="btn primary" type="submit">Save targets</button></div>
+</form>
+
+<form method="post" action="self-hosted.html" data-demo-action="/allocation/cap-targets" class="card mt medium" id="cap-targets" data-sum-100>
+  <input type="hidden" name="csrf_token" value="demo-readonly">
+  <div class="card-head"><h2>Market-cap targets for the family</h2>
+    <span class="sub" data-targets-sum>must add up to 100% · currently 100.0%</span></div>
+  <p class="hint targets-hint">How the Indian shares should split between large, mid and small cap. Leave all three blank for no cap targets.</p>
+  <div class="card-body flush">
+    <table class="data" data-nosort data-nofilter>
+      <thead><tr><th>Market cap</th><th>Target %</th><th>Band ± %</th></tr></thead>
+      <tbody>
+      
+        <tr><td>Large cap</td>
+          <td><input type="number" step="0.1" min="0" max="100" name="cap_LargeCap" data-target-pct
+                     value="60.0" aria-label="Large cap target"></td>
+          <td><input type="number" step="0.5" min="0" max="50" name="capband_LargeCap"
+                     value="5.0" placeholder="5" aria-label="Large cap band"></td></tr>
+      
+        <tr><td>Mid cap</td>
+          <td><input type="number" step="0.1" min="0" max="100" name="cap_MidCap" data-target-pct
+                     value="25.0" aria-label="Mid cap target"></td>
+          <td><input type="number" step="0.5" min="0" max="50" name="capband_MidCap"
+                     value="5.0" placeholder="5" aria-label="Mid cap band"></td></tr>
+      
+        <tr><td>Small cap</td>
+          <td><input type="number" step="0.1" min="0" max="100" name="cap_SmallCap" data-target-pct
+                     value="15.0" aria-label="Small cap target"></td>
+          <td><input type="number" step="0.5" min="0" max="50" name="capband_SmallCap"
+                     value="5.0" placeholder="5" aria-label="Small cap band"></td></tr>
+      
+      </tbody>
+    </table>
+  </div>
+  <div class="card-head"><span class="sub">A share of the Indian shares held, not of the whole portfolio.</span><button class="btn primary" type="submit">Save cap targets</button></div>
+</form>
+
+
+<h2 class="mt-lg">Across entities</h2>
+<div class="grid g-2 mt">
+
+  <div class="card">
+    <div class="card-head"><h3>Aditi Varma</h3><span class="sub">₹4.77 Cr</span></div>
+    <div class="card-body flush table-wrap">
+      <table class="data compact">
+        <thead><tr><th>Asset class</th><th class="num">Actual</th><th class="num">Target</th><th class="num">Drift</th></tr></thead>
+        <tbody><tr><td>Indian Equity</td><td class="num">57.7%</td>
+          <td class="num">45.0%</td>
+          <td class="num neg">+12.7%</td></tr><tr><td>Alternate</td><td class="num">25.3%</td>
+          <td class="num">10.0%</td>
+          <td class="num neg">+15.3%</td></tr><tr><td>Global Equity</td><td class="num">11.2%</td>
+          <td class="num">10.0%</td>
+          <td class="num ">+1.2%</td></tr><tr><td>Debt</td><td class="num">3.2%</td>
+          <td class="num">20.0%</td>
+          <td class="num neg">−16.8%</td></tr><tr><td>Cash</td><td class="num">2.6%</td>
+          <td class="num">4.0%</td>
+          <td class="num ">−1.4%</td></tr><tr><td>InvIT</td><td class="num">0.0%</td>
+          <td class="num">1.0%</td>
+          <td class="num ">−1.0%</td></tr><tr><td>Gold-Silver</td><td class="num">0.0%</td>
+          <td class="num">8.0%</td>
+          <td class="num neg">−8.0%</td></tr><tr><td>Real Estate</td><td class="num">0.0%</td>
+          <td class="num">2.0%</td>
+          <td class="num neg">−2.0%</td></tr></tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><h3>Kiara Varma</h3><span class="sub">₹18.96 L</span></div>
+    <div class="card-body flush table-wrap">
+      <table class="data compact">
+        <thead><tr><th>Asset class</th><th class="num">Actual</th><th class="num">Target</th><th class="num">Drift</th></tr></thead>
+        <tbody><tr><td>Indian Equity</td><td class="num">61.4%</td>
+          <td class="num">45.0%</td>
+          <td class="num neg">+16.4%</td></tr><tr><td>Debt</td><td class="num">38.6%</td>
+          <td class="num">20.0%</td>
+          <td class="num neg">+18.6%</td></tr><tr><td>Cash</td><td class="num">0.0%</td>
+          <td class="num">4.0%</td>
+          <td class="num neg">−4.0%</td></tr><tr><td>InvIT</td><td class="num">0.0%</td>
+          <td class="num">1.0%</td>
+          <td class="num ">−1.0%</td></tr><tr><td>Gold-Silver</td><td class="num">0.0%</td>
+          <td class="num">8.0%</td>
+          <td class="num neg">−8.0%</td></tr><tr><td>Global Equity</td><td class="num">0.0%</td>
+          <td class="num">10.0%</td>
+          <td class="num neg">−10.0%</td></tr><tr><td>Real Estate</td><td class="num">0.0%</td>
+          <td class="num">2.0%</td>
+          <td class="num neg">−2.0%</td></tr><tr><td>Alternate</td><td class="num">0.0%</td>
+          <td class="num">10.0%</td>
+          <td class="num neg">−10.0%</td></tr></tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><h3>Rohan Varma</h3><span class="sub">₹3.86 Cr</span></div>
+    <div class="card-body flush table-wrap">
+      <table class="data compact">
+        <thead><tr><th>Asset class</th><th class="num">Actual</th><th class="num">Target</th><th class="num">Drift</th></tr></thead>
+        <tbody><tr><td>Indian Equity</td><td class="num">74.9%</td>
+          <td class="num">45.0%</td>
+          <td class="num neg">+29.9%</td></tr><tr><td>Debt</td><td class="num">15.2%</td>
+          <td class="num">20.0%</td>
+          <td class="num ">−4.8%</td></tr><tr><td>Global Equity</td><td class="num">9.9%</td>
+          <td class="num">10.0%</td>
+          <td class="num ">−0.1%</td></tr><tr><td>Cash</td><td class="num">0.0%</td>
+          <td class="num">4.0%</td>
+          <td class="num neg">−4.0%</td></tr><tr><td>InvIT</td><td class="num">0.0%</td>
+          <td class="num">1.0%</td>
+          <td class="num ">−1.0%</td></tr><tr><td>Gold-Silver</td><td class="num">0.0%</td>
+          <td class="num">8.0%</td>
+          <td class="num neg">−8.0%</td></tr><tr><td>Real Estate</td><td class="num">0.0%</td>
+          <td class="num">2.0%</td>
+          <td class="num neg">−2.0%</td></tr><tr><td>Alternate</td><td class="num">0.0%</td>
+          <td class="num">10.0%</td>
+          <td class="num neg">−10.0%</td></tr></tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><h3>Varma Family Trust</h3><span class="sub">₹5.87 Cr</span></div>
+    <div class="card-body flush table-wrap">
+      <table class="data compact">
+        <thead><tr><th>Asset class</th><th class="num">Actual</th><th class="num">Target</th><th class="num">Drift</th></tr></thead>
+        <tbody><tr><td>Indian Equity</td><td class="num">47.4%</td>
+          <td class="num">45.0%</td>
+          <td class="num ">+2.4%</td></tr><tr><td>Debt</td><td class="num">26.3%</td>
+          <td class="num">20.0%</td>
+          <td class="num neg">+6.3%</td></tr><tr><td>Alternate</td><td class="num">11.8%</td>
+          <td class="num">10.0%</td>
+          <td class="num ">+1.8%</td></tr><tr><td>Gold-Silver</td><td class="num">9.9%</td>
+          <td class="num">8.0%</td>
+          <td class="num ">+1.9%</td></tr><tr><td>Real Estate</td><td class="num">4.4%</td>
+          <td class="num">2.0%</td>
+          <td class="num neg">+2.4%</td></tr><tr><td>Cash</td><td class="num">0.0%</td>
+          <td class="num">4.0%</td>
+          <td class="num neg">−4.0%</td></tr><tr><td>InvIT</td><td class="num">0.0%</td>
+          <td class="num">1.0%</td>
+          <td class="num ">−1.0%</td></tr><tr><td>Global Equity</td><td class="num">0.0%</td>
+          <td class="num">10.0%</td>
+          <td class="num neg">−10.0%</td></tr></tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><h3>Varma HUF</h3><span class="sub">₹2.63 Cr</span></div>
+    <div class="card-body flush table-wrap">
+      <table class="data compact">
+        <thead><tr><th>Asset class</th><th class="num">Actual</th><th class="num">Target</th><th class="num">Drift</th></tr></thead>
+        <tbody><tr><td>Indian Equity</td><td class="num">44.0%</td>
+          <td class="num">45.0%</td>
+          <td class="num ">−1.0%</td></tr><tr><td>Gold-Silver</td><td class="num">23.2%</td>
+          <td class="num">8.0%</td>
+          <td class="num neg">+15.2%</td></tr><tr><td>Debt</td><td class="num">17.8%</td>
+          <td class="num">20.0%</td>
+          <td class="num ">−2.2%</td></tr><tr><td>Global Equity</td><td class="num">8.8%</td>
+          <td class="num">10.0%</td>
+          <td class="num ">−1.2%</td></tr><tr><td>InvIT</td><td class="num">6.3%</td>
+          <td class="num">1.0%</td>
+          <td class="num neg">+5.3%</td></tr><tr><td>Cash</td><td class="num">0.0%</td>
+          <td class="num">4.0%</td>
+          <td class="num neg">−4.0%</td></tr><tr><td>Real Estate</td><td class="num">0.0%</td>
+          <td class="num">2.0%</td>
+          <td class="num neg">−2.0%</td></tr><tr><td>Alternate</td><td class="num">0.0%</td>
+          <td class="num">10.0%</td>
+          <td class="num neg">−10.0%</td></tr></tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><h3>Varma Ventures LLP</h3><span class="sub">₹2.04 Cr</span></div>
+    <div class="card-body flush table-wrap">
+      <table class="data compact">
+        <thead><tr><th>Asset class</th><th class="num">Actual</th><th class="num">Target</th><th class="num">Drift</th></tr></thead>
+        <tbody><tr><td>Cash</td><td class="num">42.1%</td>
+          <td class="num">4.0%</td>
+          <td class="num neg">+38.1%</td></tr><tr><td>Indian Equity</td><td class="num">41.7%</td>
+          <td class="num">45.0%</td>
+          <td class="num ">−3.3%</td></tr><tr><td>Alternate</td><td class="num">16.2%</td>
+          <td class="num">10.0%</td>
+          <td class="num neg">+6.2%</td></tr><tr><td>Debt</td><td class="num">0.0%</td>
+          <td class="num">20.0%</td>
+          <td class="num neg">−20.0%</td></tr><tr><td>InvIT</td><td class="num">0.0%</td>
+          <td class="num">1.0%</td>
+          <td class="num ">−1.0%</td></tr><tr><td>Gold-Silver</td><td class="num">0.0%</td>
+          <td class="num">8.0%</td>
+          <td class="num neg">−8.0%</td></tr><tr><td>Global Equity</td><td class="num">0.0%</td>
+          <td class="num">10.0%</td>
+          <td class="num neg">−10.0%</td></tr><tr><td>Real Estate</td><td class="num">0.0%</td>
+          <td class="num">2.0%</td>
+          <td class="num neg">−2.0%</td></tr></tbody>
+      </table>
+    </div>
+  </div>
+
+</div>
+
+
+    </main>
+  </div>
+</div>
+<script type="application/json" id="chart-data">{"actual": [54.49, 14.59, 11.54, 6.17, 5.93, 5.08, 1.34, 0.85], "labels": ["Indian Equity", "Debt", "Alternate", "Gold-Silver", "Global Equity", "Cash", "Real Estate", "InvIT"], "target": [45.0, 20.0, 10.0, 8.0, 10.0, 4.0, 2.0, 1.0]}</script>
+
+<script src="static/chart.umd.min.js"></script>
+<script src="static/demo.js"></script>
+<script src="static/app.js"></script>
+<script src="static/driver.js"></script>
+<script src="static/tour.js"></script>
+</body>
+</html>

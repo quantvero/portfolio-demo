@@ -1,0 +1,1048 @@
+
+<!doctype html>
+<html data-demo-static="1" data-demo-root="." lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  
+  <title>Holdings · Quantvero Portfolio</title>
+  <link rel="stylesheet" href="static/app.css">
+  <link rel="stylesheet" href="static/v2.css">
+  
+  <link rel="stylesheet" href="static/v3_exec.css">
+  <link rel="stylesheet" href="static/driver.css">
+  <link rel="stylesheet" href="static/demo.css">
+  <link rel="icon" href="static/favicon.svg" type="image/svg+xml">
+</head>
+
+
+
+
+
+<body class="v2 v3 v3-light">
+<div class="v2-shell">
+  
+  <aside class="v2-side">
+    <a class="v2-brand" href="v3/index.html" data-tour="brand"><span class="mark">Q</span>Quantvero Portfolio</a>
+    
+    <a class="v2-menu-btn no-print" href="#site-menu" role="button" aria-controls="site-menu" aria-expanded="false" data-site-menu-toggle>
+      <svg class="ico-open" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M3 5.5h14M3 10h14M3 14.5h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+      <svg class="ico-close" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+      <span>Menu</span><span class="count" aria-label="3 need review">3</span>
+    </a>
+    <div class="v2-side-menu" id="site-menu" data-site-menu>
+    <nav class="v2-nav" aria-label="Primary">
+      <div class="v2-nav-label">Core desk</div>
+      <a href="v3/index.html" data-tour="nav-overview" class=""><span class="ico">◔</span>Overview &amp; alpha</a>
+      <a href="v2/portfolio.html" data-tour="nav-holdings" class=""><span class="ico">▦</span>Holdings explorer</a>
+
+      <div class="v2-nav-label">Intelligence</div>
+      <a href="v2/exposure__view-stock.html" class=""><span class="ico">⌬</span>Risk &amp; look-through</a>
+      <div class="v2-subnav">
+        <a href="v2/exposure__view-stock.html" class="">By stock &amp; sector</a>
+        <a href="lookthrough.html" class="">Overlap &amp; managers</a>
+        <a href="allocation.html" class="">Allocation &amp; IPS</a>
+        <a href="v2/advisors.html" class="">Advisor scorecard</a>
+      </div>
+      
+      <a href="versus-benchmark.html" data-tour="nav-versus" class=""><span class="ico">↗</span>Versus benchmark</a>
+      
+      <a href="review-list.html" data-tour="nav-review-list" class="">
+        <span class="ico">⚑</span>Review list
+        <span class="count" title="2 holding(s) to discuss">2</span>
+      </a>
+      
+      <a href="what-if.html" data-tour="nav-what-if" class=""><span class="ico">⇄</span>What-if scenario</a>
+
+      <a href="v2/reports.html" data-tour="nav-reports" class=""><span class="ico">▤</span>Tax &amp; reports</a>
+      <div class="v2-subnav">
+        <a href="tax.html" class="">Tax harvesting</a>
+        <a href="v2/reports/cg_summary.html">Capital gains</a>
+        <a href="v2/reports/xirr.html">XIRR &amp; cashflows</a>
+        <a href="v2/reports/income.html">Income &amp; dividends</a>
+        <a href="v2/payouts.html" class="">Payouts</a>
+        <a href="history.html" class="">Net worth history</a>
+        <a href="redemptions.html" class="">Redemptions</a>
+        <a href="v2/alternates.html" class="">Alternates &amp; statements</a>
+      </div>
+
+      <div class="v2-nav-label">Back office</div>
+      <a href="review.html" data-tour="nav-hygiene" class="">
+        <span class="ico">✓</span>Data hygiene
+        <span class="count" title="3 item(s) need your input">3</span>
+      </a>
+      <div class="v2-subnav">
+        <a href="transactions.html" class="">Transactions</a>
+        <a href="import.html" class="">Import &amp; reconcile</a>
+        
+        
+        <a href="due-dates.html" class="">Due dates</a>
+        
+        <a href="settings.html" data-tour="nav-settings" class="">Settings &amp; health</a>
+      </div>
+    </nav>
+    
+    
+    <div class="v2-ticker" data-ticker>
+      
+      <div class="tick" data-tick title="BSE Sensex: 11 Dec 2026">
+        <div><div class="name">BSE Sensex</div><span class="asof">11 Dec 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty 50 TRI: 11 Dec 2026">
+        <div><div class="name">Nifty 50 TRI</div><span class="asof">11 Dec 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty 500 TRI: 11 Dec 2026">
+        <div><div class="name">Nifty 500 TRI</div><span class="asof">11 Dec 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty Midcap 150 TRI: 11 Dec 2026">
+        <div><div class="name">Nifty Midcap 150 TRI</div><span class="asof">11 Dec 2026</span></div>
+        <span class="pill neg">▼ 0.84%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty Smallcap 250 TRI: 11 Dec 2026">
+        <div><div class="name">Nifty Smallcap 250 TRI</div><span class="asof">11 Dec 2026</span></div>
+        <span class="pill neg">▼ 1.82%</span>
+      </div>
+      
+      <div class="nav"><button type="button" data-tick-step="-1" aria-label="Previous index">‹</button><button type="button" data-tick-step="1" aria-label="Next index">›</button></div>
+    </div>
+    
+    <div class="v2-side-foot">
+      <span>Demo viewer</span>
+      <div>
+        <button type="button" class="v2-side-tour" data-tour-start>Take the tour</button>
+        <a href="account.html">Account</a>
+      </div>
+    </div>
+    <a class="v2-menu-close" href="#" data-site-menu-close>Close menu</a>
+    </div>
+  </aside>
+  <div class="v2-main">
+    <header class="v2-top">
+      <form class="search-box desk-search" method="get" action="v2/portfolio.html" data-demo-action="/v2/portfolio" role="search" data-desk-search>
+        <label class="sr-only" for="desk-search-q">Search your book</label>
+        <input id="desk-search-q" type="search" name="q" value=""
+               placeholder="Search name, ISIN, code, entity…"
+               aria-label="Search holdings, ISINs, codes or entities"
+               aria-autocomplete="list" aria-controls="desk-search-results" aria-expanded="false"
+               autocomplete="off" spellcheck="false" data-desk-search-input>
+        <div id="desk-search-results" class="desk-search-results" role="listbox" hidden></div>
+        <kbd class="desk-search-hint" aria-hidden="true">/</kbd>
+      </form>
+      <button type="button" class="btn tour-header-btn no-print" data-tour-start title="Product walkthrough">Take the 60-second tour</button>
+      <div class="spacer"></div>
+      
+      <a class="hygiene-pill" href="review.html" title="3 item(s) need your input">
+        <span>⚠ 3<span class="hp-words"> need review</span></span>
+        <span class="go">→</span>
+      </a>
+      
+      
+      <a class="price-strip is-late" href="settings.html#prices" title="Every day at 07:30 and 23:15 IST. 23:15: the day&#39;s mutual fund NAVs (AMFI publishes them by about 23:00) and NSE / BSE closing prices; 07:30: catches anything published late. Weekends and holidays keep the last price.">
+        <span class="dot-inline red"></span>NAV 11 Dec 2026<span class="ps-next"> · next today 23:15</span></a>
+      
+      <form method="post" action="self-hosted.html" data-demo-action="/v2/prefs" class="no-print">
+        <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="next" value="/holdings">
+        <input type="hidden" name="privacy" value="1">
+        <button class="btn" type="submit" title="Hide rupee amounts for screen sharing">Hide ₹</button>
+      </form>
+      <details class="v2-pick no-print">
+        <summary class="btn primary">+ Add</summary>
+        <div class="menu wide">
+          <a href="holdings/new.html">+ New holding</a>
+          <a href="transactions.html#add">⇄ Record transaction / CSV</a>
+          <a href="import.html">⇩ Import sheet</a>
+          <a href="export.xlsx">📊 Export workbook</a>
+        </div>
+      </details>
+      <form method="post" action="self-hosted.html" data-demo-action="/v2/prefs" class="no-print">
+  <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="next" value="/holdings">
+  <input type="hidden" name="detail" value="1">
+  <button class="v2-pick" type="submit" title="Show codes, sources, ratios and the notes under each name">Details</button>
+</form>
+      <a class="avatar" href="account.html" title="Account &amp; security">D</a>
+    </header>
+    <main class="v2-content v2-record">
+      <div class="demo-ribbon no-print" role="note">
+  <span class="demo-tag">Demo</span>
+  <span>A made-up family portfolio. Names, prices and index levels are simulated, rebuilt 12 Dec 2026. Read-only: changes are not saved.</span>
+  <a class="demo-version" href="https://github.com/quantvero/portfolio-demo/blob/main/CHANGELOG.md" rel="noopener">v1.11.2 · what's new</a>
+  <a href="https://github.com/quantvero/portfolio-demo#self-hosting" rel="noopener">Get the self-hosted version →</a>
+</div>
+      
+        
+      
+      
+      
+<div class="page-head">
+  <div><h1>Holdings</h1><p class="">Master list: every position, its owner, custodian and live value. Click a column to sort.</p></div>
+  <form method="get" class="inline-form no-print">
+    <input type="search" name="q" value="" placeholder="Search name, code, entity" aria-label="Search" data-filter-table="holdings-table">
+    <select name="asset_class" data-autosubmit aria-label="Asset class">
+      <option value="">All asset classes</option>
+      <option >Indian Equity</option><option >Global Equity</option><option >Debt</option><option >Gold-Silver</option><option >Cash</option><option >Alternate</option><option >Real Estate</option><option >InvIT</option>
+    </select>
+    <select name="custodian" data-autosubmit aria-label="Custodian">
+      <option value="">All custodians</option>
+      <option >Aravalli Realty Partners</option><option >Arcadia Custody</option><option >Arcadia Securities</option><option >CAMS</option><option >Himalaya Capital</option><option >Indus Alternatives</option><option >KFintech</option><option >Malabar Co-operative Bank</option><option >NPS (CRA)</option><option >Overseas broker</option><option >Sahyadri Bank</option>
+    </select>
+    <select name="closed" data-autosubmit aria-label="Closed holdings">
+      <option value="">Open only</option><option value="1" >Include closed</option>
+    </select>
+    
+    <select name="alternates" data-autosubmit aria-label="Alternates">
+      <option value="">Alternates on their own page</option><option value="1" >Include alternates</option>
+    </select>
+    <select name="isin" data-autosubmit aria-label="ISIN">
+      <option value="">Any ISIN</option><option value="missing" >ISIN missing</option>
+    </select>
+  </form>
+</div>
+
+<div class="flash info">3 alternates (₹2.23 Cr latest value, ₹2.71 Cr counting open commitments) are on the <a href="v2/alternates.html">Alternates page</a> and still in net worth.
+  <a href="holdings__alternates-1.html">Show them here too</a>.</div>
+
+
+<div class="card prices-card is-late" id="prices">
+  <div class="prices-grid">
+    <div>
+      <span class="k">Prices update</span>
+      <b>Every day at 07:30 and 23:15 IST</b>
+      <span class="s">23:15: the day&#39;s mutual fund NAVs (AMFI publishes them by about 23:00) and NSE / BSE closing prices; 07:30: catches anything published late. Weekends and holidays keep the last price.</span>
+    </div>
+    <div>
+      <span class="k">Last update</span>
+      
+      <b>today 02:58 IST</b>
+      <span class="s">13 h 30 min ago · all sources ok</span>
+      
+    </div>
+    <div>
+      <span class="k">Prices are of</span>
+      <b>NAV 11 Dec 2026</b>
+      <span class="s">15 of 15 funds · NSE / BSE close 11 Dec 2026 (14 of 14)</span>
+      
+    </div>
+    <div>
+      <span class="k">Next update</span>
+      <b>today 23:15 IST</b><span class="s">in 6 h 45 min · <a href="settings.html#feeds">Data feeds</a></span>
+      
+    </div>
+  </div>
+  
+  <div class="flash error prices-note">The update due today 07:30 IST did not run, so prices are older than they should be. It runs again today 23:15 IST, or use <a href="settings.html#prices">Refresh prices now</a>.</div>
+  
+  
+  
+  
+</div>
+
+
+<div class="grid g-4">
+  <div class="card kpi"><div class="label">Current value</div><div class="value">₹17.12 Cr</div><div class="meta">38 holdings · without alternates</div></div>
+  <div class="card kpi"><div class="label">Invested</div><div class="value">₹12.25 Cr</div></div>
+  <div class="card kpi"><div class="label">Unrealised</div><div class="value pos">₹4.87 Cr</div><div class="meta">+39.7%</div></div>
+  <div class="card kpi"><div class="label">XIRR</div><div class="value pos">12.3%</div></div>
+</div>
+
+
+<div class="card mt">
+  <div class="card-body flush table-wrap">
+    
+    <table class="data sortable" id="holdings-table">
+      
+      <thead><tr>
+        <th>Name</th><th>Entity</th><th class="x">Class</th><th class="x">Custodian</th>
+        <th class="num x">Units</th><th class="num x">Price</th><th class="num">Invested</th><th class="num">Value</th>
+        <th class="num">Gain</th><th class="num">Return</th><th class="num">XIRR</th><th>Verdict</th><th class="num" title="Share of net worth, alternates included">Weight</th>
+      </tr></thead>
+      <tbody>
+      
+        
+        <tr>
+          <td><a href="holdings/20.html">Ganga Liquid Fund - Direct Plan - Growth</a>
+            <span class="sub">AMFI · 990301 · Active
+              · <span class="mono">INFZ13M01011</span></span></td>
+          <td>Varma Ventures LLP</td>
+          <td class="x">Cash</td>
+          <td class="x">CAMS</td>
+          <td class="num x" data-v="1855.4091">1,855.409</td>
+          <td class="num x" data-v="4638.195">4,638.19<span class="sub">11 Dec 2026</span></td>
+          <td class="num" data-v="8000000.0">₹80,00,000</td>
+          <td class="num" data-v="8605749.2105745">₹86,05,749</td>
+          <td class="num pos" data-v="605749.2105745003">₹6,05,749</td>
+          <td class="num pos" data-v="7.571865132181253">+7.6%</td>
+          <td class="num pos" data-v="0.06887042989392776">6.9%</td>
+          <td title="Liquid fund: ICICI Pru Liquid Fund NAV 3,811.8534 on 07 Nov 2025 → 4,100.0000 on 11 Dec 2026 (+7.6%)"><span class="badge blue">On par</span>
+            <span class="sub">6.9% vs 6.9% Liquid fund</span></td>
+          <td class="num" data-v="4.447664998268322">4.4%</td>
+        </tr>
+      
+        
+        <tr>
+          <td><a href="holdings/21.html">Savings account · Sahyadri Bank</a>
+            <span class="sub">MANUAL
+              · no ISIN exists</span></td>
+          <td>Aditi Varma</td>
+          <td class="x">Cash</td>
+          <td class="x">Sahyadri Bank</td>
+          <td class="num x" data-v="0"><span class="muted" title="Held as an amount (capital calls / deposits), not units">—</span></td>
+          <td class="num x" data-v="0"><span class="muted">manual value</span></td>
+          <td class="num" data-v="1200000.0">₹12,00,000</td>
+          <td class="num" data-v="1219580.66">₹12,19,581</td>
+          <td class="num pos" data-v="19580.659999999916">₹19,581</td>
+          <td class="num pos" data-v="1.6317216666666596">+1.6%</td>
+          <td class="num pos" data-v="0.02997916804305664">3.0%</td>
+          <td title="Liquid fund: ICICI Pru Liquid Fund NAV 3,946.7597 on 26 May 2026 → 4,100.0000 on 11 Dec 2026 (+3.9%)"><span class="badge red">Under­performing</span>
+            <span class="sub">3.0% vs 7.2% Liquid fund</span></td>
+          <td class="num" data-v="0.6303095850599236">0.6%</td>
+        </tr>
+      
+        
+        <tr>
+          <td><a href="holdings/15.html">Chambal Gilt Fund - Direct Plan - Growth</a>
+            <span class="sub">AMFI · 990202 · Active
+              · <span class="mono">INFZ12M01013</span></span></td>
+          <td>Varma HUF</td>
+          <td class="x">Debt</td>
+          <td class="x">KFintech</td>
+          <td class="num x" data-v="46614.1791">46,614.179</td>
+          <td class="num x" data-v="100.0389">100.04<span class="sub">11 Dec 2026</span></td>
+          <td class="num" data-v="4000000.0">₹40,00,000</td>
+          <td class="num" data-v="4663231.20156699">₹46,63,231</td>
+          <td class="num pos" data-v="663231.2015669905">₹6,63,231</td>
+          <td class="num pos" data-v="16.580780039174762">+16.6%</td>
+          <td class="num pos" data-v="0.07646142798086646">7.6%</td>
+          <td title="Gilt (8-13 yr G-Sec): Nippon India ETF Nifty 8-13 yr G-Sec NAV 32.6801 on 12 Nov 2024 → 38.0000 on 11 Dec 2026 (+16.3%)"><span class="badge blue">On par</span>
+            <span class="sub">7.6% vs 7.5% Gilt (8-13 yr G-Sec)</span></td>
+          <td class="num" data-v="2.4100737410005983">2.4%</td>
+        </tr>
+      
+        
+        <tr>
+          <td><a href="holdings/18.html">Coastal Infra Finance 7.00% Tax-free Bond 2031</a>
+            <span class="sub">MANUAL
+              · <span class="mono">INEZ03D01014</span></span></td>
+          <td>Varma Family Trust</td>
+          <td class="x">Debt</td>
+          <td class="x">Arcadia Securities</td>
+          <td class="num x" data-v="0"><span class="muted" title="Held as an amount (capital calls / deposits), not units">—</span></td>
+          <td class="num x" data-v="0"><span class="muted">manual value</span></td>
+          <td class="num" data-v="2500000.0">₹25,00,000</td>
+          <td class="num" data-v="3180701.6">₹31,80,702</td>
+          <td class="num pos" data-v="680701.6000000001">₹6,80,702</td>
+          <td class="num pos" data-v="27.228064000000003">+27.2%</td>
+          <td class="num pos" data-v="0.06995044974081863">7.0%</td>
+          <td title="Corporate bond (peer): HDFC Corporate Bond Fund regular plan (active) NAV 88.5247 on 22 May 2023 → 112.0000 on 11 Dec 2026 (+26.5%)"><span class="badge blue">On par</span>
+            <span class="sub">7.0% vs 6.8% Corporate bond (peer)</span></td>
+          <td class="num" data-v="1.6438656100822684">1.6%</td>
+        </tr>
+      
+        
+        <tr>
+          <td><a href="holdings/16.html">Fixed Deposit 7.25% 3Y · Malabar Co-operative Bank</a>
+            <span class="sub">MANUAL
+              · no ISIN exists</span></td>
+          <td>Rohan Varma</td>
+          <td class="x">Debt</td>
+          <td class="x">Malabar Co-operative Bank</td>
+          <td class="num x" data-v="0"><span class="muted" title="Held as an amount (capital calls / deposits), not units">—</span></td>
+          <td class="num x" data-v="0"><span class="muted">manual value</span></td>
+          <td class="num" data-v="5000000.0">₹50,00,000</td>
+          <td class="num" data-v="5861993.36">₹58,61,993</td>
+          <td class="num pos" data-v="861993.3600000003">₹8,61,993</td>
+          <td class="num pos" data-v="17.239867200000006">+17.2%</td>
+          <td class="num pos" data-v="0.07244862117162645">7.2%</td>
+          <td title="Corporate bond (peer): HDFC Corporate Bond Fund regular plan (active) NAV 94.7424 on 03 Sep 2024 → 112.0000 on 11 Dec 2026 (+18.2%)"><span class="badge blue">On par</span>
+            <span class="sub">7.3% vs 7.6% Corporate bond (peer)</span></td>
+          <td class="num" data-v="3.0296238072237287">3.0%</td>
+        </tr>
+      
+        
+        <tr>
+          <td><a href="holdings/31.html">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</a>
+            <span class="sub">MANUAL
+              · no ISIN exists</span></td>
+          <td>Aditi Varma</td>
+          <td class="x">Debt</td>
+          <td class="x">NPS (CRA)</td>
+          <td class="num x" data-v="0"><span class="muted" title="Held as an amount (capital calls / deposits), not units">—</span></td>
+          <td class="num x" data-v="0"><span class="muted">manual value</span></td>
+          <td class="num" data-v="300000.0">₹3,00,000</td>
+          <td class="num" data-v="371650.3">₹3,71,650</td>
+          <td class="num pos" data-v="71650.29999999999">₹71,650</td>
+          <td class="num pos" data-v="23.88343333333333">+23.9%</td>
+          <td class="num pos" data-v="0.08493941248807477">8.5%</td>
+          <td title="Corporate bond (peer): HDFC Corporate Bond Fund regular plan (active) NAV 82.0471 on 13 Dec 2021 → 112.0000 on 11 Dec 2026 (+36.5%); 60 purchase / sale dates, each replayed on its own date"><span class="badge green">Out­performing</span>
+            <span class="sub">8.5% vs 7.1% Corporate bond (peer)</span></td>
+          <td class="num" data-v="0.19207810853641788">0.2%</td>
+        </tr>
+      
+        
+        <tr>
+          <td><a href="holdings/14.html">Narmada Corporate Bond Fund - Direct Plan - Growth</a>
+            <span class="sub">AMFI · 990201 · Active
+              · <span class="mono">INFZ11M01015</span></span></td>
+          <td>Varma Family Trust</td>
+          <td class="x">Debt</td>
+          <td class="x">CAMS</td>
+          <td class="num x" data-v="271076.1724">271,076.172</td>
+          <td class="num x" data-v="45.2841">45.28<span class="sub">11 Dec 2026</span></td>
+          <td class="num" data-v="10000000.0">₹1,00,00,000</td>
+          <td class="num" data-v="12275440.498578839">₹1,22,75,440</td>
+          <td class="num pos" data-v="2275440.498578839">₹22,75,440</td>
+          <td class="num pos" data-v="22.75440498578839">+22.8%</td>
+          <td class="num pos" data-v="0.07072767628513676">7.1%</td>
+          <td title="Corporate bond (peer): HDFC Corporate Bond Fund regular plan (active) NAV 89.9064 on 13 Dec 2023 → 112.0000 on 11 Dec 2026 (+24.6%)"><span class="badge blue">On par</span>
+            <span class="sub">7.1% vs 7.6% Corporate bond (peer)</span></td>
+          <td class="num" data-v="6.344252627855718">6.3%</td>
+        </tr>
+      
+        
+        <tr>
+          <td><a href="holdings/17.html">Public Provident Fund account</a>
+            <span class="sub">MANUAL
+              · no ISIN exists</span></td>
+          <td>Aditi Varma</td>
+          <td class="x">Debt</td>
+          <td class="x">Sahyadri Bank</td>
+          <td class="num x" data-v="0"><span class="muted" title="Held as an amount (capital calls / deposits), not units">—</span></td>
+          <td class="num x" data-v="0"><span class="muted">manual value</span></td>
+          <td class="num" data-v="900000.0">₹9,00,000</td>
+          <td class="num" data-v="1151961.18">₹11,51,961</td>
+          <td class="num pos" data-v="251961.17999999993">₹2,51,961</td>
+          <td class="num pos" data-v="27.995686666666657">+28.0%</td>
+          <td class="num pos" data-v="0.07094971868991887">7.1%</td>
+          <td title="Corporate bond (peer): HDFC Corporate Bond Fund regular plan (active) NAV 75.6243 on 11 Dec 2020 → 112.0000 on 11 Dec 2026 (+48.1%); 6 purchase / sale dates, each replayed on its own date"><span class="badge blue">On par</span>
+            <span class="sub">7.1% vs 7.0% Corporate bond (peer)</span></td>
+          <td class="num" data-v="0.5953621578181963">0.6%</td>
+        </tr>
+      
+        
+        <tr>
+          <td><a href="holdings/19.html">Sukanya Samriddhi account</a>
+            <span class="sub">MANUAL
+              · no ISIN exists</span></td>
+          <td>Kiara Varma</td>
+          <td class="x">Debt</td>
+          <td class="x">Sahyadri Bank</td>
+          <td class="num x" data-v="0"><span class="muted" title="Held as an amount (capital calls / deposits), not units">—</span></td>
+          <td class="num x" data-v="0"><span class="muted">manual value</span></td>
+          <td class="num" data-v="600000.0">₹6,00,000</td>
+          <td class="num" data-v="731939.26">₹7,31,939</td>
+          <td class="num pos" data-v="131939.26">₹1,31,939</td>
+          <td class="num pos" data-v="21.989876666666667">+22.0%</td>
+          <td class="num pos" data-v="0.08194163516074135">8.2%</td>
+          <td title="Corporate bond (peer): HDFC Corporate Bond Fund regular plan (active) NAV 84.8653 on 23 Dec 2022 → 112.0000 on 11 Dec 2026 (+32.0%); 4 purchase / sale dates, each replayed on its own date"><span class="badge blue">On par</span>
+            <span class="sub">8.2% vs 7.5% Corporate bond (peer)</span></td>
+          <td class="num" data-v="0.3782843942930905">0.4%</td>
+        </tr>
+      
+        
+        <tr>
+          <td><a href="holdings/24.html">Atlas World Equity ETF (US listed)</a>
+            <span class="sub">YAHOO_USD · ATWD · Passive
+              · <span class="mono">US0Z01010104</span></span></td>
+          <td>Rohan Varma</td>
+          <td class="x">Global Equity</td>
+          <td class="x">Overseas broker</td>
+          <td class="num x" data-v="356.9707">356.971</td>
+          <td class="num x" data-v="10743.03101872">10,743.03<span class="sub">11 Dec 2026</span></td>
+          <td class="num" data-v="3000000.0">₹30,00,000</td>
+          <td class="num" data-v="3834947.3028741917">₹38,34,947</td>
+          <td class="num pos" data-v="834947.3028741917">₹8,34,947</td>
+          <td class="num pos" data-v="27.831576762473055">+27.8%</td>
+          <td class="num pos" data-v="0.11549333449703396">11.5%</td>
+          <td title="S&amp;P 500 in INR: Motilal Oswal S&amp;P 500 Index Fund NAV 22.2544 on 13 Sep 2024 → 27.0000 on 11 Dec 2026 (+21.3%)"><span class="badge green">Out­performing</span>
+            <span class="sub">11.5% vs 9.0% S&amp;P 500 in INR</span></td>
+          <td class="num" data-v="1.981996043788777">2.0%</td>
+        </tr>
+      
+        
+        <tr>
+          <td><a href="holdings/22.html">Pacific US Equity Fund of Fund - Direct Plan - Growth</a>
+            <span class="sub">AMFI · 990401 · Active
+              · <span class="mono">INFZ14M01019</span></span></td>
+          <td>Aditi Varma</td>
+          <td class="x">Global Equity</td>
+          <td class="x">CAMS</td>
+          <td class="num x" data-v="229123.9446">229,123.945</td>
+          <td class="num x" data-v="23.3191">23.32<span class="sub">11 Dec 2026</span></td>
+          <td class="num" data-v="4000000.0">₹40,00,000</td>
+          <td class="num" data-v="5342964.176521859">₹53,42,964</td>
+          <td class="num pos" data-v="1342964.1765218591">₹13,42,964</td>
+          <td class="num pos" data-v="33.57410441304648">+33.6%</td>
+          <td class="num pos" data-v="0.10130452507375713">10.1%</td>
+          <td title="S&amp;P 500 in INR: Motilal Oswal S&amp;P 500 Index Fund NAV 19.5081 on 13 Dec 2023 → 27.0000 on 11 Dec 2026 (+38.4%)"><span class="badge red">Under­performing</span>
+            <span class="sub">10.1% vs 11.4% S&amp;P 500 in INR</span></td>
+          <td class="num" data-v="2.7613766301390266">2.8%</td>
+        </tr>
+      
+        
+        <tr>
+          <td><a href="holdings/23.html">Silk Route Emerging Markets Fund of Fund - Direct Growth</a>
+            <span class="sub">AMFI · 990402 · Active
+              · <span class="mono">INFZ15M01016</span></span></td>
+          <td>Varma HUF</td>
+          <td class="x">Global Equity</td>
+          <td class="x">KFintech</td>
+          <td class="num x" data-v="140740.011">140,740.011</td>
+          <td class="num x" data-v="16.342">16.34<span class="sub">11 Dec 2026</span></td>
+          <td class="num" data-v="2000000.0">₹20,00,000</td>
+          <td class="num" data-v="2299973.259762">₹22,99,973</td>
+          <td class="num pos" data-v="299973.2597619998">₹2,99,973</td>
+          <td class="num pos" data-v="14.998662988099992">+15.0%</td>
+          <td class="num pos" data-v="0.052225085763064505">5.2%</td>
+          <td title="Emerging markets in INR (peer): HSBC Global Emerging Markets Fund (active) NAV 17.7812 on 15 Mar 2024 → 21.0000 on 11 Dec 2026 (+18.1%)"><span class="badge red">Under­performing</span>
+            <span class="sub">5.2% vs 6.2% Emerging markets in INR (peer)</span></td>
+          <td class="num" data-v="1.1886833225196487">1.2%</td>
+        </tr>
+      
+        
+        <tr>
+          <td><a href="holdings/12.html">Konkan Gold ETF</a>
+            <span class="sub">NSE · KONGOLD · Passive
+              · <span class="mono">INEZ01D01018</span></span></td>
+          <td>Varma HUF</td>
+          <td class="x">Gold-Silver</td>
+          <td class="x">Arcadia Securities</td>
+          <td class="num x" data-v="68451.1078">68,451.108</td>
+          <td class="num x" data-v="89.0828">89.08<span class="sub">11 Dec 2026</span></td>
+          <td class="num" data-v="4000000.0">₹40,00,000</td>
+          <td class="num" data-v="6097816.345925841">₹60,97,816</td>
+          <td class="num pos" data-v="2097816.3459258405">₹20,97,816</td>
+          <td class="num pos" data-v="52.44540864814602">+52.4%</td>
+          <td class="num pos" data-v="0.12669743247291554">12.7%</td>
+          <td title="Gold: Nippon India Gold Savings Fund NAV 25.7453 on 16 Jun 2022 → 46.0000 on 11 Dec 2026 (+78.7%); 2 purchase / sale dates, each replayed on its own date"><span class="badge blue">On par</span>
+            <span class="sub">12.7% vs 13.3% Gold</span></td>
+          <td class="num" data-v="3.1515029852737553">3.2%</td>
+        </tr>
+      
+        
+        <tr>
+          <td><a href="holdings/13.html">Sovereign Gold Bond 2029 Series III (demo)</a>
+            <span class="sub">NSE · SGBDEMO29 · Passive
+              · <span class="mono">INEZ02D01016</span></span></td>
+          <td>Varma Family Trust</td>
+          <td class="x">Gold-Silver</td>
+          <td class="x">Arcadia Securities</td>
+          <td class="num x" data-v="520.7115">520.712</td>
+          <td class="num x" data-v="11197.903">11,197.90<span class="sub">11 Dec 2026</span></td>
+          <td class="num" data-v="3000000.0">₹30,00,000</td>
+          <td class="num" data-v="5830876.8679845">₹58,30,877</td>
+          <td class="num pos" data-v="2830876.8679845">₹28,30,877</td>
+          <td class="num pos" data-v="94.36256226615">+94.4%</td>
+          <td class="num pos" data-v="0.20497729332125253">20.5%</td>
+          <td title="Gold: Nippon India Gold Savings Fund NAV 25.6746 on 03 Nov 2022 → 46.0000 on 11 Dec 2026 (+79.2%); 9 purchase / sale dates, each replayed on its own date"><span class="badge green">Out­performing</span>
+            <span class="sub">20.5% vs 15.3% Gold</span></td>
+          <td class="num" data-v="3.013542031073875">3.0%</td>
+        </tr>
+      
+        
+        <tr>
+          <td><a href="holdings/1.html">Aravalli Flexi Cap Fund - Direct Plan - Growth</a>
+            <span class="sub">AMFI · 990101 · FlexiCap · Active
+              · <span class="mono">INFZ01M01016</span></span></td>
+          <td>Aditi Varma</td>
+          <td class="x">Indian Equity</td>
+          <td class="x">CAMS</td>
+          <td class="num x" data-v="158720.6751">158,720.675</td>
+          <td class="num x" data-v="102.0047">102.00<span class="sub">11 Dec 2026</span></td>
+          <td class="num" data-v="8600000.0">₹86,00,000</td>
+          <td class="num" data-v="16190254.84737297">₹1,61,90,255</td>
+          <td class="num pos" data-v="7590254.84737297">₹75,90,255</td>
+          <td class="num pos" data-v="88.25877729503453">+88.3%</td>
+          <td class="num pos" data-v="0.18035085101096007">18.0%</td>
+          <td title="Nifty 500 TRI: Nifty 500 TRI (NSE Indices) value 17,649.9413 on 08 Dec 2021 → 36,500.0000 on 11 Dec 2026 (+106.8%); 37 purchase / sale dates, each replayed on its own date"><span class="badge green">Out­performing</span>
+            <span class="sub">18.0% vs 14.3% Nifty 500 TRI</span></td>
+          <td class="num" data-v="8.367525945239304">8.4%</td>
+        </tr>
+      
+        
+        <tr>
+          <td><a href="holdings/36.html">Brahmaputra Consumer Ltd</a>
+            <span class="sub">NSE · BRAHMCON · LargeCap · Active
+              · <span class="mono">INEZ10D01019</span></span></td>
+          <td>Rohan Varma</td>
+          <td class="x">Indian Equity</td>
+          <td class="x">Arcadia Securities</td>
+          <td class="num x" data-v="1095.8347">1,095.835</td>
+          <td class="num x" data-v="3349.1042">3,349.10<span class="sub">11 Dec 2026</span></td>
+          <td class="num" data-v="1000000.0">₹10,00,000</td>
+          <td class="num" data-v="3670064.596275741">₹36,70,065</td>
+          <td class="num pos" data-v="2670064.596275741">₹26,70,065</td>
+          <td class="num pos" data-v="267.0064596275741">+267.0%</td>
+          <td class="num pos" data-v="0.340823142240147">34.1%</td>
+          <td title="Nifty 500 TRI: Nifty 500 TRI (NSE Indices) value 22,677.2189 on 15 Apr 2022 → 36,500.0000 on 11 Dec 2026 (+61.0%); 5 purchase / sale dates, each replayed on its own date"><span class="badge green">Out­performing</span>
+            <span class="sub">34.1% vs 11.0% Nifty 500 TRI</span></td>
+          <td class="num" data-v="1.8967805645767444">1.9%</td>
+        </tr>
+      
+        
+        <tr>
+          <td><a href="holdings/35.html">Coromandel Motors Ltd</a>
+            <span class="sub">NSE · CORMOTOR · LargeCap · Active
+              · <span class="mono">INEZ09D01011</span></span></td>
+          <td>Varma Ventures LLP</td>
+          <td class="x">Indian Equity</td>
+          <td class="x">Arcadia Securities</td>
+          <td class="num x" data-v="2170.1687">2,170.169</td>
+          <td class="num x" data-v="914.6102">914.61<span class="sub">11 Dec 2026</span></td>
+          <td class="num" data-v="1800000.0">₹18,00,000</td>
+          <td class="num" data-v="1984858.42874074">₹19,84,858</td>
+          <td class="num pos" data-v="184858.42874074006">₹1,84,858</td>
+          <td class="num pos" data-v="10.269912707818891">+10.3%</td>
+          <td class="num pos" data-v="0.04948103750918483">4.9%</td>
+          <td title="Nifty 500 TRI: Nifty 500 TRI (NSE Indices) value 33,260.3973 on 25 Jun 2024 → 36,500.0000 on 11 Dec 2026 (+9.7%); 3 purchase / sale dates, each replayed on its own date"><span class="badge green">Out­performing</span>
+            <span class="sub">4.9% vs 3.9% Nifty 500 TRI</span></td>
+          <td class="num" data-v="1.0258241489515487">1.0%</td>
+        </tr>
+      
+        
+        <tr>
+          <td><a href="holdings/33.html">Deccan Infotech Ltd</a>
+            <span class="sub">NSE · DECINFO · LargeCap · Active
+              · <span class="mono">INEZ07D01015</span></span></td>
+          <td>Rohan Varma</td>
+          <td class="x">Indian Equity</td>
+          <td class="x">Arcadia Securities</td>
+          <td class="num x" data-v="534.3942">534.394</td>
+          <td class="num x" data-v="4154.4682">4,154.47<span class="sub">11 Dec 2026</span></td>
+          <td class="num" data-v="1500000.0">₹15,00,000</td>
+          <td class="num" data-v="2220123.71016444">₹22,20,124</td>
+          <td class="num pos" data-v="720123.7101644399">₹7,20,124</td>
+          <td class="num pos" data-v="48.00824734429599">+48.0%</td>
+          <td class="num pos" data-v="0.12939499474124838">12.9%</td>
+          <td title="Nifty 500 TRI: Nifty 500 TRI (NSE Indices) value 22,748.6545 on 22 May 2023 → 36,500.0000 on 11 Dec 2026 (+60.4%); 4 purchase / sale dates, each replayed on its own date"><span class="badge red">Under­performing</span>
+            <span class="sub">12.9% vs 14.4% Nifty 500 TRI</span></td>
+          <td class="num" data-v="1.1474150914589334">1.1%</td>
+        </tr>
+      
+        
+        <tr>
+          <td><a href="holdings/6.html">Ganga ELSS Tax Saver Fund - Direct Plan - Growth</a>
+            <span class="sub">AMFI · 990106 · FlexiCap · Active
+              · <span class="mono">INFZ06M01015</span></span></td>
+          <td>Rohan Varma</td>
+          <td class="x">Indian Equity</td>
+          <td class="x">CAMS</td>
+          <td class="num x" data-v="5402.1181">5,402.118</td>
+          <td class="num x" data-v="210.166">210.17<span class="sub">11 Dec 2026</span></td>
+          <td class="num" data-v="750000.0">₹7,50,000</td>
+          <td class="num" data-v="1135341.5526045999">₹11,35,342</td>
+          <td class="num pos" data-v="385341.55260459986">₹3,85,342</td>
+          <td class="num pos" data-v="51.37887368061331">+51.4%</td>
+          <td class="num pos" data-v="0.14612745839517352">14.6%</td>
+          <td title="Nifty 500 TRI: Nifty 500 TRI (NSE Indices) value 18,500.0245 on 17 Jan 2022 → 36,500.0000 on 11 Dec 2026 (+97.3%); 5 purchase / sale dates, each replayed on its own date"><span class="badge green">Out­performing</span>
+            <span class="sub">14.6% vs 11.7% Nifty 500 TRI</span></td>
+          <td class="num" data-v="0.586772721472555">0.6%</td>
+        </tr>
+      
+        
+        <tr>
+          <td><a href="holdings/8.html">Godavari Multi Cap Fund - Direct Plan - Growth</a>
+            <span class="sub">AMFI · 990108 · MultiCap · Active
+              · <span class="mono">INFZ08M01011</span></span></td>
+          <td>Varma HUF</td>
+          <td class="x">Indian Equity</td>
+          <td class="x">KFintech</td>
+          <td class="num x" data-v="69020.4616">69,020.462</td>
+          <td class="num x" data-v="52.735">52.73<span class="sub">11 Dec 2026</span></td>
+          <td class="num" data-v="3500000.0">₹35,00,000</td>
+          <td class="num" data-v="3639794.042476">₹36,39,794</td>
+          <td class="num pos" data-v="139794.0424759998">₹1,39,794</td>
+          <td class="num pos" data-v="3.9941154993142796">+4.0%</td>
+          <td class="num pos" data-v="0.019775051172140925">2.0%</td>
+          <td title="Nifty 500 TRI: Nifty 500 TRI (NSE Indices) value 31,483.4377 on 12 Dec 2024 → 36,500.0000 on 11 Dec 2026 (+15.9%)"><span class="badge red">Under­performing</span>
+            <span class="sub">2.0% vs 7.7% Nifty 500 TRI</span></td>
+          <td class="num" data-v="1.881135990313777">1.9%</td>
+        </tr>
+      
+        
+        <tr>
+          <td><a href="holdings/34.html">Indus Valley Power Ltd</a>
+            <span class="sub">NSE · IVPOWER · LargeCap · Active
+              · <span class="mono">INEZ08D01013</span></span></td>
+          <td>Aditi Varma</td>
+          <td class="x">Indian Equity</td>
+          <td class="x">Arcadia Securities</td>
+          <td class="num x" data-v="2243.834">2,243.834</td>
+          <td class="num x" data-v="974.9434">974.94<span class="sub">11 Dec 2026</span></td>
+          <td class="num" data-v="1585620.8291529543">₹15,85,621</td>
+          <td class="num" data-v="2187611.1489955997">₹21,87,611</td>
+          <td class="num pos" data-v="601990.3198426454">₹6,01,990</td>
+          <td class="num pos" data-v="37.965591065313596">+38.0%</td>
+          <td class="num pos" data-v="0.23860542484405872">23.9%</td>
+          <td title="Nifty 500 TRI: Nifty 500 TRI (NSE Indices) value 30,376.1865 on 15 Mar 2024 → 36,500.0000 on 11 Dec 2026 (+20.2%); 5 purchase / sale dates, each replayed on its own date"><span class="badge green">Out­performing</span>
+            <span class="sub">23.9% vs 8.0% Nifty 500 TRI</span></td>
+          <td class="num" data-v="1.1306117920858791">1.1%</td>
+        </tr>
+      
+        
+        <tr>
+          <td><a href="holdings/5.html">Kaveri Nifty 50 Index Fund - Direct Plan - Growth</a>
+            <span class="sub">AMFI · 990105 · LargeCap · Passive
+              · <span class="mono">INFZ05M01017</span></span></td>
+          <td>Varma Family Trust</td>
+          <td class="x">Indian Equity</td>
+          <td class="x">KFintech</td>
+          <td class="num x" data-v="84355.7959">84,355.796</td>
+          <td class="num x" data-v="240.5821">240.58<span class="sub">11 Dec 2026</span></td>
+          <td class="num" data-v="10000000.0">₹1,00,00,000</td>
+          <td class="num" data-v="20294494.52479339">₹2,02,94,495</td>
+          <td class="num pos" data-v="10294494.52479339">₹1,02,94,495</td>
+          <td class="num pos" data-v="102.9449452479339">+102.9%</td>
+          <td class="num pos" data-v="0.15161597715381586">15.2%</td>
+          <td title="Nifty 50 TRI: Nifty 50 TRI (NSE Indices) value 18,759.9432 on 08 Dec 2021 → 37,800.0000 on 11 Dec 2026 (+101.5%)"><span class="badge blue">On par</span>
+            <span class="sub">15.2% vs 15.0% Nifty 50 TRI</span></td>
+          <td class="num" data-v="10.4886989786501">10.5%</td>
+        </tr>
+      
+        
+        <tr>
+          <td><a href="holdings/10.html">Kaveri Nifty Next 50 Index Fund - Direct Plan - Growth</a>
+            <span class="sub">AMFI · 990110 · LargeCap · Passive
+              · <span class="mono">INFZ10M01017</span></span></td>
+          <td>Kiara Varma</td>
+          <td class="x">Indian Equity</td>
+          <td class="x">KFintech</td>
+          <td class="num x" data-v="25991.1058">25,991.106</td>
+          <td class="num x" data-v="44.7815">44.78<span class="sub">11 Dec 2026</span></td>
+          <td class="num" data-v="1000000.0">₹10,00,000</td>
+          <td class="num" data-v="1163920.7043827001">₹11,63,921</td>
+          <td class="num pos" data-v="163920.70438270015">₹1,63,921</td>
+          <td class="num pos" data-v="16.392070438270014">+16.4%</td>
+          <td class="num pos" data-v="0.07885156735424005">7.9%</td>
+          <td title="Nifty Next 50 TRI: Nifty Next 50 TRI (NSE Indices) value 82,801.4004 on 12 Dec 2024 → 98,000.0000 on 11 Dec 2026 (+18.4%)"><span class="badge blue">On par</span>
+            <span class="sub">7.9% vs 8.8% Nifty Next 50 TRI</span></td>
+          <td class="num" data-v="0.6015431371485621">0.6%</td>
+        </tr>
+      
+        
+        <tr>
+          <td><a href="holdings/3.html">Konark Mid Cap Fund - Direct Plan - Growth</a>
+            <span class="sub">AMFI · 990103 · MidCap · Active
+              · <span class="mono">INFZ03M01012</span></span></td>
+          <td>Varma HUF</td>
+          <td class="x">Indian Equity</td>
+          <td class="x">CAMS</td>
+          <td class="num x" data-v="41362.83119999999">41,362.831</td>
+          <td class="num x" data-v="172.6987">172.70<span class="sub">11 Dec 2026</span></td>
+          <td class="num" data-v="5200000.0">₹52,00,000</td>
+          <td class="num" data-v="7143307.176559439">₹71,43,307</td>
+          <td class="num pos" data-v="1943307.176559439">₹19,43,307</td>
+          <td class="num pos" data-v="37.371291856912286">+37.4%</td>
+          <td class="num pos" data-v="0.12565477622967505">12.6%</td>
+          <td title="Nifty Midcap 150 TRI: Nifty Midcap 150 TRI (NSE Indices) value 19,206.0130 on 13 Dec 2023 → 27,500.0000 on 11 Dec 2026 (+43.2%); 25 purchase / sale dates, each replayed on its own date"><span class="badge green">Out­performing</span>
+            <span class="sub">12.6% vs 11.4% Nifty Midcap 150 TRI</span></td>
+          <td class="num" data-v="3.6918386213280514">3.7%</td>
+        </tr>
+      
+        
+        <tr>
+          <td><a href="holdings/38.html">Kutch Cement Ltd</a>
+            <span class="sub">NSE · KUTCHCEM · MidCap · Active
+              · <span class="mono">INEZ12D01015</span></span></td>
+          <td>Aditi Varma</td>
+          <td class="x">Indian Equity</td>
+          <td class="x">Arcadia Securities</td>
+          <td class="num x" data-v="616.028">616.028</td>
+          <td class="num x" data-v="2347.366">2,347.37<span class="sub">11 Dec 2026</span></td>
+          <td class="num" data-v="1100000.0">₹11,00,000</td>
+          <td class="num" data-v="1446043.182248">₹14,46,043</td>
+          <td class="num pos" data-v="346043.18224800006">₹3,46,043</td>
+          <td class="num pos" data-v="31.45847111345455">+31.5%</td>
+          <td class="num pos" data-v="0.16140286442721347">16.1%</td>
+          <td title="Nifty 500 TRI: Nifty 500 TRI (NSE Indices) value 32,753.2048 on 10 Jan 2025 → 36,500.0000 on 11 Dec 2026 (+11.4%); 2 purchase / sale dates, each replayed on its own date"><span class="badge green">Out­performing</span>
+            <span class="sub">16.1% vs 5.8% Nifty 500 TRI</span></td>
+          <td class="num" data-v="0.7473510429244332">0.7%</td>
+        </tr>
+      
+        
+        <tr>
+          <td><a href="holdings/37.html">Malabar Pharma Ltd</a>
+            <span class="sub">NSE · MALPHARM · MidCap · Active
+              · <span class="mono">INEZ11D01017</span></span></td>
+          <td>Varma HUF</td>
+          <td class="x">Indian Equity</td>
+          <td class="x">Arcadia Securities</td>
+          <td class="num x" data-v="492.1722">492.172</td>
+          <td class="num x" data-v="1569.6658">1,569.67<span class="sub">11 Dec 2026</span></td>
+          <td class="num" data-v="900000.0">₹9,00,000</td>
+          <td class="num" data-v="772545.87005076">₹7,72,546</td>
+          <td class="num neg" data-v="-127454.12994924001">−₹1,27,454</td>
+          <td class="num neg" data-v="-14.16156999436">−14.2%</td>
+          <td class="num neg" data-v="-0.05493717229415719">−5.5%</td>
+          <td title="Nifty 500 TRI: Nifty 500 TRI (NSE Indices) value 34,630.1742 on 13 Sep 2024 → 36,500.0000 on 11 Dec 2026 (+5.4%); 3 purchase / sale dates, each replayed on its own date"><span class="badge red">Under­performing</span>
+            <span class="sub">−5.5% vs 2.4% Nifty 500 TRI</span></td>
+          <td class="num" data-v="0.3992708992215835">0.4%</td>
+        </tr>
+      
+        
+        <tr>
+          <td><a href="holdings/30.html">NPS Tier I · Scheme E (equity) · Demo Pension Fund</a>
+            <span class="sub">MANUAL · Active
+              · no ISIN exists</span></td>
+          <td>Aditi Varma</td>
+          <td class="x">Indian Equity</td>
+          <td class="x">NPS (CRA)</td>
+          <td class="num x" data-v="0"><span class="muted" title="Held as an amount (capital calls / deposits), not units">—</span></td>
+          <td class="num x" data-v="0"><span class="muted">manual value</span></td>
+          <td class="num" data-v="750000.0">₹7,50,000</td>
+          <td class="num" data-v="1001166.78">₹10,01,167</td>
+          <td class="num pos" data-v="251166.78000000003">₹2,51,167</td>
+          <td class="num pos" data-v="33.488904000000005">+33.5%</td>
+          <td class="num pos" data-v="0.11491692927926428">11.5%</td>
+          <td title="Nifty 500 TRI: Nifty 500 TRI (NSE Indices) value 17,724.9486 on 13 Dec 2021 → 36,500.0000 on 11 Dec 2026 (+105.9%); 60 purchase / sale dates, each replayed on its own date"><span class="badge green">Out­performing</span>
+            <span class="sub">11.5% vs 9.4% Nifty 500 TRI</span></td>
+          <td class="num" data-v="0.5174278654743344">0.5%</td>
+        </tr>
+      
+        
+        <tr>
+          <td><a href="holdings/4.html">Nilgiri Small Cap Fund - Direct Plan - Growth</a>
+            <span class="sub">AMFI · 990104 · SmallCap · Active
+              · <span class="mono">INFZ04M01010</span></span></td>
+          <td>Aditi Varma</td>
+          <td class="x">Indian Equity</td>
+          <td class="x">CAMS</td>
+          <td class="num x" data-v="15484.3745">15,484.374</td>
+          <td class="num x" data-v="213.3493">213.35<span class="sub">11 Dec 2026</span></td>
+          <td class="num" data-v="3000000.0">₹30,00,000</td>
+          <td class="num" data-v="3303580.46051285">₹33,03,580</td>
+          <td class="num pos" data-v="303580.46051284997">₹3,03,580</td>
+          <td class="num pos" data-v="10.119348683761666">+10.1%</td>
+          <td class="num pos" data-v="0.039376816829479744">3.9%</td>
+          <td title="Nifty Smallcap 250 TRI: Nifty Smallcap 250 TRI (NSE Indices) value 23,202.1087 on 14 Jun 2024 → 22,800.0000 on 11 Dec 2026 (-1.7%)"><span class="badge green">Out­performing</span>
+            <span class="sub">3.9% vs −0.7% Nifty Smallcap 250 TRI</span></td>
+          <td class="num" data-v="1.7073724580692566">1.7%</td>
+        </tr>
+      
+        
+        <tr>
+          <td><a href="holdings/32.html">Sahyadri Bank Ltd</a>
+            <span class="sub">NSE · SAHYBANK · LargeCap · Active
+              · <span class="mono">INEZ06D01017</span></span></td>
+          <td>Aditi Varma</td>
+          <td class="x">Indian Equity</td>
+          <td class="x">Arcadia Securities</td>
+          <td class="num x" data-v="1558.8318">1,558.832</td>
+          <td class="num x" data-v="1746.5845">1,746.58<span class="sub">11 Dec 2026</span></td>
+          <td class="num" data-v="2000000.0">₹20,00,000</td>
+          <td class="num" data-v="2722631.4599870997">₹27,22,631</td>
+          <td class="num pos" data-v="722631.4599870997">₹7,22,631</td>
+          <td class="num pos" data-v="36.13157299935499">+36.1%</td>
+          <td class="num pos" data-v="0.08690141044337045">8.7%</td>
+          <td title="Nifty Bank TRI: Nifty Bank TRI (NSE Indices) value 50,814.1697 on 13 Dec 2022 → 76,000.0000 on 11 Dec 2026 (+49.6%); 4 purchase / sale dates, each replayed on its own date"><span class="badge red">Under­performing</span>
+            <span class="sub">8.7% vs 10.6% Nifty Bank TRI</span></td>
+          <td class="num" data-v="1.4071235811623668">1.4%</td>
+        </tr>
+      
+        
+        <tr>
+          <td><a href="holdings/2.html">Sahyadri Large Cap Fund - Direct Plan - Growth</a>
+            <span class="sub">AMFI · 990102 · LargeCap · Active
+              · <span class="mono">INFZ02M01014</span></span></td>
+          <td>Rohan Varma</td>
+          <td class="x">Indian Equity</td>
+          <td class="x">KFintech</td>
+          <td class="num x" data-v="105615.3573">105,615.357</td>
+          <td class="num x" data-v="101.782">101.78<span class="sub">11 Dec 2026</span></td>
+          <td class="num" data-v="7500000.0">₹75,00,000</td>
+          <td class="num" data-v="10749742.2967086">₹1,07,49,742</td>
+          <td class="num pos" data-v="3249742.2967086006">₹32,49,742</td>
+          <td class="num pos" data-v="43.32989728944801">+43.3%</td>
+          <td class="num pos" data-v="0.09416847402306674">9.4%</td>
+          <td title="Nifty 100 TRI: Nifty 100 TRI (NSE Indices) value 23,151.2429 on 13 Dec 2022 → 34,200.0000 on 11 Dec 2026 (+47.7%)"><span class="badge blue">On par</span>
+            <span class="sub">9.4% vs 10.2% Nifty 100 TRI</span></td>
+          <td class="num" data-v="5.555733891794831">5.6%</td>
+        </tr>
+      
+        
+        <tr>
+          <td><a href="holdings/40.html">Sundarban Chemicals Ltd</a>
+            <span class="sub">NSE · SUNDCHEM · SmallCap · Active
+              · <span class="mono">INEZ14D01011</span></span></td>
+          <td>Varma Ventures LLP</td>
+          <td class="x">Indian Equity</td>
+          <td class="x">Arcadia Securities</td>
+          <td class="num x" data-v="118.3016">118.302</td>
+          <td class="num x" data-v="4724.1909">4,724.19<span class="sub">11 Dec 2026</span></td>
+          <td class="num" data-v="600000.0">₹6,00,000</td>
+          <td class="num" data-v="558879.3421754399">₹5,58,879</td>
+          <td class="num neg" data-v="-41120.65782456007">−₹41,121</td>
+          <td class="num neg" data-v="-6.853442970760011">−6.9%</td>
+          <td class="num neg" data-v="-0.03836499046372051">−3.8%</td>
+          <td title="Nifty 500 TRI: Nifty 500 TRI (NSE Indices) value 34,072.9768 on 20 Jun 2025 → 36,500.0000 on 11 Dec 2026 (+7.1%); 2 purchase / sale dates, each replayed on its own date"><span class="badge red">Under­performing</span>
+            <span class="sub">−3.8% vs 4.8% Nifty 500 TRI</span></td>
+          <td class="num" data-v="0.2888427291600087">0.3%</td>
+        </tr>
+      
+        
+        <tr>
+          <td><a href="holdings/9.html">Tapti Focused Equity Fund - Direct Plan - Growth</a>
+            <span class="sub">AMFI · 990109 · FlexiCap · Active
+              · <span class="mono">INFZ09M01019</span></span></td>
+          <td>Varma Ventures LLP</td>
+          <td class="x">Indian Equity</td>
+          <td class="x">CAMS</td>
+          <td class="num x" data-v="49163.435">49,163.435</td>
+          <td class="num x" data-v="121.5254">121.53<span class="sub">11 Dec 2026</span></td>
+          <td class="num" data-v="5000000.0">₹50,00,000</td>
+          <td class="num" data-v="5974606.103749">₹59,74,606</td>
+          <td class="num pos" data-v="974606.1037489995">₹9,74,606</td>
+          <td class="num pos" data-v="19.49212207497999">+19.5%</td>
+          <td class="num pos" data-v="0.12617697877351766">12.6%</td>
+          <td title="Nifty 500 TRI: Nifty 500 TRI (NSE Indices) value 34,181.9160 on 13 Jun 2025 → 36,500.0000 on 11 Dec 2026 (+6.8%)"><span class="badge green">Out­performing</span>
+            <span class="sub">12.6% vs 4.5% Nifty 500 TRI</span></td>
+          <td class="num" data-v="3.0878248710097775">3.1%</td>
+        </tr>
+      
+        
+        <tr>
+          <td><a href="holdings/41.html">Thar Renewable Energy Ltd</a>
+            <span class="sub">NSE · THARREN · SmallCap · Active
+              · <span class="mono">INEZ15D01018</span></span></td>
+          <td>Aditi Varma</td>
+          <td class="x">Indian Equity</td>
+          <td class="x">Arcadia Securities</td>
+          <td class="num x" data-v="55.7937">55.794</td>
+          <td class="num x" data-v="11568.4556">11,568.46<span class="sub">11 Dec 2026</span></td>
+          <td class="num" data-v="500000.0">₹5,00,000</td>
+          <td class="num" data-v="645446.94120972">₹6,45,447</td>
+          <td class="num pos" data-v="145446.94120971998">₹1,45,447</td>
+          <td class="num pos" data-v="29.089388241943997">+29.1%</td>
+          <td class="num pos" data-v="0.2417241297554448">24.2%</td>
+          <td title="Nifty 500 TRI: Nifty 500 TRI (NSE Indices) value 34,021.1860 on 18 Sep 2025 → 36,500.0000 on 11 Dec 2026 (+7.3%); 2 purchase / sale dates, each replayed on its own date"><span class="badge green">Out­performing</span>
+            <span class="sub">24.2% vs 5.9% Nifty 500 TRI</span></td>
+          <td class="num" data-v="0.3335830150767523">0.3%</td>
+        </tr>
+      
+        
+        <tr>
+          <td><a href="holdings/39.html">Vidarbha Steel Ltd</a>
+            <span class="sub">NSE · VIDSTEEL · SmallCap · Active
+              · <span class="mono">INEZ13D01013</span></span></td>
+          <td>Rohan Varma</td>
+          <td class="x">Indian Equity</td>
+          <td class="x">Arcadia Securities</td>
+          <td class="num x" data-v="448.9729">448.973</td>
+          <td class="num x" data-v="1339.5118">1,339.51<span class="sub">11 Dec 2026</span></td>
+          <td class="num" data-v="700000.0">₹7,00,000</td>
+          <td class="num" data-v="601404.49743022">₹6,01,404</td>
+          <td class="num neg" data-v="-98595.50256977999">−₹98,596</td>
+          <td class="num neg" data-v="-14.085071795682854">−14.1%</td>
+          <td class="num neg" data-v="-0.08008444776832431">−8.0%</td>
+          <td title="Nifty 500 TRI: Nifty 500 TRI (NSE Indices) value 33,947.9646 on 21 Apr 2025 → 36,500.0000 on 11 Dec 2026 (+7.5%); 2 purchase / sale dates, each replayed on its own date"><span class="badge red">Under­performing</span>
+            <span class="sub">−8.0% vs 4.5% Nifty 500 TRI</span></td>
+          <td class="num" data-v="0.31082078591539314">0.3%</td>
+        </tr>
+      
+        
+        <tr>
+          <td><a href="holdings/7.html">Vindhya Value Fund - Direct Plan - Growth</a>
+            <span class="sub">AMFI · 990107 · MultiCap · Active
+              · <span class="mono">INFZ07M01013</span></span></td>
+          <td>Varma Family Trust</td>
+          <td class="x">Indian Equity</td>
+          <td class="x">CAMS</td>
+          <td class="num x" data-v="58377.6842">58,377.684</td>
+          <td class="num x" data-v="129.256">129.26<span class="sub">11 Dec 2026</span></td>
+          <td class="num" data-v="6000000.0">₹60,00,000</td>
+          <td class="num" data-v="7545665.948955201">₹75,45,666</td>
+          <td class="num pos" data-v="1545665.9489552006">₹15,45,666</td>
+          <td class="num pos" data-v="25.76109914925334">+25.8%</td>
+          <td class="num pos" data-v="0.07902443696377126">7.9%</td>
+          <td title="Nifty 500 TRI: Nifty 500 TRI (NSE Indices) value 27,845.5818 on 08 Dec 2023 → 36,500.0000 on 11 Dec 2026 (+31.1%)"><span class="badge red">Under­performing</span>
+            <span class="sub">7.9% vs 9.4% Nifty 500 TRI</span></td>
+          <td class="num" data-v="3.899787631337764">3.9%</td>
+        </tr>
+      
+        
+        <tr>
+          <td><a href="holdings/11.html">Western Ghats Value Portfolio (PMS)</a>
+            <span class="sub">MANUAL · MultiCap · Active
+              · no ISIN exists</span></td>
+          <td>Rohan Varma</td>
+          <td class="x">Indian Equity</td>
+          <td class="x">Arcadia Custody</td>
+          <td class="num x" data-v="0"><span class="muted" title="Held as an amount (capital calls / deposits), not units">—</span></td>
+          <td class="num x" data-v="0"><span class="muted">manual value</span></td>
+          <td class="num" data-v="7500000.0">₹75,00,000</td>
+          <td class="num" data-v="10487519.07">₹1,04,87,519</td>
+          <td class="num pos" data-v="2987519.0700000003">₹29,87,519</td>
+          <td class="num pos" data-v="39.8335876">+39.8%</td>
+          <td class="num pos" data-v="0.12990547575014907">13.0%</td>
+          <td title="Nifty 500 TRI: Nifty 500 TRI (NSE Indices) value 30,376.1865 on 15 Mar 2024 → 36,500.0000 on 11 Dec 2026 (+20.2%)"><span class="badge green">Out­performing</span>
+            <span class="sub">13.0% vs 6.9% Nifty 500 TRI</span></td>
+          <td class="num" data-v="5.420210413405323">5.4%</td>
+        </tr>
+      
+        
+        <tr>
+          <td><a href="holdings/29.html">Golden Quadrilateral Highways InvIT</a>
+            <span class="sub">NSE · GQINVIT · Active
+              · <span class="mono">INEZ05D01019</span></span></td>
+          <td>Varma HUF</td>
+          <td class="x">InvIT</td>
+          <td class="x">Arcadia Securities</td>
+          <td class="num x" data-v="12705.0381">12,705.038</td>
+          <td class="num x" data-v="130.1647">130.16<span class="sub">11 Dec 2026</span></td>
+          <td class="num" data-v="1500000.0">₹15,00,000</td>
+          <td class="num" data-v="1653747.47277507">₹16,53,747</td>
+          <td class="num pos" data-v="153747.47277507">₹1,53,747</td>
+          <td class="num pos" data-v="10.249831518338">+10.2%</td>
+          <td class="num pos" data-v="0.1283980782297637">12.8%</td>
+          <td title="no index fund tracks this asset class"><span class="badge">No benchmark</span>
+            <span class="sub">no index fund tracks this asset class</span></td>
+          <td class="num" data-v="0.8546977805951366">0.9%</td>
+        </tr>
+      
+        
+        <tr>
+          <td><a href="holdings/28.html">Coastal Office REIT</a>
+            <span class="sub">NSE · CSTREIT · Active
+              · <span class="mono">INEZ04D01012</span></span></td>
+          <td>Varma Family Trust</td>
+          <td class="x">Real Estate</td>
+          <td class="x">Arcadia Securities</td>
+          <td class="num x" data-v="5158.2939">5,158.294</td>
+          <td class="num x" data-v="504.5004">504.50<span class="sub">11 Dec 2026</span></td>
+          <td class="num" data-v="2000000.0">₹20,00,000</td>
+          <td class="num" data-v="2602361.33586756">₹26,02,361</td>
+          <td class="num pos" data-v="602361.33586756">₹6,02,361</td>
+          <td class="num pos" data-v="30.118066793378002">+30.1%</td>
+          <td class="num pos" data-v="0.14829107951472206">14.8%</td>
+          <td title="no index fund tracks this asset class"><span class="badge">No benchmark</span>
+            <span class="sub">no index fund tracks this asset class</span></td>
+          <td class="num" data-v="1.3449649929564074">1.3%</td>
+        </tr>
+      
+      </tbody>
+      <tfoot><tr><td>Total</td><td></td><td class="x"></td><td class="x"></td><td class="x"></td><td class="x"></td><td class="num">₹12,24,85,621</td><td class="num">₹17,11,63,937</td>
+        <td class="num pos">₹4,86,78,316</td><td class="num">+39.7%</td>
+        <td class="num">12.3%</td><td></td><td class="num">88.5%</td></tr></tfoot>
+    </table>
+    
+  </div>
+</div>
+
+    </main>
+  </div>
+</div>
+
+
+<script src="static/chart.umd.min.js"></script>
+<script src="static/demo.js"></script>
+<script src="static/app.js"></script>
+<script src="static/driver.js"></script>
+<script src="static/tour.js"></script>
+</body>
+</html>

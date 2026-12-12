@@ -1,0 +1,374 @@
+
+<!doctype html>
+<html data-demo-static="1" data-demo-root="." lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  
+  <title>What-if scenario · Quantvero Portfolio</title>
+  <link rel="stylesheet" href="static/app.css">
+  <link rel="stylesheet" href="static/v2.css">
+  
+  <link rel="stylesheet" href="static/v3_exec.css">
+  <link rel="stylesheet" href="static/driver.css">
+  <link rel="stylesheet" href="static/demo.css">
+  <link rel="icon" href="static/favicon.svg" type="image/svg+xml">
+</head>
+
+
+
+
+
+<body class="v2 v3 v3-light">
+<div class="v2-shell">
+  
+  <aside class="v2-side">
+    <a class="v2-brand" href="v3/index.html" data-tour="brand"><span class="mark">Q</span>Quantvero Portfolio</a>
+    
+    <a class="v2-menu-btn no-print" href="#site-menu" role="button" aria-controls="site-menu" aria-expanded="false" data-site-menu-toggle>
+      <svg class="ico-open" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M3 5.5h14M3 10h14M3 14.5h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+      <svg class="ico-close" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+      <span>Menu</span><span class="count" aria-label="3 need review">3</span>
+    </a>
+    <div class="v2-side-menu" id="site-menu" data-site-menu>
+    <nav class="v2-nav" aria-label="Primary">
+      <div class="v2-nav-label">Core desk</div>
+      <a href="v3/index.html" data-tour="nav-overview" class=""><span class="ico">◔</span>Overview &amp; alpha</a>
+      <a href="v2/portfolio.html" data-tour="nav-holdings" class=""><span class="ico">▦</span>Holdings explorer</a>
+
+      <div class="v2-nav-label">Intelligence</div>
+      <a href="v2/exposure__view-stock.html" class=""><span class="ico">⌬</span>Risk &amp; look-through</a>
+      <div class="v2-subnav">
+        <a href="v2/exposure__view-stock.html" class="">By stock &amp; sector</a>
+        <a href="lookthrough.html" class="">Overlap &amp; managers</a>
+        <a href="allocation.html" class="">Allocation &amp; IPS</a>
+        <a href="v2/advisors.html" class="">Advisor scorecard</a>
+      </div>
+      
+      <a href="versus-benchmark.html" data-tour="nav-versus" class=""><span class="ico">↗</span>Versus benchmark</a>
+      
+      <a href="review-list.html" data-tour="nav-review-list" class="">
+        <span class="ico">⚑</span>Review list
+        <span class="count" title="2 holding(s) to discuss">2</span>
+      </a>
+      
+      <a href="what-if.html" data-tour="nav-what-if" class="on"><span class="ico">⇄</span>What-if scenario</a>
+
+      <a href="v2/reports.html" data-tour="nav-reports" class=""><span class="ico">▤</span>Tax &amp; reports</a>
+      <div class="v2-subnav">
+        <a href="tax.html" class="">Tax harvesting</a>
+        <a href="v2/reports/cg_summary.html">Capital gains</a>
+        <a href="v2/reports/xirr.html">XIRR &amp; cashflows</a>
+        <a href="v2/reports/income.html">Income &amp; dividends</a>
+        <a href="v2/payouts.html" class="">Payouts</a>
+        <a href="history.html" class="">Net worth history</a>
+        <a href="redemptions.html" class="">Redemptions</a>
+        <a href="v2/alternates.html" class="">Alternates &amp; statements</a>
+      </div>
+
+      <div class="v2-nav-label">Back office</div>
+      <a href="review.html" data-tour="nav-hygiene" class="">
+        <span class="ico">✓</span>Data hygiene
+        <span class="count" title="3 item(s) need your input">3</span>
+      </a>
+      <div class="v2-subnav">
+        <a href="transactions.html" class="">Transactions</a>
+        <a href="import.html" class="">Import &amp; reconcile</a>
+        
+        
+        <a href="due-dates.html" class="">Due dates</a>
+        
+        <a href="settings.html" data-tour="nav-settings" class="">Settings &amp; health</a>
+      </div>
+    </nav>
+    
+    
+    <div class="v2-ticker" data-ticker>
+      
+      <div class="tick" data-tick title="BSE Sensex: 11 Dec 2026">
+        <div><div class="name">BSE Sensex</div><span class="asof">11 Dec 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty 50 TRI: 11 Dec 2026">
+        <div><div class="name">Nifty 50 TRI</div><span class="asof">11 Dec 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty 500 TRI: 11 Dec 2026">
+        <div><div class="name">Nifty 500 TRI</div><span class="asof">11 Dec 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty Midcap 150 TRI: 11 Dec 2026">
+        <div><div class="name">Nifty Midcap 150 TRI</div><span class="asof">11 Dec 2026</span></div>
+        <span class="pill neg">▼ 0.84%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty Smallcap 250 TRI: 11 Dec 2026">
+        <div><div class="name">Nifty Smallcap 250 TRI</div><span class="asof">11 Dec 2026</span></div>
+        <span class="pill neg">▼ 1.82%</span>
+      </div>
+      
+      <div class="nav"><button type="button" data-tick-step="-1" aria-label="Previous index">‹</button><button type="button" data-tick-step="1" aria-label="Next index">›</button></div>
+    </div>
+    
+    <div class="v2-side-foot">
+      <span>Demo viewer</span>
+      <div>
+        <button type="button" class="v2-side-tour" data-tour-start>Take the tour</button>
+        <a href="account.html">Account</a>
+      </div>
+    </div>
+    <a class="v2-menu-close" href="#" data-site-menu-close>Close menu</a>
+    </div>
+  </aside>
+  <div class="v2-main">
+    <header class="v2-top">
+      <form class="search-box desk-search" method="get" action="v2/portfolio.html" data-demo-action="/v2/portfolio" role="search" data-desk-search>
+        <label class="sr-only" for="desk-search-q">Search your book</label>
+        <input id="desk-search-q" type="search" name="q" value=""
+               placeholder="Search name, ISIN, code, entity…"
+               aria-label="Search holdings, ISINs, codes or entities"
+               aria-autocomplete="list" aria-controls="desk-search-results" aria-expanded="false"
+               autocomplete="off" spellcheck="false" data-desk-search-input>
+        <div id="desk-search-results" class="desk-search-results" role="listbox" hidden></div>
+        <kbd class="desk-search-hint" aria-hidden="true">/</kbd>
+      </form>
+      <button type="button" class="btn tour-header-btn no-print" data-tour-start title="Product walkthrough">Take the 60-second tour</button>
+      <div class="spacer"></div>
+      
+      <a class="hygiene-pill" href="review.html" title="3 item(s) need your input">
+        <span>⚠ 3<span class="hp-words"> need review</span></span>
+        <span class="go">→</span>
+      </a>
+      
+      
+      <a class="price-strip is-late" href="settings.html#prices" title="Every day at 07:30 and 23:15 IST. 23:15: the day&#39;s mutual fund NAVs (AMFI publishes them by about 23:00) and NSE / BSE closing prices; 07:30: catches anything published late. Weekends and holidays keep the last price.">
+        <span class="dot-inline red"></span>NAV 11 Dec 2026<span class="ps-next"> · next today 23:15</span></a>
+      
+      <form method="post" action="self-hosted.html" data-demo-action="/v2/prefs" class="no-print">
+        <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="next" value="/what-if">
+        <input type="hidden" name="privacy" value="1">
+        <button class="btn" type="submit" title="Hide rupee amounts for screen sharing">Hide ₹</button>
+      </form>
+      <details class="v2-pick no-print">
+        <summary class="btn primary">+ Add</summary>
+        <div class="menu wide">
+          <a href="holdings/new.html">+ New holding</a>
+          <a href="transactions.html#add">⇄ Record transaction / CSV</a>
+          <a href="import.html">⇩ Import sheet</a>
+          <a href="export.xlsx">📊 Export workbook</a>
+        </div>
+      </details>
+      <form method="post" action="self-hosted.html" data-demo-action="/v2/prefs" class="no-print">
+  <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="next" value="/what-if">
+  <input type="hidden" name="detail" value="1">
+  <button class="v2-pick" type="submit" title="Show codes, sources, ratios and the notes under each name">Details</button>
+</form>
+      <a class="avatar" href="account.html" title="Account &amp; security">D</a>
+    </header>
+    <main class="v2-content v2-record">
+      <div class="demo-ribbon no-print" role="note">
+  <span class="demo-tag">Demo</span>
+  <span>A made-up family portfolio. Names, prices and index levels are simulated, rebuilt 12 Dec 2026. Read-only: changes are not saved.</span>
+  <a class="demo-version" href="https://github.com/quantvero/portfolio-demo/blob/main/CHANGELOG.md" rel="noopener">v1.11.2 · what's new</a>
+  <a href="https://github.com/quantvero/portfolio-demo#self-hosting" rel="noopener">Get the self-hosted version →</a>
+</div>
+      
+        
+      
+      
+      
+<div class="page-head">
+  <div><h1>What-if scenario</h1>
+    <p>Add money to a fund, stock or holding (or take it out of one) and see the family's large / mid / small cap split and Allocation &amp; IPS before and after. Funds are read through to the stocks they hold. Nothing is saved.</p></div>
+  <div class="actions"><a class="btn" href="what-if__example-1.html">See an example</a>
+    <a class="btn" href="allocation.html">Allocation &amp; IPS</a></div>
+</div>
+
+
+<div class="card">
+  <div class="card-head"><h2>Changes</h2><span class="sub">up to 5 · amounts like 2cr, 50L or 2500000</span></div>
+  <div class="card-body">
+    <form method="post" action="what-if.html" data-demo-action="/what-if" class="wi-form" id="what-if-form" data-what-if>
+      <input type="hidden" name="csrf_token" value="demo-readonly">
+      
+      <div class="wi-head" aria-hidden="true"><span>Change</span><span>Fund, stock or holding</span><span>If it is not found, read it as</span><span>Amount</span></div>
+      
+      <div class="wi-row" data-wi-row="1">
+        <label class="wi-cell"><span class="wi-label">Change 1</span>
+          <select name="action_1" data-wi-action aria-label="Change 1: add or take out">
+            <option value="add" selected>Add</option>
+            <option value="sell">Take out of a holding</option>
+          </select></label>
+        <div class="wi-cell wi-pick">
+          <span class="wi-label">Fund, stock or holding</span>
+          <input type="search" name="q_1" value="" autocomplete="off" data-wi-search
+                 placeholder="e.g. a small cap fund, a stock, or one of the family’s holdings" aria-label="Change 1: fund, stock or holding">
+          <input type="hidden" name="feed_1" value="" data-wi-f="feed">
+          <input type="hidden" name="code_1" value="" data-wi-f="code">
+          <input type="hidden" name="isin_1" value="" data-wi-f="isin">
+          <input type="hidden" name="category_1" value="" data-wi-f="category">
+          <input type="hidden" name="hid_1" value="" data-wi-f="hid">
+          <div class="search-results" role="listbox" data-wi-results></div>
+          <span class="sub" data-wi-picked></span>
+        </div>
+        <label class="wi-cell"><span class="wi-label">If it is not found, read it as</span>
+          <select name="kind_1" data-wi-kind aria-label="Change 1: type, if it is not found">
+            <option value="auto" selected>Work it out from the name</option>
+            <optgroup label="Equity fund"><option value="large">Large cap fund</option><option value="largemid">Large &amp; mid cap fund</option><option value="mid">Mid cap fund</option><option value="small">Small cap fund</option><option value="flexi">Flexi cap fund</option><option value="multi">Multi cap fund</option><option value="index">Nifty 50 / Sensex index fund</option><option value="global">Global equity</option></optgroup>
+            <optgroup label="Other asset class"><option value="debt">Debt fund / bonds</option><option value="gold">Gold / silver</option><option value="cash">Cash / liquid fund</option><option value="alternate">Alternate (AIF / PE)</option><option value="realestate">Real estate / REIT</option><option value="invit">InvIT (listed or private)</option></optgroup>
+          </select></label>
+        <label class="wi-cell"><span class="wi-label">Amount</span>
+          <input type="text" name="amount_1" value="" inputmode="decimal" autocomplete="off" data-inr data-inr-words
+                 placeholder="2cr" aria-label="Change 1: amount"></label>
+        
+      </div>
+      
+      <div class="wi-row" data-wi-row="2">
+        <label class="wi-cell"><span class="wi-label">Change 2</span>
+          <select name="action_2" data-wi-action aria-label="Change 2: add or take out">
+            <option value="add" selected>Add</option>
+            <option value="sell">Take out of a holding</option>
+          </select></label>
+        <div class="wi-cell wi-pick">
+          <span class="wi-label">Fund, stock or holding</span>
+          <input type="search" name="q_2" value="" autocomplete="off" data-wi-search
+                 placeholder="" aria-label="Change 2: fund, stock or holding">
+          <input type="hidden" name="feed_2" value="" data-wi-f="feed">
+          <input type="hidden" name="code_2" value="" data-wi-f="code">
+          <input type="hidden" name="isin_2" value="" data-wi-f="isin">
+          <input type="hidden" name="category_2" value="" data-wi-f="category">
+          <input type="hidden" name="hid_2" value="" data-wi-f="hid">
+          <div class="search-results" role="listbox" data-wi-results></div>
+          <span class="sub" data-wi-picked></span>
+        </div>
+        <label class="wi-cell"><span class="wi-label">If it is not found, read it as</span>
+          <select name="kind_2" data-wi-kind aria-label="Change 2: type, if it is not found">
+            <option value="auto" selected>Work it out from the name</option>
+            <optgroup label="Equity fund"><option value="large">Large cap fund</option><option value="largemid">Large &amp; mid cap fund</option><option value="mid">Mid cap fund</option><option value="small">Small cap fund</option><option value="flexi">Flexi cap fund</option><option value="multi">Multi cap fund</option><option value="index">Nifty 50 / Sensex index fund</option><option value="global">Global equity</option></optgroup>
+            <optgroup label="Other asset class"><option value="debt">Debt fund / bonds</option><option value="gold">Gold / silver</option><option value="cash">Cash / liquid fund</option><option value="alternate">Alternate (AIF / PE)</option><option value="realestate">Real estate / REIT</option><option value="invit">InvIT (listed or private)</option></optgroup>
+          </select></label>
+        <label class="wi-cell"><span class="wi-label">Amount</span>
+          <input type="text" name="amount_2" value="" inputmode="decimal" autocomplete="off" data-inr data-inr-words
+                 placeholder="" aria-label="Change 2: amount"></label>
+        
+      </div>
+      
+      <div class="wi-row" data-wi-row="3">
+        <label class="wi-cell"><span class="wi-label">Change 3</span>
+          <select name="action_3" data-wi-action aria-label="Change 3: add or take out">
+            <option value="add" selected>Add</option>
+            <option value="sell">Take out of a holding</option>
+          </select></label>
+        <div class="wi-cell wi-pick">
+          <span class="wi-label">Fund, stock or holding</span>
+          <input type="search" name="q_3" value="" autocomplete="off" data-wi-search
+                 placeholder="" aria-label="Change 3: fund, stock or holding">
+          <input type="hidden" name="feed_3" value="" data-wi-f="feed">
+          <input type="hidden" name="code_3" value="" data-wi-f="code">
+          <input type="hidden" name="isin_3" value="" data-wi-f="isin">
+          <input type="hidden" name="category_3" value="" data-wi-f="category">
+          <input type="hidden" name="hid_3" value="" data-wi-f="hid">
+          <div class="search-results" role="listbox" data-wi-results></div>
+          <span class="sub" data-wi-picked></span>
+        </div>
+        <label class="wi-cell"><span class="wi-label">If it is not found, read it as</span>
+          <select name="kind_3" data-wi-kind aria-label="Change 3: type, if it is not found">
+            <option value="auto" selected>Work it out from the name</option>
+            <optgroup label="Equity fund"><option value="large">Large cap fund</option><option value="largemid">Large &amp; mid cap fund</option><option value="mid">Mid cap fund</option><option value="small">Small cap fund</option><option value="flexi">Flexi cap fund</option><option value="multi">Multi cap fund</option><option value="index">Nifty 50 / Sensex index fund</option><option value="global">Global equity</option></optgroup>
+            <optgroup label="Other asset class"><option value="debt">Debt fund / bonds</option><option value="gold">Gold / silver</option><option value="cash">Cash / liquid fund</option><option value="alternate">Alternate (AIF / PE)</option><option value="realestate">Real estate / REIT</option><option value="invit">InvIT (listed or private)</option></optgroup>
+          </select></label>
+        <label class="wi-cell"><span class="wi-label">Amount</span>
+          <input type="text" name="amount_3" value="" inputmode="decimal" autocomplete="off" data-inr data-inr-words
+                 placeholder="" aria-label="Change 3: amount"></label>
+        
+      </div>
+      
+      <div class="wi-row" data-wi-row="4">
+        <label class="wi-cell"><span class="wi-label">Change 4</span>
+          <select name="action_4" data-wi-action aria-label="Change 4: add or take out">
+            <option value="add" selected>Add</option>
+            <option value="sell">Take out of a holding</option>
+          </select></label>
+        <div class="wi-cell wi-pick">
+          <span class="wi-label">Fund, stock or holding</span>
+          <input type="search" name="q_4" value="" autocomplete="off" data-wi-search
+                 placeholder="" aria-label="Change 4: fund, stock or holding">
+          <input type="hidden" name="feed_4" value="" data-wi-f="feed">
+          <input type="hidden" name="code_4" value="" data-wi-f="code">
+          <input type="hidden" name="isin_4" value="" data-wi-f="isin">
+          <input type="hidden" name="category_4" value="" data-wi-f="category">
+          <input type="hidden" name="hid_4" value="" data-wi-f="hid">
+          <div class="search-results" role="listbox" data-wi-results></div>
+          <span class="sub" data-wi-picked></span>
+        </div>
+        <label class="wi-cell"><span class="wi-label">If it is not found, read it as</span>
+          <select name="kind_4" data-wi-kind aria-label="Change 4: type, if it is not found">
+            <option value="auto" selected>Work it out from the name</option>
+            <optgroup label="Equity fund"><option value="large">Large cap fund</option><option value="largemid">Large &amp; mid cap fund</option><option value="mid">Mid cap fund</option><option value="small">Small cap fund</option><option value="flexi">Flexi cap fund</option><option value="multi">Multi cap fund</option><option value="index">Nifty 50 / Sensex index fund</option><option value="global">Global equity</option></optgroup>
+            <optgroup label="Other asset class"><option value="debt">Debt fund / bonds</option><option value="gold">Gold / silver</option><option value="cash">Cash / liquid fund</option><option value="alternate">Alternate (AIF / PE)</option><option value="realestate">Real estate / REIT</option><option value="invit">InvIT (listed or private)</option></optgroup>
+          </select></label>
+        <label class="wi-cell"><span class="wi-label">Amount</span>
+          <input type="text" name="amount_4" value="" inputmode="decimal" autocomplete="off" data-inr data-inr-words
+                 placeholder="" aria-label="Change 4: amount"></label>
+        
+      </div>
+      
+      <div class="wi-row" data-wi-row="5">
+        <label class="wi-cell"><span class="wi-label">Change 5</span>
+          <select name="action_5" data-wi-action aria-label="Change 5: add or take out">
+            <option value="add" selected>Add</option>
+            <option value="sell">Take out of a holding</option>
+          </select></label>
+        <div class="wi-cell wi-pick">
+          <span class="wi-label">Fund, stock or holding</span>
+          <input type="search" name="q_5" value="" autocomplete="off" data-wi-search
+                 placeholder="" aria-label="Change 5: fund, stock or holding">
+          <input type="hidden" name="feed_5" value="" data-wi-f="feed">
+          <input type="hidden" name="code_5" value="" data-wi-f="code">
+          <input type="hidden" name="isin_5" value="" data-wi-f="isin">
+          <input type="hidden" name="category_5" value="" data-wi-f="category">
+          <input type="hidden" name="hid_5" value="" data-wi-f="hid">
+          <div class="search-results" role="listbox" data-wi-results></div>
+          <span class="sub" data-wi-picked></span>
+        </div>
+        <label class="wi-cell"><span class="wi-label">If it is not found, read it as</span>
+          <select name="kind_5" data-wi-kind aria-label="Change 5: type, if it is not found">
+            <option value="auto" selected>Work it out from the name</option>
+            <optgroup label="Equity fund"><option value="large">Large cap fund</option><option value="largemid">Large &amp; mid cap fund</option><option value="mid">Mid cap fund</option><option value="small">Small cap fund</option><option value="flexi">Flexi cap fund</option><option value="multi">Multi cap fund</option><option value="index">Nifty 50 / Sensex index fund</option><option value="global">Global equity</option></optgroup>
+            <optgroup label="Other asset class"><option value="debt">Debt fund / bonds</option><option value="gold">Gold / silver</option><option value="cash">Cash / liquid fund</option><option value="alternate">Alternate (AIF / PE)</option><option value="realestate">Real estate / REIT</option><option value="invit">InvIT (listed or private)</option></optgroup>
+          </select></label>
+        <label class="wi-cell"><span class="wi-label">Amount</span>
+          <input type="text" name="amount_5" value="" inputmode="decimal" autocomplete="off" data-inr data-inr-words
+                 placeholder="" aria-label="Change 5: amount"></label>
+        
+      </div>
+      
+      <div class="actions mt-sm">
+        <button class="btn primary" type="submit" data-wi-submit>Work it out</button>
+        <span class="muted" data-wi-busy hidden>Working it out… a fund's portfolio is fetched from its latest disclosure, which can take up to a minute.</span>
+      </div>
+    </form>
+  </div>
+</div>
+<script type="application/json" id="wi-holdings">[{"cls": "Indian Equity", "entity": "Aditi Varma", "id": 1, "name": "Aravalli Flexi Cap Fund - Direct Plan - Growth"}, {"cls": "Alternate", "entity": "Varma Ventures LLP", "id": 27, "name": "Aravalli Real Estate Fund \u00b7 Category II AIF"}, {"cls": "Global Equity", "entity": "Rohan Varma", "id": 24, "name": "Atlas World Equity ETF (US listed)"}, {"cls": "Indian Equity", "entity": "Rohan Varma", "id": 36, "name": "Brahmaputra Consumer Ltd"}, {"cls": "Debt", "entity": "Varma HUF", "id": 15, "name": "Chambal Gilt Fund - Direct Plan - Growth"}, {"cls": "Debt", "entity": "Varma Family Trust", "id": 18, "name": "Coastal Infra Finance 7.00% Tax-free Bond 2031"}, {"cls": "Real Estate", "entity": "Varma Family Trust", "id": 28, "name": "Coastal Office REIT"}, {"cls": "Indian Equity", "entity": "Varma Ventures LLP", "id": 35, "name": "Coromandel Motors Ltd"}, {"cls": "Indian Equity", "entity": "Rohan Varma", "id": 33, "name": "Deccan Infotech Ltd"}, {"cls": "Debt", "entity": "Rohan Varma", "id": 16, "name": "Fixed Deposit 7.25% 3Y \u00b7 Malabar Co-operative Bank"}, {"cls": "Indian Equity", "entity": "Rohan Varma", "id": 6, "name": "Ganga ELSS Tax Saver Fund - Direct Plan - Growth"}, {"cls": "Cash", "entity": "Varma Ventures LLP", "id": 20, "name": "Ganga Liquid Fund - Direct Plan - Growth"}, {"cls": "Indian Equity", "entity": "Varma HUF", "id": 8, "name": "Godavari Multi Cap Fund - Direct Plan - Growth"}, {"cls": "InvIT", "entity": "Varma HUF", "id": 29, "name": "Golden Quadrilateral Highways InvIT"}, {"cls": "Alternate", "entity": "Varma Family Trust", "id": 25, "name": "Himalaya Credit Opportunities Fund \u00b7 Category II AIF"}, {"cls": "Alternate", "entity": "Aditi Varma", "id": 26, "name": "Indus Long-Short Fund \u00b7 Category III AIF"}, {"cls": "Indian Equity", "entity": "Aditi Varma", "id": 34, "name": "Indus Valley Power Ltd"}, {"cls": "Indian Equity", "entity": "Varma Family Trust", "id": 5, "name": "Kaveri Nifty 50 Index Fund - Direct Plan - Growth"}, {"cls": "Indian Equity", "entity": "Kiara Varma", "id": 10, "name": "Kaveri Nifty Next 50 Index Fund - Direct Plan - Growth"}, {"cls": "Indian Equity", "entity": "Varma HUF", "id": 3, "name": "Konark Mid Cap Fund - Direct Plan - Growth"}, {"cls": "Gold-Silver", "entity": "Varma HUF", "id": 12, "name": "Konkan Gold ETF"}, {"cls": "Indian Equity", "entity": "Aditi Varma", "id": 38, "name": "Kutch Cement Ltd"}, {"cls": "Indian Equity", "entity": "Varma HUF", "id": 37, "name": "Malabar Pharma Ltd"}, {"cls": "Debt", "entity": "Varma Family Trust", "id": 14, "name": "Narmada Corporate Bond Fund - Direct Plan - Growth"}, {"cls": "Indian Equity", "entity": "Aditi Varma", "id": 4, "name": "Nilgiri Small Cap Fund - Direct Plan - Growth"}, {"cls": "Debt", "entity": "Aditi Varma", "id": 31, "name": "NPS Tier I \u00b7 Scheme C (corporate bonds) \u00b7 Demo Pension Fund"}, {"cls": "Indian Equity", "entity": "Aditi Varma", "id": 30, "name": "NPS Tier I \u00b7 Scheme E (equity) \u00b7 Demo Pension Fund"}, {"cls": "Global Equity", "entity": "Aditi Varma", "id": 22, "name": "Pacific US Equity Fund of Fund - Direct Plan - Growth"}, {"cls": "Debt", "entity": "Aditi Varma", "id": 17, "name": "Public Provident Fund account"}, {"cls": "Indian Equity", "entity": "Aditi Varma", "id": 32, "name": "Sahyadri Bank Ltd"}, {"cls": "Indian Equity", "entity": "Rohan Varma", "id": 2, "name": "Sahyadri Large Cap Fund - Direct Plan - Growth"}, {"cls": "Cash", "entity": "Aditi Varma", "id": 21, "name": "Savings account \u00b7 Sahyadri Bank"}, {"cls": "Global Equity", "entity": "Varma HUF", "id": 23, "name": "Silk Route Emerging Markets Fund of Fund - Direct Growth"}, {"cls": "Gold-Silver", "entity": "Varma Family Trust", "id": 13, "name": "Sovereign Gold Bond 2029 Series III (demo)"}, {"cls": "Debt", "entity": "Kiara Varma", "id": 19, "name": "Sukanya Samriddhi account"}, {"cls": "Indian Equity", "entity": "Varma Ventures LLP", "id": 40, "name": "Sundarban Chemicals Ltd"}, {"cls": "Indian Equity", "entity": "Varma Ventures LLP", "id": 9, "name": "Tapti Focused Equity Fund - Direct Plan - Growth"}, {"cls": "Indian Equity", "entity": "Aditi Varma", "id": 41, "name": "Thar Renewable Energy Ltd"}, {"cls": "Indian Equity", "entity": "Rohan Varma", "id": 39, "name": "Vidarbha Steel Ltd"}, {"cls": "Indian Equity", "entity": "Varma Family Trust", "id": 7, "name": "Vindhya Value Fund - Direct Plan - Growth"}, {"cls": "Indian Equity", "entity": "Rohan Varma", "id": 11, "name": "Western Ghats Value Portfolio (PMS)"}]</script>
+
+
+<div class="card mt"><div class="card-body"><div class="empty">Type a change above and press <strong>Work it out</strong>, or <a href="what-if__example-1.html">see an example</a> (₹2 Cr into a small cap fund).</div></div></div>
+
+
+    </main>
+  </div>
+</div>
+
+
+<script src="static/chart.umd.min.js"></script>
+<script src="static/demo.js"></script>
+<script src="static/app.js"></script>
+<script src="static/driver.js"></script>
+<script src="static/tour.js"></script>
+</body>
+</html>

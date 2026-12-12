@@ -1,0 +1,489 @@
+
+<!doctype html>
+<html data-demo-static="1" data-demo-root=".." lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  
+  <title>Advisors · Quantvero Portfolio</title>
+  <link rel="stylesheet" href="../static/app.css">
+  <link rel="stylesheet" href="../static/v2.css">
+  
+  <link rel="stylesheet" href="../static/v3_exec.css">
+  <link rel="stylesheet" href="../static/driver.css">
+  <link rel="stylesheet" href="../static/demo.css">
+  <link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
+</head>
+
+
+
+
+
+<body class="v2 v3 v3-light">
+<div class="v2-shell">
+  
+  <aside class="v2-side">
+    <a class="v2-brand" href="../v3/index.html" data-tour="brand"><span class="mark">Q</span>Quantvero Portfolio</a>
+    
+    <a class="v2-menu-btn no-print" href="#site-menu" role="button" aria-controls="site-menu" aria-expanded="false" data-site-menu-toggle>
+      <svg class="ico-open" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M3 5.5h14M3 10h14M3 14.5h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+      <svg class="ico-close" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+      <span>Menu</span><span class="count" aria-label="3 need review">3</span>
+    </a>
+    <div class="v2-side-menu" id="site-menu" data-site-menu>
+    <nav class="v2-nav" aria-label="Primary">
+      <div class="v2-nav-label">Core desk</div>
+      <a href="../v3/index.html" data-tour="nav-overview" class=""><span class="ico">◔</span>Overview &amp; alpha</a>
+      <a href="portfolio.html" data-tour="nav-holdings" class=""><span class="ico">▦</span>Holdings explorer</a>
+
+      <div class="v2-nav-label">Intelligence</div>
+      <a href="exposure__view-stock.html" class=""><span class="ico">⌬</span>Risk &amp; look-through</a>
+      <div class="v2-subnav">
+        <a href="exposure__view-stock.html" class="">By stock &amp; sector</a>
+        <a href="../lookthrough.html" class="">Overlap &amp; managers</a>
+        <a href="../allocation.html" class="">Allocation &amp; IPS</a>
+        <a href="advisors.html" class="on">Advisor scorecard</a>
+      </div>
+      
+      <a href="../versus-benchmark.html" data-tour="nav-versus" class=""><span class="ico">↗</span>Versus benchmark</a>
+      
+      <a href="../review-list.html" data-tour="nav-review-list" class="">
+        <span class="ico">⚑</span>Review list
+        <span class="count" title="2 holding(s) to discuss">2</span>
+      </a>
+      
+      <a href="../what-if.html" data-tour="nav-what-if" class=""><span class="ico">⇄</span>What-if scenario</a>
+
+      <a href="reports.html" data-tour="nav-reports" class=""><span class="ico">▤</span>Tax &amp; reports</a>
+      <div class="v2-subnav">
+        <a href="../tax.html" class="">Tax harvesting</a>
+        <a href="reports/cg_summary.html">Capital gains</a>
+        <a href="reports/xirr.html">XIRR &amp; cashflows</a>
+        <a href="reports/income.html">Income &amp; dividends</a>
+        <a href="payouts.html" class="">Payouts</a>
+        <a href="../history.html" class="">Net worth history</a>
+        <a href="../redemptions.html" class="">Redemptions</a>
+        <a href="alternates.html" class="">Alternates &amp; statements</a>
+      </div>
+
+      <div class="v2-nav-label">Back office</div>
+      <a href="../review.html" data-tour="nav-hygiene" class="">
+        <span class="ico">✓</span>Data hygiene
+        <span class="count" title="3 item(s) need your input">3</span>
+      </a>
+      <div class="v2-subnav">
+        <a href="../transactions.html" class="">Transactions</a>
+        <a href="../import.html" class="">Import &amp; reconcile</a>
+        
+        
+        <a href="../due-dates.html" class="">Due dates</a>
+        
+        <a href="../settings.html" data-tour="nav-settings" class="">Settings &amp; health</a>
+      </div>
+    </nav>
+    
+    
+    <div class="v2-ticker" data-ticker>
+      
+      <div class="tick" data-tick title="BSE Sensex: 11 Dec 2026">
+        <div><div class="name">BSE Sensex</div><span class="asof">11 Dec 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty 50 TRI: 11 Dec 2026">
+        <div><div class="name">Nifty 50 TRI</div><span class="asof">11 Dec 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty 500 TRI: 11 Dec 2026">
+        <div><div class="name">Nifty 500 TRI</div><span class="asof">11 Dec 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty Midcap 150 TRI: 11 Dec 2026">
+        <div><div class="name">Nifty Midcap 150 TRI</div><span class="asof">11 Dec 2026</span></div>
+        <span class="pill neg">▼ 0.84%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty Smallcap 250 TRI: 11 Dec 2026">
+        <div><div class="name">Nifty Smallcap 250 TRI</div><span class="asof">11 Dec 2026</span></div>
+        <span class="pill neg">▼ 1.82%</span>
+      </div>
+      
+      <div class="nav"><button type="button" data-tick-step="-1" aria-label="Previous index">‹</button><button type="button" data-tick-step="1" aria-label="Next index">›</button></div>
+    </div>
+    
+    <div class="v2-side-foot">
+      <span>Demo viewer</span>
+      <div>
+        <button type="button" class="v2-side-tour" data-tour-start>Take the tour</button>
+        <a href="../account.html">Account</a>
+      </div>
+    </div>
+    <a class="v2-menu-close" href="#" data-site-menu-close>Close menu</a>
+    </div>
+  </aside>
+  <div class="v2-main">
+    <header class="v2-top">
+      <form class="search-box desk-search" method="get" action="portfolio.html" data-demo-action="/v2/portfolio" role="search" data-desk-search>
+        <label class="sr-only" for="desk-search-q">Search your book</label>
+        <input id="desk-search-q" type="search" name="q" value=""
+               placeholder="Search name, ISIN, code, entity…"
+               aria-label="Search holdings, ISINs, codes or entities"
+               aria-autocomplete="list" aria-controls="desk-search-results" aria-expanded="false"
+               autocomplete="off" spellcheck="false" data-desk-search-input>
+        <div id="desk-search-results" class="desk-search-results" role="listbox" hidden></div>
+        <kbd class="desk-search-hint" aria-hidden="true">/</kbd>
+      </form>
+      <button type="button" class="btn tour-header-btn no-print" data-tour-start title="Product walkthrough">Take the 60-second tour</button>
+      <div class="spacer"></div>
+      
+      <a class="hygiene-pill" href="../review.html" title="3 item(s) need your input">
+        <span>⚠ 3<span class="hp-words"> need review</span></span>
+        <span class="go">→</span>
+      </a>
+      
+      
+      <a class="price-strip is-late" href="../settings.html#prices" title="Every day at 07:30 and 23:15 IST. 23:15: the day&#39;s mutual fund NAVs (AMFI publishes them by about 23:00) and NSE / BSE closing prices; 07:30: catches anything published late. Weekends and holidays keep the last price.">
+        <span class="dot-inline red"></span>NAV 11 Dec 2026<span class="ps-next"> · next today 23:15</span></a>
+      
+      <form method="post" action="../self-hosted.html" data-demo-action="/v2/prefs" class="no-print">
+        <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="next" value="/v2/advisors?advisor=Self">
+        <input type="hidden" name="privacy" value="1">
+        <button class="btn" type="submit" title="Hide rupee amounts for screen sharing">Hide ₹</button>
+      </form>
+      <details class="v2-pick no-print">
+        <summary class="btn primary">+ Add</summary>
+        <div class="menu wide">
+          <a href="../holdings/new.html">+ New holding</a>
+          <a href="../transactions.html#add">⇄ Record transaction / CSV</a>
+          <a href="../import.html">⇩ Import sheet</a>
+          <a href="../export.xlsx">📊 Export workbook</a>
+        </div>
+      </details>
+      <form method="post" action="../self-hosted.html" data-demo-action="/v2/prefs" class="no-print">
+  <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="next" value="/v2/advisors?advisor=Self">
+  <input type="hidden" name="detail" value="1">
+  <button class="v2-pick" type="submit" title="Show codes, sources, ratios and the notes under each name">Details</button>
+</form>
+      <a class="avatar" href="../account.html" title="Account &amp; security">D</a>
+    </header>
+    <main class="v2-content v2-record">
+      <div class="demo-ribbon no-print" role="note">
+  <span class="demo-tag">Demo</span>
+  <span>A made-up family portfolio. Names, prices and index levels are simulated, rebuilt 12 Dec 2026. Read-only: changes are not saved.</span>
+  <a class="demo-version" href="https://github.com/quantvero/portfolio-demo/blob/main/CHANGELOG.md" rel="noopener">v1.11.2 · what's new</a>
+  <a href="https://github.com/quantvero/portfolio-demo#self-hosting" rel="noopener">Get the self-hosted version →</a>
+</div>
+      
+        
+      
+      
+      
+<nav class="v2-crumb" aria-label="Breadcrumb"><a href="holdings__view-advisor.html" title="Holdings by advisor">←</a>
+  <a href="holdings__view-advisor.html">Family</a><span>/</span><span class="v2-tag soft">Advisors</span></nav>
+<div class="v2-head"><div><h1>Manage advisors</h1><p>Who advises on what, across every portfolio: an advisor often buys for several entities (for tax), so each advisor shows all of them, whatever the top bar picks.
+  Tag holdings to an advisor here; Holdings and Performance then group by it.</p></div>
+  <div class="actions no-print"><a class="btn sm" href="advisor.html">Advisor performance</a></div></div>
+
+<div class="v2-card flush">
+  <div class="v2-card-head"><h2>Advisors</h2></div>
+  <div class="v2-table-wrap">
+    <table class="v2t">
+      <thead><tr><th>Advisor</th><th>Portfolios</th><th class="num">Holdings</th><th class="num">Amount invested</th><th class="num">Unrealised gain</th><th class="num">Current value</th><th class="num">XIRR</th><th class="num">Share</th><th class="no-print">Rename</th></tr></thead>
+      <tbody>
+        <tr><td><a class="name" href="advisor__name-Self.html">Self</a></td>
+          <td><span class="v2-tag soft" title="7 holding(s), ₹3,18,38,532">Aditi Varma ₹3.18 Cr</span> <span class="v2-tag soft" title="1 holding(s), ₹2,02,94,495">Varma Family Trust ₹2.03 Cr</span> <span class="v2-tag soft" title="4 holding(s), ₹1,18,18,505">Varma Ventures LLP ₹1.18 Cr</span> <span class="v2-tag soft" title="4 holding(s), ₹76,26,934">Rohan Varma ₹76.27 L</span> <span class="v2-tag soft" title="1 holding(s), ₹11,63,921">Kiara Varma ₹11.64 L</span> <span class="v2-tag soft" title="1 holding(s), ₹7,72,546">Varma HUF ₹7.73 L</span> </td>
+          <td class="num">18</td><td class="num">₹4,70,35,621</td><td class="num"><span class="pos">₹2,64,79,312</span><span class="gl pos">▲ 56.30%</span></td>
+          <td class="num"><strong>₹7,35,14,933</strong></td><td class="num pos">14.7%</td><td class="num">38.0%</td>
+          <td class="no-print">
+            <form method="post" action="../self-hosted.html" data-demo-action="/v2/advisors/rename" class="inline-form">
+              <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="old" value="Self">
+              <input type="text" name="new" value="Self" maxlength="60" required aria-label="New name for Self" class="w-auto">
+              <button class="btn sm" type="submit">Rename</button></form></td></tr>
+      
+        <tr><td><a class="name" href="advisor__name-Arcadia-Wealth.html">Arcadia Wealth</a></td>
+          <td><span class="v2-tag soft" title="3 holding(s), ₹2,67,72,967">Varma Family Trust ₹2.68 Cr</span> <span class="v2-tag soft" title="3 holding(s), ₹1,30,83,074">Varma HUF ₹1.31 Cr</span> <span class="v2-tag soft" title="1 holding(s), ₹1,20,73,192">Aditi Varma ₹1.21 Cr</span> <span class="v2-tag soft" title="1 holding(s), ₹1,07,49,742">Rohan Varma ₹1.07 Cr</span> </td>
+          <td class="num">8</td><td class="num">₹5,12,00,000</td><td class="num"><span class="pos">₹1,14,78,976</span><span class="gl pos">▲ 22.42%</span></td>
+          <td class="num"><strong>₹6,26,78,976</strong></td><td class="num pos">8.9%</td><td class="num">32.4%</td>
+          <td class="no-print">
+            <form method="post" action="../self-hosted.html" data-demo-action="/v2/advisors/rename" class="inline-form">
+              <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="old" value="Arcadia Wealth">
+              <input type="text" name="new" value="Arcadia Wealth" maxlength="60" required aria-label="New name for Arcadia Wealth" class="w-auto">
+              <button class="btn sm" type="submit">Rename</button></form></td></tr>
+      
+        <tr><td><a class="name" href="advisor__name-No-advisor.html">No advisor</a></td>
+          <td><span class="v2-tag soft" title="3 holding(s), ₹1,24,14,795">Varma HUF ₹1.24 Cr</span> <span class="v2-tag soft" title="3 holding(s), ₹1,16,13,940">Varma Family Trust ₹1.16 Cr</span> <span class="v2-tag soft" title="2 holding(s), ₹96,96,941">Rohan Varma ₹96.97 L</span> <span class="v2-tag soft" title="1 holding(s), ₹86,05,749">Varma Ventures LLP ₹86.06 L</span> <span class="v2-tag soft" title="4 holding(s), ₹37,44,359">Aditi Varma ₹37.44 L</span> <span class="v2-tag soft" title="1 holding(s), ₹7,31,939">Kiara Varma ₹7.32 L</span> </td>
+          <td class="num">14</td><td class="num">₹3,67,50,000</td><td class="num"><span class="pos">₹1,00,57,723</span><span class="gl pos">▲ 27.37%</span></td>
+          <td class="num"><strong>₹4,68,07,723</strong></td><td class="num pos">11.6%</td><td class="num">24.2%</td>
+          <td class="no-print"></td></tr>
+      
+        <tr><td><a class="name" href="advisor__name-Western-Ghats-Capital.html">Western Ghats Capital</a></td>
+          <td><span class="v2-tag soft" title="1 holding(s), ₹1,04,87,519">Rohan Varma ₹1.05 Cr</span> </td>
+          <td class="num">1</td><td class="num">₹75,00,000</td><td class="num"><span class="pos">₹29,87,519</span><span class="gl pos">▲ 39.83%</span></td>
+          <td class="num"><strong>₹1,04,87,519</strong></td><td class="num pos">13.0%</td><td class="num">5.4%</td>
+          <td class="no-print">
+            <form method="post" action="../self-hosted.html" data-demo-action="/v2/advisors/rename" class="inline-form">
+              <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="old" value="Western Ghats Capital">
+              <input type="text" name="new" value="Western Ghats Capital" maxlength="60" required aria-label="New name for Western Ghats Capital" class="w-auto">
+              <button class="btn sm" type="submit">Rename</button></form></td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+
+<div class="v2-card flush no-print" id="from-custodian">
+  <div class="v2-card-head"><div><h2>Tag from the custodian column</h2><span class="sub">the holdings sheet had one column for custodian and advisor: tag each one's holdings without an advisor in one go (brokers and banks are custodians, not advisors: leave those)</span></div></div>
+  <div class="v2-table-wrap">
+    <table class="v2t">
+      <thead><tr><th>Custodian</th><th>Portfolios</th><th class="num">Holdings without an advisor</th><th class="num">Current value</th><th>Advisor</th></tr></thead>
+      <tbody>
+        <tr><td>Arcadia Securities</td><td class="muted">Varma Family Trust, Varma HUF</td><td class="num">5</td><td class="num">₹1,93,65,504</td>
+          <td><form method="post" action="../self-hosted.html" data-demo-action="/v2/advisors/from-custodian" class="inline-form">
+            <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="custodian" value="Arcadia Securities">
+            <input type="text" name="advisor" value="Arcadia Securities" maxlength="60" required aria-label="Advisor for the Arcadia Securities holdings" class="w-auto">
+            <button class="btn sm" type="submit">Tag 5</button></form></td></tr>
+      
+        <tr><td>CAMS</td><td class="muted">Varma Ventures LLP</td><td class="num">1</td><td class="num">₹86,05,749</td>
+          <td><form method="post" action="../self-hosted.html" data-demo-action="/v2/advisors/from-custodian" class="inline-form">
+            <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="custodian" value="CAMS">
+            <input type="text" name="advisor" value="CAMS" maxlength="60" required aria-label="Advisor for the CAMS holdings" class="w-auto">
+            <button class="btn sm" type="submit">Tag 1</button></form></td></tr>
+      
+        <tr><td>Malabar Co-operative Bank</td><td class="muted">Rohan Varma</td><td class="num">1</td><td class="num">₹58,61,993</td>
+          <td><form method="post" action="../self-hosted.html" data-demo-action="/v2/advisors/from-custodian" class="inline-form">
+            <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="custodian" value="Malabar Co-operative Bank">
+            <input type="text" name="advisor" value="Malabar Co-operative Bank" maxlength="60" required aria-label="Advisor for the Malabar Co-operative Bank holdings" class="w-auto">
+            <button class="btn sm" type="submit">Tag 1</button></form></td></tr>
+      
+        <tr><td>KFintech</td><td class="muted">Varma HUF</td><td class="num">1</td><td class="num">₹46,63,231</td>
+          <td><form method="post" action="../self-hosted.html" data-demo-action="/v2/advisors/from-custodian" class="inline-form">
+            <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="custodian" value="KFintech">
+            <input type="text" name="advisor" value="KFintech" maxlength="60" required aria-label="Advisor for the KFintech holdings" class="w-auto">
+            <button class="btn sm" type="submit">Tag 1</button></form></td></tr>
+      
+        <tr><td>Overseas broker</td><td class="muted">Rohan Varma</td><td class="num">1</td><td class="num">₹38,34,947</td>
+          <td><form method="post" action="../self-hosted.html" data-demo-action="/v2/advisors/from-custodian" class="inline-form">
+            <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="custodian" value="Overseas broker">
+            <input type="text" name="advisor" value="Overseas broker" maxlength="60" required aria-label="Advisor for the Overseas broker holdings" class="w-auto">
+            <button class="btn sm" type="submit">Tag 1</button></form></td></tr>
+      
+        <tr><td>Sahyadri Bank</td><td class="muted">Aditi Varma, Kiara Varma</td><td class="num">3</td><td class="num">₹31,03,481</td>
+          <td><form method="post" action="../self-hosted.html" data-demo-action="/v2/advisors/from-custodian" class="inline-form">
+            <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="custodian" value="Sahyadri Bank">
+            <input type="text" name="advisor" value="Sahyadri Bank" maxlength="60" required aria-label="Advisor for the Sahyadri Bank holdings" class="w-auto">
+            <button class="btn sm" type="submit">Tag 3</button></form></td></tr>
+      
+        <tr><td>NPS (CRA)</td><td class="muted">Aditi Varma</td><td class="num">2</td><td class="num">₹13,72,817</td>
+          <td><form method="post" action="../self-hosted.html" data-demo-action="/v2/advisors/from-custodian" class="inline-form">
+            <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="custodian" value="NPS (CRA)">
+            <input type="text" name="advisor" value="NPS (CRA)" maxlength="60" required aria-label="Advisor for the NPS (CRA) holdings" class="w-auto">
+            <button class="btn sm" type="submit">Tag 2</button></form></td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+
+<div class="v2-card flush" id="tag">
+  <div class="v2-card-head"><div><h2>Tag holdings</h2><span class="sub">tick the holdings, pick the advisor (or type a new one) and save · 41 shown</span></div>
+    <form method="get" class="v2-filters no-print"><input type="hidden" name="advisor" value="Self">
+      <input type="search" name="q" value="" placeholder="Filter: name, custodian, portfolio…" aria-label="Filter holdings" class="w-auto">
+      <button class="btn sm" type="submit">Filter</button></form></div>
+  <form method="post" action="../self-hosted.html" data-demo-action="/v2/advisors/assign">
+    <input type="hidden" name="csrf_token" value="demo-readonly">
+    <div class="v2-filters pad">
+      <label for="adv-pick">Advisor</label>
+      <select id="adv-pick" name="advisor"><option value="">— a new one —</option>
+        <option value="Arcadia Wealth" >Arcadia Wealth</option><option value="Self" selected>Self</option><option value="Western Ghats Capital" >Western Ghats Capital</option></select>
+      <input type="text" name="new_advisor" maxlength="60" placeholder="New advisor's name" aria-label="New advisor's name" class="w-auto">
+      <button class="btn sm primary" type="submit">Tag the ticked holdings</button>
+      <button class="btn sm" type="submit" name="clear" value="1" title="Leave the ticked holdings without an advisor">Clear their advisor</button>
+    </div>
+    <div class="v2-table-wrap">
+      <table class="v2t">
+        <thead><tr><th><input type="checkbox" data-check-all="hid" aria-label="Tick all shown"></th><th>Holding</th><th>Portfolio</th><th>Custodian</th><th>Advisor now</th><th class="num">Current value</th></tr></thead>
+        <tbody>
+          <tr><td><input type="checkbox" class="hid" name="hid" value="27" aria-label="Tick Aravalli Real Estate Fund · Category II AIF" checked></td>
+            <td><a class="name" href="../holdings/27.html">Aravalli Real Estate Fund · Category II AIF</a><span class="sub">Alternate</span></td>
+            <td>Varma Ventures LLP</td><td>Aravalli Realty Partners</td><td>Self</td><td class="num">₹33,00,161</td></tr>
+        
+          <tr><td><input type="checkbox" class="hid" name="hid" value="11" aria-label="Tick Western Ghats Value Portfolio (PMS)"></td>
+            <td><a class="name" href="../holdings/11.html">Western Ghats Value Portfolio (PMS)</a><span class="sub">Indian Equity</span></td>
+            <td>Rohan Varma</td><td>Arcadia Custody</td><td>Western Ghats Capital</td><td class="num">₹1,04,87,519</td></tr>
+        
+          <tr><td><input type="checkbox" class="hid" name="hid" value="12" aria-label="Tick Konkan Gold ETF"></td>
+            <td><a class="name" href="../holdings/12.html">Konkan Gold ETF</a><span class="sub">Gold-Silver</span></td>
+            <td>Varma HUF</td><td>Arcadia Securities</td><td>—</td><td class="num">₹60,97,816</td></tr>
+        
+          <tr><td><input type="checkbox" class="hid" name="hid" value="13" aria-label="Tick Sovereign Gold Bond 2029 Series III (demo)"></td>
+            <td><a class="name" href="../holdings/13.html">Sovereign Gold Bond 2029 Series III (demo)</a><span class="sub">Gold-Silver</span></td>
+            <td>Varma Family Trust</td><td>Arcadia Securities</td><td>—</td><td class="num">₹58,30,877</td></tr>
+        
+          <tr><td><input type="checkbox" class="hid" name="hid" value="36" aria-label="Tick Brahmaputra Consumer Ltd" checked></td>
+            <td><a class="name" href="../holdings/36.html">Brahmaputra Consumer Ltd</a><span class="sub">Indian Equity</span></td>
+            <td>Rohan Varma</td><td>Arcadia Securities</td><td>Self</td><td class="num">₹36,70,065</td></tr>
+        
+          <tr><td><input type="checkbox" class="hid" name="hid" value="18" aria-label="Tick Coastal Infra Finance 7.00% Tax-free Bond 2031"></td>
+            <td><a class="name" href="../holdings/18.html">Coastal Infra Finance 7.00% Tax-free Bond 2031</a><span class="sub">Debt</span></td>
+            <td>Varma Family Trust</td><td>Arcadia Securities</td><td>—</td><td class="num">₹31,80,702</td></tr>
+        
+          <tr><td><input type="checkbox" class="hid" name="hid" value="32" aria-label="Tick Sahyadri Bank Ltd" checked></td>
+            <td><a class="name" href="../holdings/32.html">Sahyadri Bank Ltd</a><span class="sub">Indian Equity</span></td>
+            <td>Aditi Varma</td><td>Arcadia Securities</td><td>Self</td><td class="num">₹27,22,631</td></tr>
+        
+          <tr><td><input type="checkbox" class="hid" name="hid" value="28" aria-label="Tick Coastal Office REIT"></td>
+            <td><a class="name" href="../holdings/28.html">Coastal Office REIT</a><span class="sub">Real Estate</span></td>
+            <td>Varma Family Trust</td><td>Arcadia Securities</td><td>—</td><td class="num">₹26,02,361</td></tr>
+        
+          <tr><td><input type="checkbox" class="hid" name="hid" value="33" aria-label="Tick Deccan Infotech Ltd" checked></td>
+            <td><a class="name" href="../holdings/33.html">Deccan Infotech Ltd</a><span class="sub">Indian Equity</span></td>
+            <td>Rohan Varma</td><td>Arcadia Securities</td><td>Self</td><td class="num">₹22,20,124</td></tr>
+        
+          <tr><td><input type="checkbox" class="hid" name="hid" value="34" aria-label="Tick Indus Valley Power Ltd" checked></td>
+            <td><a class="name" href="../holdings/34.html">Indus Valley Power Ltd</a><span class="sub">Indian Equity</span></td>
+            <td>Aditi Varma</td><td>Arcadia Securities</td><td>Self</td><td class="num">₹21,87,611</td></tr>
+        
+          <tr><td><input type="checkbox" class="hid" name="hid" value="35" aria-label="Tick Coromandel Motors Ltd" checked></td>
+            <td><a class="name" href="../holdings/35.html">Coromandel Motors Ltd</a><span class="sub">Indian Equity</span></td>
+            <td>Varma Ventures LLP</td><td>Arcadia Securities</td><td>Self</td><td class="num">₹19,84,858</td></tr>
+        
+          <tr><td><input type="checkbox" class="hid" name="hid" value="29" aria-label="Tick Golden Quadrilateral Highways InvIT"></td>
+            <td><a class="name" href="../holdings/29.html">Golden Quadrilateral Highways InvIT</a><span class="sub">InvIT</span></td>
+            <td>Varma HUF</td><td>Arcadia Securities</td><td>—</td><td class="num">₹16,53,747</td></tr>
+        
+          <tr><td><input type="checkbox" class="hid" name="hid" value="38" aria-label="Tick Kutch Cement Ltd" checked></td>
+            <td><a class="name" href="../holdings/38.html">Kutch Cement Ltd</a><span class="sub">Indian Equity</span></td>
+            <td>Aditi Varma</td><td>Arcadia Securities</td><td>Self</td><td class="num">₹14,46,043</td></tr>
+        
+          <tr><td><input type="checkbox" class="hid" name="hid" value="37" aria-label="Tick Malabar Pharma Ltd" checked></td>
+            <td><a class="name" href="../holdings/37.html">Malabar Pharma Ltd</a><span class="sub">Indian Equity</span></td>
+            <td>Varma HUF</td><td>Arcadia Securities</td><td>Self</td><td class="num">₹7,72,546</td></tr>
+        
+          <tr><td><input type="checkbox" class="hid" name="hid" value="41" aria-label="Tick Thar Renewable Energy Ltd" checked></td>
+            <td><a class="name" href="../holdings/41.html">Thar Renewable Energy Ltd</a><span class="sub">Indian Equity</span></td>
+            <td>Aditi Varma</td><td>Arcadia Securities</td><td>Self</td><td class="num">₹6,45,447</td></tr>
+        
+          <tr><td><input type="checkbox" class="hid" name="hid" value="39" aria-label="Tick Vidarbha Steel Ltd" checked></td>
+            <td><a class="name" href="../holdings/39.html">Vidarbha Steel Ltd</a><span class="sub">Indian Equity</span></td>
+            <td>Rohan Varma</td><td>Arcadia Securities</td><td>Self</td><td class="num">₹6,01,404</td></tr>
+        
+          <tr><td><input type="checkbox" class="hid" name="hid" value="40" aria-label="Tick Sundarban Chemicals Ltd" checked></td>
+            <td><a class="name" href="../holdings/40.html">Sundarban Chemicals Ltd</a><span class="sub">Indian Equity</span></td>
+            <td>Varma Ventures LLP</td><td>Arcadia Securities</td><td>Self</td><td class="num">₹5,58,879</td></tr>
+        
+          <tr><td><input type="checkbox" class="hid" name="hid" value="1" aria-label="Tick Aravalli Flexi Cap Fund - Direct Plan - Growth" checked></td>
+            <td><a class="name" href="../holdings/1.html">Aravalli Flexi Cap Fund - Direct Plan - Growth</a><span class="sub">Indian Equity</span></td>
+            <td>Aditi Varma</td><td>CAMS</td><td>Self</td><td class="num">₹1,61,90,255</td></tr>
+        
+          <tr><td><input type="checkbox" class="hid" name="hid" value="14" aria-label="Tick Narmada Corporate Bond Fund - Direct Plan - Growth"></td>
+            <td><a class="name" href="../holdings/14.html">Narmada Corporate Bond Fund - Direct Plan - Growth</a><span class="sub">Debt</span></td>
+            <td>Varma Family Trust</td><td>CAMS</td><td>Arcadia Wealth</td><td class="num">₹1,22,75,440</td></tr>
+        
+          <tr><td><input type="checkbox" class="hid" name="hid" value="20" aria-label="Tick Ganga Liquid Fund - Direct Plan - Growth"></td>
+            <td><a class="name" href="../holdings/20.html">Ganga Liquid Fund - Direct Plan - Growth</a><span class="sub">Cash</span></td>
+            <td>Varma Ventures LLP</td><td>CAMS</td><td>—</td><td class="num">₹86,05,749</td></tr>
+        
+          <tr><td><input type="checkbox" class="hid" name="hid" value="7" aria-label="Tick Vindhya Value Fund - Direct Plan - Growth"></td>
+            <td><a class="name" href="../holdings/7.html">Vindhya Value Fund - Direct Plan - Growth</a><span class="sub">Indian Equity</span></td>
+            <td>Varma Family Trust</td><td>CAMS</td><td>Arcadia Wealth</td><td class="num">₹75,45,666</td></tr>
+        
+          <tr><td><input type="checkbox" class="hid" name="hid" value="3" aria-label="Tick Konark Mid Cap Fund - Direct Plan - Growth"></td>
+            <td><a class="name" href="../holdings/3.html">Konark Mid Cap Fund - Direct Plan - Growth</a><span class="sub">Indian Equity</span></td>
+            <td>Varma HUF</td><td>CAMS</td><td>Arcadia Wealth</td><td class="num">₹71,43,307</td></tr>
+        
+          <tr><td><input type="checkbox" class="hid" name="hid" value="9" aria-label="Tick Tapti Focused Equity Fund - Direct Plan - Growth" checked></td>
+            <td><a class="name" href="../holdings/9.html">Tapti Focused Equity Fund - Direct Plan - Growth</a><span class="sub">Indian Equity</span></td>
+            <td>Varma Ventures LLP</td><td>CAMS</td><td>Self</td><td class="num">₹59,74,606</td></tr>
+        
+          <tr><td><input type="checkbox" class="hid" name="hid" value="22" aria-label="Tick Pacific US Equity Fund of Fund - Direct Plan - Growth" checked></td>
+            <td><a class="name" href="../holdings/22.html">Pacific US Equity Fund of Fund - Direct Plan - Growth</a><span class="sub">Global Equity</span></td>
+            <td>Aditi Varma</td><td>CAMS</td><td>Self</td><td class="num">₹53,42,964</td></tr>
+        
+          <tr><td><input type="checkbox" class="hid" name="hid" value="4" aria-label="Tick Nilgiri Small Cap Fund - Direct Plan - Growth" checked></td>
+            <td><a class="name" href="../holdings/4.html">Nilgiri Small Cap Fund - Direct Plan - Growth</a><span class="sub">Indian Equity</span></td>
+            <td>Aditi Varma</td><td>CAMS</td><td>Self</td><td class="num">₹33,03,580</td></tr>
+        
+          <tr><td><input type="checkbox" class="hid" name="hid" value="6" aria-label="Tick Ganga ELSS Tax Saver Fund - Direct Plan - Growth" checked></td>
+            <td><a class="name" href="../holdings/6.html">Ganga ELSS Tax Saver Fund - Direct Plan - Growth</a><span class="sub">Indian Equity</span></td>
+            <td>Rohan Varma</td><td>CAMS</td><td>Self</td><td class="num">₹11,35,342</td></tr>
+        
+          <tr><td><input type="checkbox" class="hid" name="hid" value="25" aria-label="Tick Himalaya Credit Opportunities Fund · Category II AIF"></td>
+            <td><a class="name" href="../holdings/25.html">Himalaya Credit Opportunities Fund · Category II AIF</a><span class="sub">Alternate</span></td>
+            <td>Varma Family Trust</td><td>Himalaya Capital</td><td>Arcadia Wealth</td><td class="num">₹69,51,861</td></tr>
+        
+          <tr><td><input type="checkbox" class="hid" name="hid" value="26" aria-label="Tick Indus Long-Short Fund · Category III AIF"></td>
+            <td><a class="name" href="../holdings/26.html">Indus Long-Short Fund · Category III AIF</a><span class="sub">Alternate</span></td>
+            <td>Aditi Varma</td><td>Indus Alternatives</td><td>Arcadia Wealth</td><td class="num">₹1,20,73,192</td></tr>
+        
+          <tr><td><input type="checkbox" class="hid" name="hid" value="5" aria-label="Tick Kaveri Nifty 50 Index Fund - Direct Plan - Growth" checked></td>
+            <td><a class="name" href="../holdings/5.html">Kaveri Nifty 50 Index Fund - Direct Plan - Growth</a><span class="sub">Indian Equity</span></td>
+            <td>Varma Family Trust</td><td>KFintech</td><td>Self</td><td class="num">₹2,02,94,495</td></tr>
+        
+          <tr><td><input type="checkbox" class="hid" name="hid" value="2" aria-label="Tick Sahyadri Large Cap Fund - Direct Plan - Growth"></td>
+            <td><a class="name" href="../holdings/2.html">Sahyadri Large Cap Fund - Direct Plan - Growth</a><span class="sub">Indian Equity</span></td>
+            <td>Rohan Varma</td><td>KFintech</td><td>Arcadia Wealth</td><td class="num">₹1,07,49,742</td></tr>
+        
+          <tr><td><input type="checkbox" class="hid" name="hid" value="15" aria-label="Tick Chambal Gilt Fund - Direct Plan - Growth"></td>
+            <td><a class="name" href="../holdings/15.html">Chambal Gilt Fund - Direct Plan - Growth</a><span class="sub">Debt</span></td>
+            <td>Varma HUF</td><td>KFintech</td><td>—</td><td class="num">₹46,63,231</td></tr>
+        
+          <tr><td><input type="checkbox" class="hid" name="hid" value="8" aria-label="Tick Godavari Multi Cap Fund - Direct Plan - Growth"></td>
+            <td><a class="name" href="../holdings/8.html">Godavari Multi Cap Fund - Direct Plan - Growth</a><span class="sub">Indian Equity</span></td>
+            <td>Varma HUF</td><td>KFintech</td><td>Arcadia Wealth</td><td class="num">₹36,39,794</td></tr>
+        
+          <tr><td><input type="checkbox" class="hid" name="hid" value="23" aria-label="Tick Silk Route Emerging Markets Fund of Fund - Direct Growth"></td>
+            <td><a class="name" href="../holdings/23.html">Silk Route Emerging Markets Fund of Fund - Direct Growth</a><span class="sub">Global Equity</span></td>
+            <td>Varma HUF</td><td>KFintech</td><td>Arcadia Wealth</td><td class="num">₹22,99,973</td></tr>
+        
+          <tr><td><input type="checkbox" class="hid" name="hid" value="10" aria-label="Tick Kaveri Nifty Next 50 Index Fund - Direct Plan - Growth" checked></td>
+            <td><a class="name" href="../holdings/10.html">Kaveri Nifty Next 50 Index Fund - Direct Plan - Growth</a><span class="sub">Indian Equity</span></td>
+            <td>Kiara Varma</td><td>KFintech</td><td>Self</td><td class="num">₹11,63,921</td></tr>
+        
+          <tr><td><input type="checkbox" class="hid" name="hid" value="16" aria-label="Tick Fixed Deposit 7.25% 3Y · Malabar Co-operative Bank"></td>
+            <td><a class="name" href="../holdings/16.html">Fixed Deposit 7.25% 3Y · Malabar Co-operative Bank</a><span class="sub">Debt</span></td>
+            <td>Rohan Varma</td><td>Malabar Co-operative Bank</td><td>—</td><td class="num">₹58,61,993</td></tr>
+        
+          <tr><td><input type="checkbox" class="hid" name="hid" value="30" aria-label="Tick NPS Tier I · Scheme E (equity) · Demo Pension Fund"></td>
+            <td><a class="name" href="../holdings/30.html">NPS Tier I · Scheme E (equity) · Demo Pension Fund</a><span class="sub">Indian Equity</span></td>
+            <td>Aditi Varma</td><td>NPS (CRA)</td><td>—</td><td class="num">₹10,01,167</td></tr>
+        
+          <tr><td><input type="checkbox" class="hid" name="hid" value="31" aria-label="Tick NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund"></td>
+            <td><a class="name" href="../holdings/31.html">NPS Tier I · Scheme C (corporate bonds) · Demo Pension Fund</a><span class="sub">Debt</span></td>
+            <td>Aditi Varma</td><td>NPS (CRA)</td><td>—</td><td class="num">₹3,71,650</td></tr>
+        
+          <tr><td><input type="checkbox" class="hid" name="hid" value="24" aria-label="Tick Atlas World Equity ETF (US listed)"></td>
+            <td><a class="name" href="../holdings/24.html">Atlas World Equity ETF (US listed)</a><span class="sub">Global Equity</span></td>
+            <td>Rohan Varma</td><td>Overseas broker</td><td>—</td><td class="num">₹38,34,947</td></tr>
+        
+          <tr><td><input type="checkbox" class="hid" name="hid" value="21" aria-label="Tick Savings account · Sahyadri Bank"></td>
+            <td><a class="name" href="../holdings/21.html">Savings account · Sahyadri Bank</a><span class="sub">Cash</span></td>
+            <td>Aditi Varma</td><td>Sahyadri Bank</td><td>—</td><td class="num">₹12,19,581</td></tr>
+        
+          <tr><td><input type="checkbox" class="hid" name="hid" value="17" aria-label="Tick Public Provident Fund account"></td>
+            <td><a class="name" href="../holdings/17.html">Public Provident Fund account</a><span class="sub">Debt</span></td>
+            <td>Aditi Varma</td><td>Sahyadri Bank</td><td>—</td><td class="num">₹11,51,961</td></tr>
+        
+          <tr><td><input type="checkbox" class="hid" name="hid" value="19" aria-label="Tick Sukanya Samriddhi account"></td>
+            <td><a class="name" href="../holdings/19.html">Sukanya Samriddhi account</a><span class="sub">Debt</span></td>
+            <td>Kiara Varma</td><td>Sahyadri Bank</td><td>—</td><td class="num">₹7,31,939</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </form>
+</div>
+
+    </main>
+  </div>
+</div>
+
+
+<script src="../static/chart.umd.min.js"></script>
+<script src="../static/demo.js"></script>
+<script src="../static/app.js"></script>
+<script src="../static/driver.js"></script>
+<script src="../static/tour.js"></script>
+</body>
+</html>

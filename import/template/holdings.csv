@@ -1,0 +1,5 @@
+entity,asset_class,name,feed,code,isin,units,invested,invested_date,current_value,custodian,advisor,market_cap,style,management,benchmark,fund_manager,maturity_date,coupon_rate,commitment,notes,pledged
+Self,Indian Equity,Parag Parikh Flexi Cap Fund - Direct Plan - Growth,AMFI,122639,,1520.33,100000,2023-06-15,,Zerodha Coin,,FlexiCap,Blend,Active,NIFTY500,Rajeev Thakkar,,,,
+HUF,Gold-Silver,Nippon India ETF Gold BeES,NSE,GOLDBEES,,2000,110000,2024-02-01,,ICICI Direct,,,,Passive,GOLD,,,,,
+Self,Debt,SBI FD 7.1% 3Y,MANUAL,,,,500000,2024-04-10,,SBI,,,,,,,2027-04-10,7.1,,auto-accrued
+Self,Alternate,XYZ Category II AIF,MANUAL,,,,2500000,2023-01-20,3100000,Avendus,Avendus,,,Active,,,,,5000000,commitment 50L
