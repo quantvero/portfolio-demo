@@ -4,6 +4,17 @@ Every update to Quantvero Portfolio, newest first. The live demo always runs the
 
 Versions follow MAJOR.MINOR.PATCH: a new feature raises MINOR, fixes and improvements raise PATCH.
 
+## [1.11.0] - 2026-12-12
+
+### Added
+
+- Settings, Data feeds: each feed now shows its status (Working, Failed and retrying, Alert, Missed fetch, Working on the fallback, Data missing) with the error printed under it; a new 'When a feed fails' section sets per feed the fallback source (tried in the same run), the retry interval and number of retries (a 15-minute server check retries failed feeds and catches up missed scheduled fetches) and how many failed tries in a row raise an alert; alerts show on the page, the Health page and the price strip of every page (and Telegram when set up) with an alert log; Settings opens with a contents list and every section links back to it
+
+### Changed
+
+- Improvements to command line tools, data feeds, data hygiene, price and NAV updates, screens and layout and storage.
+- Internal improvements.
+
 ## [1.10.1] - 2026-12-12
 
 ### Changed
