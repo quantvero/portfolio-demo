@@ -4,6 +4,14 @@ Every update to Quantvero Portfolio, newest first. The live demo always runs the
 
 Versions follow MAJOR.MINOR.PATCH: a new feature raises MINOR, fixes and improvements raise PATCH.
 
+## [1.11.2] - 2026-12-12
+
+### Changed
+
+- Settings: the contents now sit in a rail on the right that stays in view while you scroll, with the section on screen marked and a short summary (feeds needing attention, open alerts, next fetch); on a short window it folds to the five sections. Every change on Settings now saves on its own: data feeds (source, days, fallback, retry, alert after), fund-portfolio schedule, entities, benchmarks, limits and tax, and AI advanced. There are no Save buttons; each section says Saving / Saved at HH:MM, a wrong value is named under its box and the rest still saves, and the feed rows update at once (schedule wording, next fetch, status).
+- Improvements to data feeds and screens and layout.
+- Internal improvements.
+
 ## [1.11.1] - 2026-12-12
 
 ### Changed

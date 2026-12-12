@@ -357,5 +357,16 @@
         "Data feeds: the fund-by-fund NAV fetch (mfapi.in) asks a fund that failed once more in the same run, and a fallback that got only part of the data says so instead of 'both sources failed'"
       ]
     }
+  },
+  {
+    "version": "1.11.2",
+    "date": "2026-12-12",
+    "sections": {
+      "changed": [
+        "Settings: the contents now sit in a rail on the right that stays in view while you scroll, with the section on screen marked and a short summary (feeds needing attention, open alerts, next fetch); on a short window it folds to the five sections. Every change on Settings now saves on its own: data feeds (source, days, fallback, retry, alert after), fund-portfolio schedule, entities, benchmarks, limits and tax, and AI advanced. There are no Save buttons; each section says Saving / Saved at HH:MM, a wrong value is named under its box and the rest still saves, and the feed rows update at once (schedule wording, next fetch, status).",
+        "Improvements to data feeds and screens and layout.",
+        "Internal improvements."
+      ]
+    }
   }
 ]
