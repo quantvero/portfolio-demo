@@ -4,6 +4,16 @@ Every update to Quantvero Portfolio, newest first. The live demo always runs the
 
 Versions follow MAJOR.MINOR.PATCH: a new feature raises MINOR, fixes and improvements raise PATCH.
 
+## [1.11.1] - 2026-12-12
+
+### Changed
+
+- Improvements to price and NAV updates.
+
+### Fixed
+
+- Data feeds: the fund-by-fund NAV fetch (mfapi.in) asks a fund that failed once more in the same run, and a fallback that got only part of the data says so instead of 'both sources failed'
+
 ## [1.11.0] - 2026-12-12
 
 ### Added
