@@ -320,5 +320,17 @@
         "Improvements to command line tools, data feeds, data hygiene, price and NAV updates and screens and layout."
       ]
     }
+  },
+  {
+    "version": "1.10.1",
+    "date": "2026-12-12",
+    "sections": {
+      "changed": [
+        "Improvements to data feeds."
+      ],
+      "fixed": [
+        "Data feeds: the NAV Test reports the date most schemes in AMFI's file are at (overnight and liquid funds publish weekend NAVs dated ahead), with how many held funds are at it; test times show to a hundredth of a second."
+      ]
+    }
   }
 ]

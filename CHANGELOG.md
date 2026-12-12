@@ -4,6 +4,16 @@ Every update to Quantvero Portfolio, newest first. The live demo always runs the
 
 Versions follow MAJOR.MINOR.PATCH: a new feature raises MINOR, fixes and improvements raise PATCH.
 
+## [1.10.1] - 2026-12-12
+
+### Changed
+
+- Improvements to data feeds.
+
+### Fixed
+
+- Data feeds: the NAV Test reports the date most schemes in AMFI's file are at (overnight and liquid funds publish weekend NAVs dated ahead), with how many held funds are at it; test times show to a hundredth of a second.
+
 ## [1.10.0] - 2026-12-12
 
 ### Added
