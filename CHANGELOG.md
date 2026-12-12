@@ -4,6 +4,16 @@ Every update to Quantvero Portfolio, newest first. The live demo always runs the
 
 Versions follow MAJOR.MINOR.PATCH: a new feature raises MINOR, fixes and improvements raise PATCH.
 
+## [1.10.0] - 2026-12-12
+
+### Added
+
+- Settings, Data feeds: every data feed (mutual fund NAVs, stock and ETF closes, benchmarks, US shares and USD/INR, ISIN registry, market-cap lists, fund portfolios) gets its own source and schedule (every day, Monday to Friday, every N days, set days of the month, once a week, or only by hand; morning, evening or both), its last fetch and data date, a Test button that asks the source without storing anything, and Fetch now. Tooltips explain each choice; the price strip and the health check follow the schedule set.
+
+### Changed
+
+- Improvements to command line tools, data feeds, data hygiene, price and NAV updates and screens and layout.
+
 ## [1.9.0] - 2026-12-11
 
 ### Added

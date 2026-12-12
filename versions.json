@@ -308,5 +308,17 @@
         "Improvements to benchmark comparisons, command line tools, look-through, reports, screens and layout, storage, the public demo, versus benchmark and what-if scenario."
       ]
     }
+  },
+  {
+    "version": "1.10.0",
+    "date": "2026-12-12",
+    "sections": {
+      "added": [
+        "Settings, Data feeds: every data feed (mutual fund NAVs, stock and ETF closes, benchmarks, US shares and USD/INR, ISIN registry, market-cap lists, fund portfolios) gets its own source and schedule (every day, Monday to Friday, every N days, set days of the month, once a week, or only by hand; morning, evening or both), its last fetch and data date, a Test button that asks the source without storing anything, and Fetch now. Tooltips explain each choice; the price strip and the health check follow the schedule set."
+      ],
+      "changed": [
+        "Improvements to command line tools, data feeds, data hygiene, price and NAV updates and screens and layout."
+      ]
+    }
   }
 ]

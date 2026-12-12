@@ -1,6 +1,6 @@
 # Quantvero Portfolio: public demo
 
-Current version: **1.9.0** · [Changelog](CHANGELOG.md) · [Releases](../../releases)
+Current version: **1.10.0** · [Changelog](CHANGELOG.md) · [Releases](../../releases)
 
 Live at **https://quantvero.github.io/portfolio-demo/**
 
