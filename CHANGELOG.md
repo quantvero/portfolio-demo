@@ -4,6 +4,17 @@ Every update to Quantvero Portfolio, newest first. The live demo always runs the
 
 Versions follow MAJOR.MINOR.PATCH: a new feature raises MINOR, fixes and improvements raise PATCH.
 
+## [1.12.1] - 2026-12-14
+
+### Changed
+
+- Improvements to benchmark comparisons, classification and benchmarks, data feeds, data hygiene, holdings and valuation, price and NAV updates, returns and XIRR, screens and layout and storage.
+- Internal improvements.
+
+### Fixed
+
+- Holding charts: a holding valued by hand (PPF, bonds, insurance plans, statement-valued funds) now draws its own line from its purchase prices and the values entered for it, and the chart says so; a holding with no price at all shows a note that only the benchmark is drawn, instead of an empty legend entry
+
 ## [1.12.0] - 2026-12-14
 
 ### Added

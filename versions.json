@@ -385,5 +385,18 @@
         "A fund statement without a period line now dates its value by the statement's own date. A fund whose transactions came from a statement can confirm, in one click, that its value is that statement's, so the benchmark report no longer says Date unknown"
       ]
     }
+  },
+  {
+    "version": "1.12.1",
+    "date": "2026-12-14",
+    "sections": {
+      "changed": [
+        "Improvements to benchmark comparisons, classification and benchmarks, data feeds, data hygiene, holdings and valuation, price and NAV updates, returns and XIRR, screens and layout and storage.",
+        "Internal improvements."
+      ],
+      "fixed": [
+        "Holding charts: a holding valued by hand (PPF, bonds, insurance plans, statement-valued funds) now draws its own line from its purchase prices and the values entered for it, and the chart says so; a holding with no price at all shows a note that only the benchmark is drawn, instead of an empty legend entry"
+      ]
+    }
   }
 ]
