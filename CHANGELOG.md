@@ -4,6 +4,22 @@ Every update to Quantvero Portfolio, newest first. The live demo always runs the
 
 Versions follow MAJOR.MINOR.PATCH: a new feature raises MINOR, fixes and improvements raise PATCH.
 
+## [1.12.0] - 2026-12-14
+
+### Added
+
+- Advisor page: the advisor's XIRR next to the same money in each holding's own benchmark
+- Versus benchmark: a Held for filter (6, 12, 24, 36 or 60+ months). The verdict tiles and the underperforming count then cover only the holdings held that long, so the funds that are not working stand out
+
+### Changed
+
+- Improvements to benchmark comparisons, command line tools, holdings and valuation, reading AIF and PMS statements, screens and layout, spreadsheet import, storage and versus benchmark.
+- Internal improvements.
+
+### Fixed
+
+- A fund statement without a period line now dates its value by the statement's own date. A fund whose transactions came from a statement can confirm, in one click, that its value is that statement's, so the benchmark report no longer says Date unknown
+
 ## [1.11.2] - 2026-12-12
 
 ### Changed
