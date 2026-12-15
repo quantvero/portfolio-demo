@@ -4,6 +4,22 @@ Every update to Quantvero Portfolio, newest first. The live demo always runs the
 
 Versions follow MAJOR.MINOR.PATCH: a new feature raises MINOR, fixes and improvements raise PATCH.
 
+## [1.13.0] - 2026-12-15
+
+### Added
+
+- Allocation page: every section folds away (only the allocation itself starts open), a zero rebalance shows a dash, and you can add your own asset class (for example Crypto) with a value and who holds it, give it a target, update its value in place or remove it when unused; crypto is taxed as a virtual digital asset (30%)
+
+### Changed
+
+- Versus benchmark and each holding's Against panel compare gains, not end values: the holding's gain beside what the same purchases and sales would have gained in its benchmark, and the difference in rupees
+- Improvements to allocation and your own asset classes, benchmark comparisons, holdings and valuation, screens and layout, spreadsheet import, tax and capital gains and versus benchmark.
+
+### Fixed
+
+- Alternate investments: the growth chart now draws the fund's own line (value plus payouts) from the first call to today, the XIRR tile and the benchmark panel both measure to the latest statement date so they agree, and the panel's figures no longer run together
+- A holding whose purchases look entered in US dollars while its value is in rupees (value 25 times cost or more) now shows Check purchases instead of a huge XIRR, with a one-click convert at each purchase day's USD/INR close
+
 ## [1.12.1] - 2026-12-14
 
 ### Changed
