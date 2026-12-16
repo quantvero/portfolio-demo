@@ -4,6 +4,23 @@ Every update to Quantvero Portfolio, newest first. The live demo always runs the
 
 Versions follow MAJOR.MINOR.PATCH: a new feature raises MINOR, fixes and improvements raise PATCH.
 
+## [1.14.0] - 2026-12-16
+
+### Added
+
+- NPS: every scheme page shows the whole NPS account (value, money put in, XIRR on contributions only, each switch between schemes); a scheme that held nothing for years starts its chart where its current units began and says why
+- Sovereign Gold Bonds: interest every six months is recorded from RBI's terms; the holding page shows the rate, next payout, payouts so far and the maturity date; Payouts lists every bond by maturity; Due dates include SGB interest
+
+### Changed
+
+- Versus benchmark: the table header stays on screen while you scroll, XIRR and gain each read as this holding / benchmark / difference, and the columns have set widths
+- Improvements to benchmark comparisons, command line tools, data hygiene, holdings and valuation, reports, screens and layout and versus benchmark.
+- Internal improvements.
+
+### Fixed
+
+- A holding sold out and bought again after a long break measures its yearly growth (CAGR) from the units held now
+
 ## [1.13.2] - 2026-12-16
 
 ### Changed
