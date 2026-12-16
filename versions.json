@@ -425,5 +425,15 @@
         "Internal improvements."
       ]
     }
+  },
+  {
+    "version": "1.13.2",
+    "date": "2026-12-16",
+    "sections": {
+      "changed": [
+        "Improvements to screens and layout.",
+        "Internal improvements."
+      ]
+    }
   }
 ]
