@@ -415,5 +415,15 @@
         "A holding whose purchases look entered in US dollars while its value is in rupees (value 25 times cost or more) now shows Check purchases instead of a huge XIRR, with a one-click convert at each purchase day's USD/INR close"
       ]
     }
+  },
+  {
+    "version": "1.13.1",
+    "date": "2026-12-16",
+    "sections": {
+      "changed": [
+        "Improvements to screens and layout.",
+        "Internal improvements."
+      ]
+    }
   }
 ]
