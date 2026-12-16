@@ -4,6 +4,16 @@ Every update to Quantvero Portfolio, newest first. The live demo always runs the
 
 Versions follow MAJOR.MINOR.PATCH: a new feature raises MINOR, fixes and improvements raise PATCH.
 
+## [1.15.0] - 2026-12-16
+
+### Added
+
+- Allocation & IPS: an expected return a year (after tax) for each asset class, saved as you type; each class's value in 10 and 20 years; and the whole portfolio projected for 20 years, as held and at the target mix, under the chart
+
+### Changed
+
+- Improvements to allocation and your own asset classes, screens and layout and the public demo.
+
 ## [1.14.0] - 2026-12-16
 
 ### Added

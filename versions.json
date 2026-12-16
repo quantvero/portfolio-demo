@@ -453,5 +453,17 @@
         "A holding sold out and bought again after a long break measures its yearly growth (CAGR) from the units held now"
       ]
     }
+  },
+  {
+    "version": "1.15.0",
+    "date": "2026-12-16",
+    "sections": {
+      "added": [
+        "Allocation & IPS: an expected return a year (after tax) for each asset class, saved as you type; each class's value in 10 and 20 years; and the whole portfolio projected for 20 years, as held and at the target mix, under the chart"
+      ],
+      "changed": [
+        "Improvements to allocation and your own asset classes, screens and layout and the public demo."
+      ]
+    }
   }
 ]
