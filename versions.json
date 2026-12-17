@@ -541,5 +541,14 @@
         "Improvements to data feeds, look-through, screens and layout and storage."
       ]
     }
+  },
+  {
+    "version": "1.18.1",
+    "date": "2026-12-17",
+    "sections": {
+      "changed": [
+        "Improvements to look-through."
+      ]
+    }
   }
 ]
