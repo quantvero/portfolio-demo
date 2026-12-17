@@ -529,5 +529,17 @@
         "Fund portfolios (look-through) have a backup way to find a fund: a new fund the ISIN map does not list yet, or any fund while that map is down, is found in Kuvera's own fund list and confirmed by its ISIN. The Data feeds page names the backups."
       ]
     }
+  },
+  {
+    "version": "1.18.0",
+    "date": "2026-12-17",
+    "sections": {
+      "added": [
+        "Fund portfolios (look-through): a second, official source - each fund house's own monthly portfolio file (13 fund houses read). Settings > Data feeds picks Kuvera or the fund houses' files; the other is the fallback. A fund one source has only an older month for takes the other's newer month, and the run names it."
+      ],
+      "changed": [
+        "Improvements to data feeds, look-through, screens and layout and storage."
+      ]
+    }
   }
 ]

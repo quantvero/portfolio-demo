@@ -4,6 +4,16 @@ Every update to Quantvero Portfolio, newest first. The live demo always runs the
 
 Versions follow MAJOR.MINOR.PATCH: a new feature raises MINOR, fixes and improvements raise PATCH.
 
+## [1.18.0] - 2026-12-17
+
+### Added
+
+- Fund portfolios (look-through): a second, official source - each fund house's own monthly portfolio file (13 fund houses read). Settings > Data feeds picks Kuvera or the fund houses' files; the other is the fallback. A fund one source has only an older month for takes the other's newer month, and the run names it.
+
+### Changed
+
+- Improvements to data feeds, look-through, screens and layout and storage.
+
 ## [1.17.3] - 2026-12-17
 
 ### Changed
