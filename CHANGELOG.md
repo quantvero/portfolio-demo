@@ -4,6 +4,20 @@ Every update to Quantvero Portfolio, newest first. The live demo always runs the
 
 Versions follow MAJOR.MINOR.PATCH: a new feature raises MINOR, fixes and improvements raise PATCH.
 
+## [1.17.0] - 2026-12-17
+
+### Added
+
+- Advisor page: filters by portfolio, asset class (with 'Without alternates') and benchmark; every figure on the page follows them. The advisor is compared with the same money in Nifty 500 (or each holding's own benchmark): their XIRR, the benchmark's, the difference with Outperforming / Underperforming, and the gain against the same money, for the advisor, each portfolio and each holding. The All advisors list shows each advisor against Nifty 500.
+
+### Changed
+
+- Improvements to screens and layout.
+
+### Fixed
+
+- Advisor page: the 'Owner / tag' filter on the holdings (which mixed asset classes and custodians) is gone, and the four figure tiles now line up in one row.
+
 ## [1.16.0] - 2026-12-17
 
 ### Added

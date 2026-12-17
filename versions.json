@@ -480,5 +480,20 @@
         "RBI Floating Rate Savings Bonds count their interest in the gain and XIRR, and are no longer flagged 'valued at cost' or 'value 4+ months old' on the Review page: they are worth their face value"
       ]
     }
+  },
+  {
+    "version": "1.17.0",
+    "date": "2026-12-17",
+    "sections": {
+      "added": [
+        "Advisor page: filters by portfolio, asset class (with 'Without alternates') and benchmark; every figure on the page follows them. The advisor is compared with the same money in Nifty 500 (or each holding's own benchmark): their XIRR, the benchmark's, the difference with Outperforming / Underperforming, and the gain against the same money, for the advisor, each portfolio and each holding. The All advisors list shows each advisor against Nifty 500."
+      ],
+      "changed": [
+        "Improvements to screens and layout."
+      ],
+      "fixed": [
+        "Advisor page: the 'Owner / tag' filter on the holdings (which mixed asset classes and custodians) is gone, and the four figure tiles now line up in one row."
+      ]
+    }
   }
 ]
