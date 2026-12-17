@@ -4,6 +4,20 @@ Every update to Quantvero Portfolio, newest first. The live demo always runs the
 
 Versions follow MAJOR.MINOR.PATCH: a new feature raises MINOR, fixes and improvements raise PATCH.
 
+## [1.16.0] - 2026-12-17
+
+### Added
+
+- RBI Floating Rate Savings Bonds: every purchase's interest on 1 Jan and 1 Jul is recorded as income with the bank's 10% TDS (RBI's rate for each half-year, the first part-period on 30/360, rounded as the bank does, so the net is the bank's credit); the holding shows the next payout, interest so far and each purchase's maturity, with an 'Each purchase' tab, a Payouts tab (gross / TDS / net), a section on the Payouts page and Due dates; a half-year rate RBI sets later is typed in on the holding page
+
+### Changed
+
+- Improvements to benchmark comparisons, command line tools, data hygiene, screens and layout and the public demo.
+
+### Fixed
+
+- RBI Floating Rate Savings Bonds count their interest in the gain and XIRR, and are no longer flagged 'valued at cost' or 'value 4+ months old' on the Review page: they are worth their face value
+
 ## [1.15.0] - 2026-12-16
 
 ### Added
