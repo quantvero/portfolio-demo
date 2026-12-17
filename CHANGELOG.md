@@ -4,6 +4,16 @@ Every update to Quantvero Portfolio, newest first. The live demo always runs the
 
 Versions follow MAJOR.MINOR.PATCH: a new feature raises MINOR, fixes and improvements raise PATCH.
 
+## [1.17.3] - 2026-12-17
+
+### Changed
+
+- Improvements to data feeds, look-through and screens and layout.
+
+### Fixed
+
+- Fund portfolios (look-through) have a backup way to find a fund: a new fund the ISIN map does not list yet, or any fund while that map is down, is found in Kuvera's own fund list and confirmed by its ISIN. The Data feeds page names the backups.
+
 ## [1.17.2] - 2026-12-17
 
 ### Changed

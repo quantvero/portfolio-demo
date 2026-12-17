@@ -517,5 +517,17 @@
         "Improvements to data hygiene, screens and layout and storage."
       ]
     }
+  },
+  {
+    "version": "1.17.3",
+    "date": "2026-12-17",
+    "sections": {
+      "changed": [
+        "Improvements to data feeds, look-through and screens and layout."
+      ],
+      "fixed": [
+        "Fund portfolios (look-through) have a backup way to find a fund: a new fund the ISIN map does not list yet, or any fund while that map is down, is found in Kuvera's own fund list and confirmed by its ISIN. The Data feeds page names the backups."
+      ]
+    }
   }
 ]
