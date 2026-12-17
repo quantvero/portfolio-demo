@@ -507,5 +507,15 @@
         "Sovereign Gold Bond interest is recorded as the bank pays it: each payout is cut to the paisa (never rounded up), and a payout due on a Saturday or Sunday is recorded on the Monday after. Payouts already recorded were moved to these figures."
       ]
     }
+  },
+  {
+    "version": "1.17.2",
+    "date": "2026-12-17",
+    "sections": {
+      "changed": [
+        "Sovereign Gold Bond payouts due on an NSE holiday are now recorded on the next working day, as the bank pays them; the NSE holiday list is in the app (2015-2026), and the Health page says when next year's list is still missing.",
+        "Improvements to data hygiene, screens and layout and storage."
+      ]
+    }
   }
 ]

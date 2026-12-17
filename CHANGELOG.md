@@ -4,6 +4,13 @@ Every update to Quantvero Portfolio, newest first. The live demo always runs the
 
 Versions follow MAJOR.MINOR.PATCH: a new feature raises MINOR, fixes and improvements raise PATCH.
 
+## [1.17.2] - 2026-12-17
+
+### Changed
+
+- Sovereign Gold Bond payouts due on an NSE holiday are now recorded on the next working day, as the bank pays them; the NSE holiday list is in the app (2015-2026), and the Health page says when next year's list is still missing.
+- Improvements to data hygiene, screens and layout and storage.
+
 ## [1.17.1] - 2026-12-17
 
 ### Changed
