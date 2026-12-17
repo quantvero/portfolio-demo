@@ -495,5 +495,17 @@
         "Advisor page: the 'Owner / tag' filter on the holdings (which mixed asset classes and custodians) is gone, and the four figure tiles now line up in one row."
       ]
     }
+  },
+  {
+    "version": "1.17.1",
+    "date": "2026-12-17",
+    "sections": {
+      "changed": [
+        "Improvements to data hygiene, screens and layout and storage."
+      ],
+      "fixed": [
+        "Sovereign Gold Bond interest is recorded as the bank pays it: each payout is cut to the paisa (never rounded up), and a payout due on a Saturday or Sunday is recorded on the Monday after. Payouts already recorded were moved to these figures."
+      ]
+    }
   }
 ]

@@ -4,6 +4,16 @@ Every update to Quantvero Portfolio, newest first. The live demo always runs the
 
 Versions follow MAJOR.MINOR.PATCH: a new feature raises MINOR, fixes and improvements raise PATCH.
 
+## [1.17.1] - 2026-12-17
+
+### Changed
+
+- Improvements to data hygiene, screens and layout and storage.
+
+### Fixed
+
+- Sovereign Gold Bond interest is recorded as the bank pays it: each payout is cut to the paisa (never rounded up), and a payout due on a Saturday or Sunday is recorded on the Monday after. Payouts already recorded were moved to these figures.
+
 ## [1.17.0] - 2026-12-17
 
 ### Added
