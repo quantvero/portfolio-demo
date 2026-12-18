@@ -4,6 +4,16 @@ Every update to Quantvero Portfolio, newest first. The live demo always runs the
 
 Versions follow MAJOR.MINOR.PATCH: a new feature raises MINOR, fixes and improvements raise PATCH.
 
+## [1.18.2] - 2026-12-18
+
+### Changed
+
+- Improvements to screens and layout and storage.
+
+### Fixed
+
+- RBI Floating Rate Savings Bond: TDS by payout date (7.5% from 14 May 2020 to 31 Mar 2021, else 10%); a TDS edited on a payout is kept. New setting on the bond page: whether the first payout counts the purchase day. At maturity the last interest and the principal are booked automatically (the working day before when maturity is a holiday), and the bond's value drops by the principal.
+
 ## [1.18.1] - 2026-12-17
 
 ### Changed
