@@ -1,0 +1,583 @@
+
+<!doctype html>
+<html data-demo-static="1" data-demo-root=".." lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  
+  <title>Kaveri Nifty 50 Index Fund - Direct Plan - Growth · Quantvero Portfolio</title>
+  <link rel="stylesheet" href="../static/app.css">
+  <link rel="stylesheet" href="../static/v2.css">
+  
+  <link rel="stylesheet" href="../static/v3_exec.css">
+  <link rel="stylesheet" href="../static/driver.css">
+  <link rel="stylesheet" href="../static/demo.css">
+  <link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
+</head>
+
+
+
+
+
+<body class="v2 v3 v3-light">
+<div class="v2-shell">
+  
+  <aside class="v2-side">
+    <a class="v2-brand" href="../v3/index.html" data-tour="brand"><span class="mark">Q</span>Quantvero Portfolio</a>
+    
+    <a class="v2-menu-btn no-print" href="#site-menu" role="button" aria-controls="site-menu" aria-expanded="false" data-site-menu-toggle>
+      <svg class="ico-open" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M3 5.5h14M3 10h14M3 14.5h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+      <svg class="ico-close" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+      <span>Menu</span><span class="count" aria-label="3 need review">3</span>
+    </a>
+    <div class="v2-side-menu" id="site-menu" data-site-menu>
+    <nav class="v2-nav" aria-label="Primary">
+      <div class="v2-nav-label">Core desk</div>
+      <a href="../v3/index.html" data-tour="nav-overview" class=""><span class="ico">◔</span>Overview &amp; alpha</a>
+      <a href="../v2/portfolio.html" data-tour="nav-holdings" class="on"><span class="ico">▦</span>Holdings explorer</a>
+
+      <div class="v2-nav-label">Intelligence</div>
+      <a href="../v2/exposure__view-stock.html" class=""><span class="ico">⌬</span>Risk &amp; look-through</a>
+      <div class="v2-subnav">
+        <a href="../v2/exposure__view-stock.html" class="">By stock &amp; sector</a>
+        <a href="../lookthrough.html" class="">Overlap &amp; managers</a>
+        <a href="../allocation.html" class="">Allocation &amp; IPS</a>
+        <a href="../v2/advisors.html" class="">Advisor scorecard</a>
+      </div>
+      
+      <a href="../versus-benchmark.html" data-tour="nav-versus" class=""><span class="ico">↗</span>Versus benchmark</a>
+      
+      <a href="../review-list.html" data-tour="nav-review-list" class="">
+        <span class="ico">⚑</span>Review list
+        <span class="count" title="2 holding(s) to discuss">2</span>
+      </a>
+      
+      <a href="../what-if.html" data-tour="nav-what-if" class=""><span class="ico">⇄</span>What-if scenario</a>
+
+      <a href="../v2/reports.html" data-tour="nav-reports" class=""><span class="ico">▤</span>Tax &amp; reports</a>
+      <div class="v2-subnav">
+        <a href="../tax.html" class="">Tax harvesting</a>
+        <a href="../v2/reports/cg_summary.html">Capital gains</a>
+        <a href="../v2/reports/xirr.html">XIRR &amp; cashflows</a>
+        <a href="../v2/reports/income.html">Income &amp; dividends</a>
+        <a href="../v2/payouts.html" class="">Payouts</a>
+        <a href="../history.html" class="">Net worth history</a>
+        <a href="../redemptions.html" class="">Redemptions</a>
+        <a href="../v2/alternates.html" class="">Alternates &amp; statements</a>
+      </div>
+
+      <div class="v2-nav-label">Back office</div>
+      <a href="../review.html" data-tour="nav-hygiene" class="">
+        <span class="ico">✓</span>Data hygiene
+        <span class="count" title="3 item(s) need your input">3</span>
+      </a>
+      <div class="v2-subnav">
+        <a href="../transactions.html" class="">Transactions</a>
+        <a href="../import.html" class="">Import &amp; reconcile</a>
+        
+        
+        <a href="../due-dates.html" class="">Due dates</a>
+        
+        <a href="../settings.html" data-tour="nav-settings" class="">Settings &amp; health</a>
+      </div>
+    </nav>
+    
+    
+    <div class="v2-ticker" data-ticker>
+      
+      <div class="tick" data-tick title="BSE Sensex: 18 Dec 2026">
+        <div><div class="name">BSE Sensex</div><span class="asof">18 Dec 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty 50 TRI: 18 Dec 2026">
+        <div><div class="name">Nifty 50 TRI</div><span class="asof">18 Dec 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty 500 TRI: 18 Dec 2026">
+        <div><div class="name">Nifty 500 TRI</div><span class="asof">18 Dec 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty Midcap 150 TRI: 18 Dec 2026">
+        <div><div class="name">Nifty Midcap 150 TRI</div><span class="asof">18 Dec 2026</span></div>
+        <span class="pill neg">▼ 0.84%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty Smallcap 250 TRI: 18 Dec 2026">
+        <div><div class="name">Nifty Smallcap 250 TRI</div><span class="asof">18 Dec 2026</span></div>
+        <span class="pill neg">▼ 1.82%</span>
+      </div>
+      
+      <div class="nav"><button type="button" data-tick-step="-1" aria-label="Previous index">‹</button><button type="button" data-tick-step="1" aria-label="Next index">›</button></div>
+    </div>
+    
+    <div class="v2-side-foot">
+      <span>Demo viewer</span>
+      <div>
+        <button type="button" class="v2-side-tour" data-tour-start>Take the tour</button>
+        <a href="../account.html">Account</a>
+      </div>
+    </div>
+    <a class="v2-menu-close" href="#" data-site-menu-close>Close menu</a>
+    </div>
+  </aside>
+  <div class="v2-main">
+    <header class="v2-top">
+      <form class="search-box desk-search" method="get" action="../v2/portfolio.html" data-demo-action="/v2/portfolio" role="search" data-desk-search>
+        <label class="sr-only" for="desk-search-q">Search your book</label>
+        <input id="desk-search-q" type="search" name="q" value=""
+               placeholder="Search name, ISIN, code, entity…"
+               aria-label="Search holdings, ISINs, codes or entities"
+               aria-autocomplete="list" aria-controls="desk-search-results" aria-expanded="false"
+               autocomplete="off" spellcheck="false" data-desk-search-input>
+        <div id="desk-search-results" class="desk-search-results" role="listbox" hidden></div>
+        <kbd class="desk-search-hint" aria-hidden="true">/</kbd>
+      </form>
+      <button type="button" class="btn tour-header-btn no-print" data-tour-start title="Product walkthrough">Take the 60-second tour</button>
+      <div class="spacer"></div>
+      
+      <a class="hygiene-pill" href="../review.html" title="3 item(s) need your input">
+        <span>⚠ 3<span class="hp-words"> need review</span></span>
+        <span class="go">→</span>
+      </a>
+      
+      
+      <a class="price-strip is-late" href="../settings.html#prices" title="Every day at 07:30 and 23:15 IST. 23:15: the day&#39;s mutual fund NAVs (AMFI publishes them by about 23:00) and NSE / BSE closing prices; 07:30: catches anything published late. Weekends and holidays keep the last price.">
+        <span class="dot-inline red"></span>NAV 18 Dec 2026<span class="ps-next"> · next today 23:15</span></a>
+      
+      <form method="post" action="../self-hosted.html" data-demo-action="/v2/prefs" class="no-print">
+        <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="next" value="/holdings/5">
+        <input type="hidden" name="privacy" value="1">
+        <button class="btn" type="submit" title="Hide rupee amounts for screen sharing">Hide ₹</button>
+      </form>
+      <details class="v2-pick no-print">
+        <summary class="btn primary">+ Add</summary>
+        <div class="menu wide">
+          <a href="new.html">+ New holding</a>
+          <a href="../transactions.html#add">⇄ Record transaction / CSV</a>
+          <a href="../import.html">⇩ Import sheet</a>
+          <a href="../export.xlsx">📊 Export workbook</a>
+        </div>
+      </details>
+      <form method="post" action="../self-hosted.html" data-demo-action="/v2/prefs" class="no-print">
+  <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="next" value="/holdings/5">
+  <input type="hidden" name="detail" value="1">
+  <button class="v2-pick" type="submit" title="Show codes, sources, ratios and the notes under each name">Details</button>
+</form>
+      <a class="avatar" href="../account.html" title="Account &amp; security">D</a>
+    </header>
+    <main class="v2-content v2-record">
+      <div class="demo-ribbon no-print" role="note">
+  <span class="demo-tag">Demo</span>
+  <span>A made-up family portfolio. Names, prices and index levels are simulated, rebuilt 21 Dec 2026. Read-only: changes are not saved.</span>
+  <a class="demo-version" href="https://github.com/quantvero/portfolio-demo/blob/main/CHANGELOG.md" rel="noopener">v1.19.2 · what's new</a>
+  <a href="https://github.com/quantvero/portfolio-demo#self-hosting" rel="noopener">Get the self-hosted version →</a>
+</div>
+      
+        
+      
+      
+      
+
+
+<div class="fund" data-fund>
+
+<header class="fund-head">
+  <div class="fund-title">
+    <nav class="fund-crumb" aria-label="Breadcrumb">
+      <a href="../v2/portfolio.html">Holdings</a> <span aria-hidden="true">/</span>
+      <form method="post" action="../self-hosted.html" data-demo-action="/holdings/5/asset-class" class="fund-class no-print">
+        <input type="hidden" name="csrf_token" value="demo-readonly">
+        <label class="sr-only" for="holding-asset-class">Asset class</label>
+        <select id="holding-asset-class" name="asset_class" data-autosubmit aria-label="Asset class for Kaveri Nifty 50 Index Fund - Direct Plan - Growth">
+          <option selected>Indian Equity</option><option >Global Equity</option><option >Debt</option><option >Gold-Silver</option><option >Cash</option><option >Alternate</option><option >Real Estate</option><option >InvIT</option>
+        </select>
+      </form>
+      <span class="print-only">Indian Equity</span>
+      
+      <form method="post" action="../self-hosted.html" data-demo-action="/holdings/5/alloc-class" class="fund-class fund-alloc no-print">
+        <input type="hidden" name="csrf_token" value="demo-readonly">
+        <label for="holding-alloc-class">counts in allocation as</label>
+        
+        <select id="holding-alloc-class" name="alloc_class" data-autosubmit aria-label="Allocation and IPS count Kaveri Nifty 50 Index Fund - Direct Plan - Growth as">
+          <option value="Indian Equity" selected>Indian Equity</option><option value="Global Equity" >Global Equity</option><option value="Debt" >Debt</option><option value="Debt::Structured Credit"  class="opt-sub">Debt › Structured Credit</option><option value="Debt::Venture Debt"  class="opt-sub">Debt › Venture Debt</option><option value="Gold-Silver" >Gold-Silver</option><option value="Cash" >Cash</option><option value="Alternate" >Alternate</option><option value="Alternate::Mid Market PE"  class="opt-sub">Alternate › Mid Market PE</option><option value="Alternate::IPO"  class="opt-sub">Alternate › IPO</option><option value="Alternate::Late Stage"  class="opt-sub">Alternate › Late Stage</option><option value="Real Estate" >Real Estate</option><option value="InvIT" >InvIT</option>
+        </select>
+      </form>
+      
+    </nav>
+    <h1>Kaveri Nifty 50 Index Fund - Direct Plan - Growth</h1>
+    <p class="fund-sub">Varma Family Trust · Other Scheme - Index Funds · advisor Self · custodian KFintech
+      </p>
+    
+  </div>
+  <div class="fund-actions no-print">
+    
+    <a class="btn primary" href="../self-hosted.html#record" data-drawer="record" data-txn="BUY" data-drawer-title="Record a purchase">Buy</a>
+    <a class="btn" href="../self-hosted.html#record" data-drawer="record" data-txn="SELL" data-drawer-title="Record a sale">Sell / redeem</a>
+    
+    
+    <a class="btn" href="../self-hosted.html#review-list" data-drawer="review-list" data-drawer-title="Review list">Add to review list</a>
+    <details class="v2-pick v2-menu fund-more">
+      <summary class="btn" aria-label="More actions">More</summary>
+      <div class="menu">
+        <a class="" href="../self-hosted.html#record" data-drawer="record" data-txn="INCOME" data-drawer-title="Record a dividend or interest">Record dividend / interest</a>
+        <a href="../self-hosted.html">Edit holding</a>
+        <a class="neg" href="../self-hosted.html#delete-holding" data-drawer="delete-holding">Delete holding</a>
+      </div>
+    </details>
+  </div>
+</header>
+
+
+
+<section class="fund-tiles" aria-label="Holding numbers">
+  
+  <div class="ft"><span class="ft-l">Value now</span><span class="ft-v">₹2.02 Cr</span>
+    <span class="ft-s">240.5821 on 18 Dec 2026</span></div>
+  <div class="ft"><span class="ft-l">Invested</span><span class="ft-v">₹1.00 Cr</span>
+    <span class="ft-s">83,891.491 units · avg 119.20</span></div>
+  
+  <div class="ft"><span class="ft-l">Gain</span><span class="ft-v pos">₹1.02 Cr</span>
+    <span class="ft-s">+101.8% · CAGR 15.0%</span></div>
+  
+  <div class="ft hero"><span class="ft-l">XIRR</span><span class="ft-v">15.0%</span>
+    <span class="ft-s">every buy, sale and payout, by date</span></div>
+  <div class="ft"><span class="ft-l">vs Nifty 50 TRI</span><span class="ft-v pos">+0.2%</span>
+    <span class="ft-s"><span class="badge">On par</span></span></div>
+  <div class="ft"><span class="ft-l">Realised + income</span><span class="ft-v">₹0</span>
+    <span class="ft-s">held since 17 Dec 2021</span></div>
+  
+</section>
+
+
+
+
+<div class="fund-row">
+  
+  <section class="fund-card fund-wide" aria-labelledby="fg-h">
+    <div class="fund-card-head"><h2 class="fund-h2" id="fg-h">Value vs the same money in Nifty 50 TRI</h2>
+      <span class="muted"><a href="5.html#how" data-tab-link="how">How it is worked out</a></span></div>
+    <div class="chart-box fund-chart"><canvas data-chart="growth" data-bench-label="Nifty 50 TRI" aria-label="Holding vs benchmark"></canvas></div>
+    
+    
+    
+    
+  </section>
+  <section class="fund-card fund-side" aria-labelledby="fs-h">
+    <h2 class="fund-h2" id="fs-h">Against Nifty 50 TRI</h2>
+    
+    <p class="fs-big"><span class="pos">+0.2%</span> <span class="muted">a year ahead</span></p>
+    
+    
+    <dl class="fs-dl" data-against-gains>
+      <dt>This holding</dt><dd><strong class="pos">₹1.02 Cr</strong> gain<span class="sub keep">worth ₹2.02 Cr · XIRR 15.0%</span></dd>
+      <dt>Same money in Nifty 50 TRI</dt><dd><strong class="pos">₹1.00 Cr</strong> gain<span class="sub keep">would be worth ₹2.00 Cr · XIRR 14.9%</span></dd>
+      <dt>Difference</dt><dd class="pos"><strong>₹1.54 L</strong></dd></dl>
+    
+    
+    <p class="muted fs-why" data-bench-why-short>Picked for this holding from the list, so Auto is not used. Pick Auto to go back to it.</p>
+    <p class="fs-acts no-print"><a href="5.html#details" data-tab-link="details">Change the benchmark</a></p>
+  </section>
+  
+</div>
+
+
+
+<section class="fund-card fund-tabs" id="fund-detail" aria-label="Holding detail">
+  <div class="ft-tablist no-print" role="tablist" aria-label="Holding detail">
+    <a role="tab" id="tab-transactions" href="5.html#transactions" aria-controls="panel-transactions" aria-selected="true" data-tab="transactions">All transactions (1)</a><a role="tab" id="tab-lots" href="5.html#lots" aria-controls="panel-lots" aria-selected="false" data-tab="lots">Open lots (1)</a><a role="tab" id="tab-lookthrough" href="5.html#lookthrough" aria-controls="panel-lookthrough" aria-selected="false" data-tab="lookthrough">Fund portfolio (17)</a><a role="tab" id="tab-details" href="5.html#details" aria-controls="panel-details" aria-selected="false" data-tab="details">Details</a><a role="tab" id="tab-how" href="5.html#how" aria-controls="panel-how" aria-selected="false" data-tab="how">How it is worked out</a>
+  </div>
+
+  
+
+  
+
+  <div class="ft-panel" role="tabpanel" id="panel-transactions" aria-labelledby="tab-transactions">
+    <h3 class="print-only">Transactions</h3>
+    <form method="get" class="inline-form ft-filter no-print" action="5.html#fund-detail" data-demo-action="/holdings/5">
+      <input type="hidden" name="tab" value="transactions">
+      <select name="type" data-autosubmit aria-label="Type">
+        <option value="">All types</option>
+        <option value="BUY" >BUY</option><option value="SELL" >SELL</option><option value="CALL" >CALL</option><option value="DIST" >DIST</option><option value="INCOME" >INCOME</option><option value="RETURN" >RETURN</option><option value="TDS" >TDS</option><option value="EXPENSE" >EXPENSE</option>
+      </select>
+      <input type="date" name="from" value="" aria-label="From date" title="From">
+      <input type="date" name="to" value="" aria-label="To date" title="To">
+      <input type="search" name="q" value="" placeholder="Reason…" aria-label="Search reason" data-filter-table="holding-txn-table">
+      <button class="btn sm" type="submit">Filter</button>
+      
+    </form>
+    <div class="table-wrap">
+      <table class="data compact" id="holding-txn-table" data-nofilter>
+        <thead><tr><th>Date</th><th>Type</th><th class="num">Units</th><th class="num">Price</th><th class="num">Amount</th><th class="num">Charges</th><th>Reason</th><th></th></tr></thead>
+        <tbody>
+        
+          <tr><td>17 Dec 2021</td><td><span class="badge green" title="Buy / SIP">BUY</span></td>
+            <td class="num">83,891.4914</td><td class="num">119.2016</td>
+            <td class="num">₹1,00,00,000.00</td><td class="num">—</td><td>lump sum</td>
+            <td class="right nowrap"><a class="btn sm" href="../transactions/65/change.html">Edit</a>
+              <form method="post" action="../self-hosted.html" data-demo-action="/transactions/65/delete" data-confirm="Delete this transaction?" class="inline-form">
+              <input type="hidden" name="csrf_token" value="demo-readonly"><button class="btn sm danger" type="submit">Delete</button></form></td></tr>
+        
+        </tbody>
+      </table>
+    </div>
+    
+  </div>
+
+  <div class="ft-panel" role="tabpanel" id="panel-lots" aria-labelledby="tab-lots" hidden>
+    <h3 class="print-only">Open lots</h3>
+    
+    <p class="muted ft-note">First in, first out · the tax term of each lot</p>
+    <div class="table-wrap">
+      <table class="data compact" id="lots-table">
+        <thead><tr><th>Bought</th><th class="num">Units</th><th class="num">Cost</th><th class="num">Value</th><th class="num">Gain</th><th>Term</th><th>Tax treatment</th></tr></thead>
+        <tbody>
+        
+          <tr><td>17 Dec 2021</td><td class="num">83,891.4914</td><td class="num">₹1,00,00,000</td>
+            <td class="num">₹2,01,82,791</td>
+            <td class="num pos">₹1,01,82,791</td>
+            <td><span class="badge green">Long term</span></td>
+            <td class="muted">Equity (Sec 111A / 112A)</td></tr>
+        
+        </tbody>
+      </table>
+    </div>
+    
+    
+  </div>
+
+  
+  <div class="ft-panel" role="tabpanel" id="panel-lookthrough" aria-labelledby="tab-lookthrough" hidden>
+    <h3 class="print-only">Fund portfolio (look-through)</h3>
+    <p class="muted ft-note">17 lines loaded · as of 30 Nov 2026</p>
+    
+    <details class="fold-inline no-print" data-fold="lookthrough-upload">
+      <summary>Load an AMC portfolio file<span class="fold-cue" aria-hidden="true"></span></summary>
+      <form method="post" action="../self-hosted.html" data-demo-action="/holdings/5/constituents" enctype="multipart/form-data" class="mt-sm"
+            data-upload-progress data-upload-stages="Uploading|Reading disclosure|Normalising weights|Saving look-through">
+        <input type="hidden" name="csrf_token" value="demo-readonly">
+        <div class="form-grid">
+          <div class="field wide"><label for="cfile">AMC monthly portfolio disclosure (.xlsx, .xls or .csv)</label><input id="cfile" type="file" name="file" accept=".xlsx,.xlsm,.xls,.csv" required></div>
+          <div class="field"><label for="sheet">Sheet name</label><input id="sheet" type="text" name="sheet" placeholder="only if the workbook has several"></div>
+          <div class="field"><label for="cas_of">Portfolio date</label><input id="cas_of" type="date" name="as_of" value="2026-11-30" max="2026-12-21" required>
+            <span class="hint">the "as on" date printed on the AMC file, usually a month-end</span></div>
+        </div>
+        <div class="actions mt"><button class="btn" type="submit">Load portfolio</button></div>
+        
+<div class="upload-progress" hidden data-upload-progress-ui role="status" aria-live="polite">
+  <div class="upload-progress-track"><div class="upload-progress-bar"></div></div>
+  <p class="upload-progress-label muted" data-upload-progress-label>Working…</p>
+</div>
+      </form>
+    </details>
+    
+    
+    <div class="fund-mix mt-sm" id="fund-mix">
+      <section class="fund-mix-top" aria-labelledby="fund-top-h">
+        <h4 id="fund-top-h">Top 10 holdings <span class="sub">69.9% of the fund</span></h4>
+        <ol class="fund-top" id="fund-top">
+          <li><span class="ft-name">Bastar Mining Ltd<span class="sub">Minerals &amp; Mining · Mid cap</span></span>
+            <span class="ft-w">7.90%</span><span class="bar" aria-hidden="true"><span data-w="100.0"></span></span></li><li><span class="ft-name">Nalanda Insurance Ltd<span class="sub">Insurance · Large cap</span></span>
+            <span class="ft-w">7.58%</span><span class="bar" aria-hidden="true"><span data-w="95.9"></span></span></li><li><span class="ft-name">Pench Paints Ltd<span class="sub">Consumer Durables · Large cap</span></span>
+            <span class="ft-w">7.57%</span><span class="bar" aria-hidden="true"><span data-w="95.8"></span></span></li><li><span class="ft-name">Sunderbani Textiles Ltd<span class="sub">Textiles · Small cap</span></span>
+            <span class="ft-w">7.47%</span><span class="bar" aria-hidden="true"><span data-w="94.6"></span></span></li><li><span class="ft-name">Deccan Infotech Ltd<span class="sub">IT - Software · Large cap</span></span>
+            <span class="ft-w">7.12%</span><span class="bar" aria-hidden="true"><span data-w="90.1"></span></span></li><li><span class="ft-name">Malabar Pharma Ltd<span class="sub">Pharmaceuticals · Mid cap</span></span>
+            <span class="ft-w">7.06%</span><span class="bar" aria-hidden="true"><span data-w="89.4"></span></span></li><li><span class="ft-name">Kutch Cement Ltd<span class="sub">Cement · Mid cap</span></span>
+            <span class="ft-w">6.78%</span><span class="bar" aria-hidden="true"><span data-w="85.8"></span></span></li><li><span class="ft-name">Coromandel Motors Ltd<span class="sub">Automobiles · Large cap</span></span>
+            <span class="ft-w">6.44%</span><span class="bar" aria-hidden="true"><span data-w="81.5"></span></span></li><li><span class="ft-name">Sundarban Chemicals Ltd<span class="sub">Chemicals · Small cap</span></span>
+            <span class="ft-w">6.17%</span><span class="bar" aria-hidden="true"><span data-w="78.1"></span></span></li><li><span class="ft-name">Thar Renewable Energy Ltd<span class="sub">Power · Small cap</span></span>
+            <span class="ft-w">5.78%</span><span class="bar" aria-hidden="true"><span data-w="73.2"></span></span></li>
+        </ol>
+      </section>
+      <section class="fund-mix-pie" aria-labelledby="fund-sector-h">
+        <h4 id="fund-sector-h">By industry</h4>
+        <div class="chart-box fund-pie"><canvas data-chart="doughnut" data-src="mix.sector" data-pct="1" data-legend-pos="bottom"
+          role="img" aria-label="By industry: Minerals &amp; Mining 8%, Insurance 8%, Consumer Durables 8%, Textiles 7%, IT - Software 7%, Pharmaceuticals 7%, Cement 7%, Automobiles 6%, Other sectors 42%"></canvas></div>
+      </section>
+      <section class="fund-mix-pie" aria-labelledby="fund-cap-h">
+        <h4 id="fund-cap-h">By market cap</h4>
+        <div class="chart-box fund-pie"><canvas data-chart="doughnut" data-src="mix.cap" data-pct="1" data-legend-pos="bottom"
+          role="img" aria-label="By market cap: Large cap 43%, Mid cap 32%, Small cap 21%, Global 4%"></canvas></div>
+        <p class="muted fund-mix-note">NSE's large / mid / small cap lists as of 30 Nov 2026</p>
+      </section>
+    </div>
+    
+  </div>
+  
+
+  
+
+  <div class="ft-panel" role="tabpanel" id="panel-details" aria-labelledby="tab-details" hidden>
+    <h3 class="print-only">Details</h3>
+    
+    
+    <section class="bm-card" id="benchmark" aria-labelledby="bm-title">
+      <div class="bm-head">
+        <span class="bm-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span>
+        <div>
+          <h3 id="bm-title">Benchmark <span class="bm-mode chosen" data-bench-mode>Picked by hand</span></h3>
+          <p>A benchmark with a daily price, to measure alpha and the XIRR gap.</p>
+        </div>
+      </div>
+      <form method="post" action="../self-hosted.html" data-demo-action="/holdings/5/benchmark" class="bm-pick no-print">
+        <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="back" value="detail">
+        
+        <div class="bm-select">
+          <select name="benchmark" data-autosubmit aria-label="Benchmark for Kaveri Nifty 50 Index Fund - Direct Plan - Growth">
+            <option value="" >Auto: Nifty 50 TRI</option>
+            <option value="NIFTY500" >Nifty 500 TRI</option><option value="NIFTY50" selected>Nifty 50 TRI</option><option value="SENSEX" >BSE Sensex</option><option value="NIFTY100" >Nifty 100 TRI</option><option value="NIFTY200" >Nifty 200 TRI</option><option value="NIFTYNEXT50" >Nifty Next 50 TRI</option><option value="NIFTYBANK" >Nifty Bank TRI</option><option value="LARGEMID250" >Nifty LargeMidcap 250 TRI</option><option value="BSE500" >BSE 500</option><option value="MIDCAP150" >Nifty Midcap 150 TRI</option><option value="SMALLCAP250" >Nifty Smallcap 250 TRI</option><option value="NIFTY200MOM30" >Nifty 200 Momentum 30 TRI</option><option value="MIDCAP150MOM50" >Nifty Midcap150 Momentum 50 TRI</option><option value="NIFTY100LOWVOL30" >Nifty 100 Low Volatility 30 TRI</option><option value="GOLD" >Gold</option><option value="SP500" >S&amp;P 500 in INR</option><option value="NASDAQ100" >Nasdaq 100 in INR</option><option value="EM" >Emerging markets in INR (peer)</option><option value="DEBT" >Corporate bond (peer)</option><option value="GILT" >Gilt (8-13 yr G-Sec)</option><option value="GSEC10Y" >10-year G-Sec</option><option value="BANKPSU" >Banking &amp; PSU debt (peer)</option><option value="CREDIT" >Credit risk debt (peer)</option><option value="HYBRID" >Balanced advantage (peer)</option><option value="LIQUID" >Liquid fund</option>
+            
+          </select>
+          
+        </div>
+      </form>
+      <p class="print-only">Nifty 50 TRI</p>
+      <div class="bm-why" data-bench-why>
+        <div class="bm-why-head">
+          <span class="bm-why-title"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>Why this benchmark?</span>
+          <span class="bm-kind index">Official index (TRI)</span>
+        </div>
+        <div class="bm-cols">
+          <div class="bm-col">
+            <div class="bm-k">Fund&#39;s category (AMFI)</div>
+            <div class="bm-v">Other Scheme - Index Funds</div>
+            
+          </div>
+          <div class="bm-col">
+            <div class="bm-k">Data series used</div>
+            <div class="bm-v">Nifty 50 Total Return Index (NSE Indices)</div>
+            <div class="bm-s">Total return index from NSE Indices<br>Refreshed nightly after the NSE close</div>
+            <div class="bm-s">Before its stored history the Aditya Birla Sun Life Nifty 50 Index Fund NAV, before Jan 2013 the UTI Nifty 50 Index Fund (regular plan, from Apr 2006).</div>
+            
+          </div>
+          <div class="bm-col">
+            <div class="bm-k">Why it was chosen</div>
+            <p class="bm-how"><strong>How it was found:</strong> Picked for this holding from the list, so Auto is not used. Pick Auto to go back to it.</p>
+            
+          </div>
+        </div>
+      </div>
+      <p class="bm-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-4.5"/></svg>Only benchmarks with a daily price series are offered, so every comparison can be checked.</p>
+    </section>
+
+    <section class="sd-card" aria-labelledby="sd-title">
+      <h3 id="sd-title">Scheme &amp; holding details</h3>
+      <dl class="sd-grid">
+        <div><dt>Entity</dt><dd>Varma Family Trust</dd></div>
+        <div><dt>Price feed</dt><dd>AMFI · <span class="mono">990105</span> <span class="sd-s">(AMFI; refreshed nightly after the close)</span></dd></div>
+        <div><dt>ISIN</dt><dd><span class="mono">INFZ05M01017</span></dd></div>
+        <div><dt>Custodian</dt><dd>KFintech</dd></div>
+        <div class="wide"><dt>AMFI scheme</dt><dd>Kaveri Nifty 50 Index Fund - Direct Plan - Growth <span class="sd-s">(Kaveri Mutual Fund (demo))</span></dd></div>
+        <div><dt>Advisor</dt><dd>Self</dd></div>
+        <div><dt>Market cap / style</dt><dd>LargeCap / Blend</dd></div>
+        <div><dt>Management</dt><dd>Passive</dd></div>
+        <div><dt>Fund manager</dt><dd>Index desk</dd></div>
+        
+        
+        
+        
+      </dl>
+      <div class="sd-notes"><div class="bm-k">Notes</div><p>Made-up demo holding</p></div>
+    </section>
+  </div>
+
+  <div class="ft-panel" role="tabpanel" id="panel-how" aria-labelledby="tab-how" hidden>
+    <h3 class="print-only">How it is worked out</h3>
+    <dl class="dl ft-dl">
+      
+      <dt>Value now</dt><dd>83,891.4914 units × 240.5821 (18 Dec 2026) = ₹2.02 Cr</dd>
+      <dt>Invested</dt><dd>₹1.00 Cr: the cost of the units still held, first in first out</dd>
+      <dt>Gain</dt><dd>value now − invested = ₹1.02 Cr (+101.8%); CAGR 15.0% a year from the first purchase</dd>
+      <dt>XIRR</dt><dd>15.0% a year: every buy, sale and payout on its own date, with today's value as the last flow</dd>
+      <dt>Realised + income</dt><dd>realised ₹0 · income ₹0</dd>
+      
+      <dt>vs Nifty 50 TRI</dt><dd>XIRR 15.0% against 14.9% with the same cash flows in the benchmark (benchmark value today ₹2.00 Cr). Nifty 50 TRI: Nifty 50 TRI (NSE Indices) value 18,873.1398 on 17 Dec 2021 → 37,800.0000 on 18 Dec 2026 (+100.3%)</dd>
+    </dl>
+  </div>
+</section>
+
+
+<dialog class="drawer" id="record" data-drawer-dialog aria-labelledby="record-h">
+  <div class="drawer-in">
+    <header class="drawer-head"><h2 id="record-h" data-drawer-heading>Record a transaction</h2><form method="dialog" class="drawer-x"><button class="btn quiet" type="submit" aria-label="Close" data-drawer-close>
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></form></header>
+    <p class="muted">Held now: 83,891.4914 units</p>
+    <form method="post" action="../self-hosted.html" data-demo-action="/holdings/5/transactions">
+      <input type="hidden" name="csrf_token" value="demo-readonly">
+      
+      <div class="form-grid">
+        <div class="field wide"><label for="txn_type">Type</label>
+          <select id="txn_type" name="txn_type">
+            
+            <option value="BUY" selected>Buy / SIP</option>
+            <option value="SELL" >Sell / redeem</option>
+            <option value="CALL" >Capital call</option>
+            <option value="DIST" >Distribution</option>
+            <option value="INCOME" >Income (dividend / interest)</option>
+            <option value="RETURN" >Capital returned (uncalled again)</option>
+          </select><span class="hint" data-type-hint></span></div>
+        <div class="field wide"><label for="txn_date">Date</label><input id="txn_date" type="date" name="txn_date" value="2026-12-21" max="2026-12-21" required autofocus></div>
+        <div class="field"><label for="txn-units">Units</label><input id="txn-units" type="number" step="any" name="units" min="0" value=""></div>
+        <div class="field"><label for="txn-price">Price / NAV</label><input id="txn-price" type="number" step="any" name="price" min="0" value=""></div>
+        <div class="field wide"><label for="txn-amount">Amount (₹)</label><input id="txn-amount" type="number" step="any" name="amount" min="0" value="">
+          <span class="hint">Filled from units × price; type to override.</span></div>
+        <div class="field wide"><label for="charges">Charges (₹)</label><input id="charges" type="number" step="any" name="charges" min="0" value="">
+          <span class="hint">stamp duty, brokerage, exit load</span></div>
+        <div class="field wide"><label for="reason">Reason / note</label><input id="reason" type="text" name="reason" value="" placeholder="e.g. rebalancing, tax-loss harvest, goal withdrawal"></div>
+        
+      </div>
+      <div class="drawer-foot"><button class="btn primary" type="submit">Save transaction</button></div>
+    </form>
+  </div>
+</dialog>
+
+
+
+
+
+
+<dialog class="drawer" id="review-list" data-drawer-dialog aria-labelledby="review-h">
+  <div class="drawer-in">
+    <header class="drawer-head"><h2 id="review-h">Review list</h2><form method="dialog" class="drawer-x"><button class="btn quiet" type="submit" aria-label="Close" data-drawer-close>
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></form></header>
+    <p class="muted">Holdings to discuss: the list is under Intelligence → <a href="../review-list.html">Review list</a>.</p>
+    <form method="post" action="../self-hosted.html" data-demo-action="/holdings/5/review-list">
+      <input type="hidden" name="csrf_token" value="demo-readonly">
+      <div class="field"><label for="review-note">What is the issue?</label>
+        <textarea id="review-note" name="note" maxlength="600" rows="4" placeholder="e.g. Trailing its benchmark for three years; discuss switching"></textarea></div>
+      <div class="drawer-foot"><button class="btn primary" type="submit">Add to review list</button></div>
+    </form>
+    
+  </div>
+</dialog>
+
+<dialog class="drawer" id="delete-holding" data-drawer-dialog aria-labelledby="delete-h">
+  <div class="drawer-in">
+    <header class="drawer-head"><h2 id="delete-h">Delete this holding</h2><form method="dialog" class="drawer-x"><button class="btn quiet" type="submit" aria-label="Close" data-drawer-close>
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></form></header>
+    <p>This deletes <strong>Kaveri Nifty 50 Index Fund - Direct Plan - Growth</strong> and its 1 transaction. It cannot be undone.</p>
+    <p class="hint">To keep the history but hide it, <a href="../self-hosted.html">edit the holding</a> and tick "Closed" instead.</p>
+    <form method="post" action="../self-hosted.html" data-demo-action="/holdings/5/delete">
+      <input type="hidden" name="csrf_token" value="demo-readonly">
+      <div class="field"><label for="del-confirm">Type the exact name to confirm</label><input id="del-confirm" type="text" name="confirm" autocomplete="off" autofocus></div>
+      <div class="drawer-foot"><button class="btn danger" type="submit">Delete holding and its transactions</button></div>
+    </form>
+  </div>
+</dialog>
+</div>
+
+    </main>
+  </div>
+</div>
+<script type="application/json" id="chart-data">{"bench": [10000000.0, 10246009.94, 10329368.73, 10809189.79, 11330690.24, 11733251.98, 12496696.12, 12468232.18, 12342177.48, 12747788.95, 13297753.35, 13729795.66, 14251296.12, 13687099.69, 13984954.75, 14225881.85, 14069330.05, 13034461.71, 13583409.58, 14252312.7, 14436311.86, 13854833.79, 13296736.77, 13548846.18, 13441089.75, 14146589.38, 13625088.92, 13358747.6, 13211344.89, 14076446.04, 14689437.84, 15168242.33, 14674189.29, 13966656.46, 14526786.63, 14813459.39, 13460404.56, 13373996.15, 12525160.12, 12380807.14, 12622750.83, 12815899.13, 13058859.4, 13044627.42, 14194368.18, 14042899.26, 14277726.91, 15060485.91, 15217037.71, 14240113.83, 14094744.32, 15123513.26, 15518959.01, 14455626.72, 14408864.5, 14892751.87, 15016773.41, 14724001.2, 15554539.0, 16905560.62, 16945206.86, 17542950.06, 17765578.94, 18045135.71, 18510724.8, 18572735.58, 18416183.78, 18990545.87, 19441902.98, 19152180.55, 18470061.99, 18456846.59, 19223340.41, 19374809.38, 19208091.86, 18825861.5, 18485310.54, 17976008.95, 17690352.72, 17890617.07, 17988207.77, 17930263.25, 17858086.81, 18657110.89, 18991562.44, 18962081.92, 18554437.3, 19144047.99, 19314831.76, 19890210.42, 19338212.87, 18918369.43, 18840093.53, 19068821.77, 18825861.5, 18692690.87, 18843143.21, 19216224.42, 19233506.13, 18530039.61, 19559825.12, 19499847.5, 19368709.97, 19139981.68, 18569685.85, 18769950.19, 18779099.28, 19299583.21, 18878723.19, 19344312.28, 19465284.1, 19850564.19, 20684151.66, 19955270.88, 19645217.01, 20117922.14, 19551692.56, 20249059.67, 20973874.15, 21648876.67, 21685473.18, 21002338.1, 21441496.4, 20071159.91, 20822405.18, 20087424.99, 21291044.01, 20220595.67, 19399207.07, 19519162.31, 20110806.1, 20028463.94], "invested": [10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0, 10000000.0], "labels": ["2021-12-17", "2021-12-31", "2022-01-14", "2022-01-28", "2022-02-11", "2022-02-25", "2022-03-11", "2022-03-25", "2022-04-08", "2022-04-22", "2022-05-06", "2022-05-20", "2022-06-03", "2022-06-17", "2022-07-01", "2022-07-15", "2022-07-29", "2022-08-12", "2022-08-26", "2022-09-09", "2022-09-23", "2022-10-07", "2022-10-21", "2022-11-04", "2022-11-18", "2022-12-02", "2022-12-16", "2022-12-30", "2023-01-13", "2023-01-27", "2023-02-10", "2023-02-24", "2023-03-10", "2023-03-24", "2023-04-07", "2023-04-21", "2023-05-05", "2023-05-19", "2023-06-02", "2023-06-16", "2023-06-30", "2023-07-14", "2023-07-28", "2023-08-11", "2023-08-25", "2023-09-08", "2023-09-22", "2023-10-06", "2023-10-20", "2023-11-03", "2023-11-17", "2023-12-01", "2023-12-15", "2023-12-29", "2024-01-12", "2024-01-26", "2024-02-09", "2024-02-23", "2024-03-08", "2024-03-22", "2024-04-05", "2024-04-19", "2024-05-03", "2024-05-17", "2024-05-31", "2024-06-14", "2024-06-28", "2024-07-12", "2024-07-26", "2024-08-09", "2024-08-23", "2024-09-06", "2024-09-20", "2024-10-04", "2024-10-18", "2024-11-01", "2024-11-15", "2024-11-29", "2024-12-13", "2024-12-27", "2025-01-10", "2025-01-24", "2025-02-07", "2025-02-21", "2025-03-07", "2025-03-21", "2025-04-04", "2025-04-18", "2025-05-02", "2025-05-16", "2025-05-30", "2025-06-13", "2025-06-27", "2025-07-11", "2025-07-25", "2025-08-08", "2025-08-22", "2025-09-05", "2025-09-19", "2025-10-03", "2025-10-17", "2025-10-31", "2025-11-14", "2025-11-28", "2025-12-12", "2025-12-26", "2026-01-09", "2026-01-23", "2026-02-06", "2026-02-20", "2026-03-06", "2026-03-20", "2026-04-03", "2026-04-17", "2026-05-01", "2026-05-15", "2026-05-29", "2026-06-12", "2026-06-26", "2026-07-10", "2026-07-24", "2026-08-07", "2026-08-21", "2026-09-04", "2026-09-18", "2026-10-02", "2026-10-16", "2026-10-30", "2026-11-13", "2026-11-27", "2026-12-11", "2026-12-18"], "mix": {"cap": {"labels": ["Large cap", "Mid cap", "Small cap", "Global"], "values": [42.63, 31.82, 21.33, 4.2]}, "sector": {"labels": ["Minerals \u0026 Mining", "Insurance", "Consumer Durables", "Textiles", "IT - Software", "Pharmaceuticals", "Cement", "Automobiles", "Other sectors"], "values": [7.9, 7.58, 7.57, 7.47, 7.12, 7.06, 6.78, 6.44, 42.06]}}, "own": [10000000.0, 10246976.55, 10319173.57, 10801239.25, 11325099.66, 11729221.76, 12487407.89, 12460361.27, 12347107.76, 12752253.33, 13307296.21, 13740805.49, 14266108.85, 13697601.38, 14005936.16, 14233584.11, 14082629.77, 13030202.62, 13564767.59, 14260714.62, 14447440.3, 13862850.84, 13320584.62, 13570363.15, 13443359.82, 14148375.53, 13622359.1, 13366959.84, 13215661.54, 14070314.49, 14696631.59, 15177212.39, 14686992.46, 13980449.93, 14550568.12, 14830681.8, 13456295.89, 13365273.62, 12525729.52, 12379640.88, 12631457.97, 12832763.99, 13079690.21, 13082651.58, 14240597.44, 14099265.45, 14329136.52, 15118303.78, 15262580.37, 14298457.41, 14149902.35, 15172740.97, 15581980.45, 14512615.6, 14468614.52, 14959799.2, 15097096.01, 14811974.0, 15660200.87, 17019335.31, 17071851.39, 17669980.94, 17870892.67, 18181819.71, 18671964.14, 18721527.23, 18563064.59, 19133317.0, 19590567.58, 19263491.43, 18570673.55, 18559868.33, 19336393.14, 19481810.65, 19330168.39, 18925744.29, 18578693.58, 18050588.25, 17767035.01, 17949507.39, 18047450.71, 18011536.76, 17938920.29, 18738926.33, 19064660.21, 19063569.62, 18658927.4, 19252652.65, 19402625.47, 19979689.87, 19445594.69, 19056279.45, 18984317.33, 19209263.97, 18970005.44, 18826970.45, 18965877.98, 19304841.55, 19312534.4, 18624020.15, 19672009.44, 19619879.27, 19479981.81, 19240530.33, 18673943.98, 18886290.12, 18896147.37, 19392248.09, 18960844.49, 19439202.16, 19573302.71, 19978733.51, 20809687.12, 20073749.01, 19782486.14, 20271170.86, 19686195.49, 20395900.73, 21102762.05, 21800059.73, 21829883.16, 21136595.48, 21594894.7, 20202572.79, 20986538.77, 20205525.77, 21460869.66, 20385624.02, 19555920.39, 19668041.37, 20259795.17, 20182791.17], "own_basis": "feed", "own_since": null}</script>
+
+<script src="../static/chart.umd.min.js"></script>
+<script src="../static/demo.js"></script>
+<script src="../static/app.js"></script>
+<script src="../static/driver.js"></script>
+<script src="../static/tour.js"></script>
+</body>
+</html>
