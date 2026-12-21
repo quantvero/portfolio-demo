@@ -562,5 +562,17 @@
         "RBI Floating Rate Savings Bond: TDS by payout date (7.5% from 14 May 2020 to 31 Mar 2021, else 10%); a TDS edited on a payout is kept. New setting on the bond page: whether the first payout counts the purchase day. At maturity the last interest and the principal are booked automatically (the working day before when maturity is a holiday), and the bond's value drops by the principal."
       ]
     }
+  },
+  {
+    "version": "1.19.0",
+    "date": "2026-12-21",
+    "sections": {
+      "added": [
+        "Account & security: 'Show QR for a new phone' shows a new authenticator QR code and key after the password, once two-factor sign-in is on. The old app keeps working until a code from the new app confirms the switch; the QR expires after 15 minutes."
+      ],
+      "changed": [
+        "Improvements to sign-in and security and storage."
+      ]
+    }
   }
 ]

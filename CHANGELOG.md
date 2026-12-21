@@ -4,6 +4,16 @@ Every update to Quantvero Portfolio, newest first. The live demo always runs the
 
 Versions follow MAJOR.MINOR.PATCH: a new feature raises MINOR, fixes and improvements raise PATCH.
 
+## [1.19.0] - 2026-12-21
+
+### Added
+
+- Account & security: 'Show QR for a new phone' shows a new authenticator QR code and key after the password, once two-factor sign-in is on. The old app keeps working until a code from the new app confirms the switch; the QR expires after 15 minutes.
+
+### Changed
+
+- Improvements to sign-in and security and storage.
+
 ## [1.18.2] - 2026-12-18
 
 ### Changed
