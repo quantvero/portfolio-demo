@@ -4,6 +4,13 @@ Every update to Quantvero Portfolio, newest first. The live demo always runs the
 
 Versions follow MAJOR.MINOR.PATCH: a new feature raises MINOR, fixes and improvements raise PATCH.
 
+## [1.19.2] - 2026-12-21
+
+### Changed
+
+- Sign-in: with the access gate on, a device that opened the access link signs in with the password alone; the link takes the place of the 6-digit code there. PORTFOLIO_LINK_SKIPS_2FA=0 asks for the code again.
+- Improvements to sign-in and security and storage.
+
 ## [1.19.1] - 2026-12-21
 
 ### Changed
