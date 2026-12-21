@@ -4,6 +4,12 @@ Every update to Quantvero Portfolio, newest first. The live demo always runs the
 
 Versions follow MAJOR.MINOR.PATCH: a new feature raises MINOR, fixes and improvements raise PATCH.
 
+## [1.19.1] - 2026-12-21
+
+### Changed
+
+- Improvements to allocation and your own asset classes, screens and layout and storage.
+
 ## [1.19.0] - 2026-12-21
 
 ### Added
