@@ -1,0 +1,475 @@
+
+<!doctype html>
+<html data-demo-static="1" data-demo-root=".." lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  
+  <title>Data &amp; sources · Quantvero Portfolio</title>
+  <link rel="stylesheet" href="../static/app.css">
+  <link rel="stylesheet" href="../static/v2.css">
+  
+  <link rel="stylesheet" href="../static/v3_exec.css">
+  <link rel="stylesheet" href="../static/driver.css">
+  <link rel="stylesheet" href="../static/demo.css">
+  <link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
+</head>
+
+
+
+
+
+<body class="v2 v3 v3-light">
+<div class="v2-shell">
+  
+  <aside class="v2-side">
+    <a class="v2-brand" href="../v3/index.html" data-tour="brand"><span class="mark">Q</span>Quantvero Portfolio</a>
+    
+    <a class="v2-menu-btn no-print" href="#site-menu" role="button" aria-controls="site-menu" aria-expanded="false" data-site-menu-toggle>
+      <svg class="ico-open" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M3 5.5h14M3 10h14M3 14.5h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+      <svg class="ico-close" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+      <span>Menu</span><span class="count" aria-label="3 need review">3</span>
+    </a>
+    <div class="v2-side-menu" id="site-menu" data-site-menu>
+    <nav class="v2-nav" aria-label="Primary">
+      <div class="v2-nav-label">Core desk</div>
+      <a href="../v3/index.html" data-tour="nav-overview" class=""><span class="ico">◔</span>Overview &amp; alpha</a>
+      <a href="../v2/portfolio.html" data-tour="nav-holdings" class=""><span class="ico">▦</span>Holdings explorer</a>
+
+      <div class="v2-nav-label">Intelligence</div>
+      
+      
+      <a href="../v2/exposure__view-summary.html" class=""><span class="ico">⌬</span>Risk &amp; look-through</a>
+      <div class="v2-subnav">
+        <a href="../v2/exposure__view-stock.html" class="">By stock &amp; sector</a>
+        <a href="../v2/exposure__view-overlap.html" class="">Overlap &amp; managers</a>
+        <a href="../allocation.html" class="">Allocation &amp; IPS</a>
+        <a href="../v2/advisor.html" class="">Advisor scorecard</a>
+      </div>
+      
+      <a href="../versus-benchmark.html" data-tour="nav-versus" class=""><span class="ico">↗</span>Versus benchmark</a>
+      
+      <a href="../v3/years.html" data-tour="nav-years" class=""><span class="ico">▥</span>Year by year</a>
+      
+      <a href="../review-list.html" data-tour="nav-review-list" class="">
+        <span class="ico">⚑</span>Review list
+        <span class="count" title="2 holding(s) to discuss">2</span>
+      </a>
+      
+      <a href="../what-if.html" data-tour="nav-what-if" class=""><span class="ico">⇄</span>What-if scenario</a>
+
+      <a href="../v2/reports.html" data-tour="nav-reports" class=""><span class="ico">▤</span>Tax &amp; reports</a>
+      <div class="v2-subnav">
+        <a href="../tax.html" class="">Tax harvesting</a>
+        
+        <a href="../v2/reports/cg_summary.html" class="">Capital gains</a>
+        <a href="../v2/reports/xirr.html" class="">XIRR &amp; cashflows</a>
+        <a href="../v2/reports/income.html" class="">Income &amp; dividends</a>
+        <a href="../v2/payouts.html" class="">Payouts</a>
+        
+        <a href="../v3/index.html#growth">Net worth history</a>
+        <a href="../redemptions.html" class="">Redemptions</a>
+        <a href="../v2/alternates.html" class="">Alternates &amp; statements</a>
+      </div>
+
+      <div class="v2-nav-label">Back office</div>
+      <a href="../review.html" data-tour="nav-hygiene" class="">
+        <span class="ico">✓</span>Data hygiene
+        <span class="count" title="3 item(s) need your input">3</span>
+      </a>
+      <div class="v2-subnav">
+        <a href="../transactions.html" class="">Transactions</a>
+        <a href="../import.html" class="">Import &amp; reconcile</a>
+        <a href="sources.html" class="on">Data &amp; sources</a>
+        
+        <a href="../v2/advisors.html" class="">Manage advisors</a>
+        
+        
+        <a href="../due-dates.html" class="">Due dates</a>
+        
+        <a href="../settings.html" data-tour="nav-settings" class="">Settings &amp; health</a>
+      </div>
+    </nav>
+    
+    
+    <div class="v2-ticker" data-ticker>
+      
+      <div class="tick" data-tick title="BSE Sensex: 31 Dec 2026">
+        <div><div class="name">BSE Sensex</div><span class="asof">31 Dec 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty 50 TRI: 31 Dec 2026">
+        <div><div class="name">Nifty 50 TRI</div><span class="asof">31 Dec 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty 500 TRI: 31 Dec 2026">
+        <div><div class="name">Nifty 500 TRI</div><span class="asof">31 Dec 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty Midcap 150 TRI: 31 Dec 2026">
+        <div><div class="name">Nifty Midcap 150 TRI</div><span class="asof">31 Dec 2026</span></div>
+        <span class="pill neg">▼ 0.84%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty Smallcap 250 TRI: 31 Dec 2026">
+        <div><div class="name">Nifty Smallcap 250 TRI</div><span class="asof">31 Dec 2026</span></div>
+        <span class="pill neg">▼ 1.82%</span>
+      </div>
+      
+      <div class="nav"><button type="button" data-tick-step="-1" aria-label="Previous index">‹</button><button type="button" data-tick-step="1" aria-label="Next index">›</button></div>
+    </div>
+    
+    <div class="v2-side-foot">
+      <span>Demo viewer</span>
+      <div>
+        <button type="button" class="v2-side-tour" data-tour-start>Take the tour</button>
+        <a href="../account.html">Account</a>
+      </div>
+    </div>
+    <a class="v2-menu-close" href="#" data-site-menu-close>Close menu</a>
+    </div>
+  </aside>
+  <div class="v2-main">
+    <header class="v2-top">
+      <form class="search-box desk-search" method="get" action="../v2/portfolio.html" data-demo-action="/v2/portfolio" role="search" data-desk-search>
+        <label class="sr-only" for="desk-search-q">Search your book</label>
+        <input id="desk-search-q" type="search" name="q" value=""
+               placeholder="Search name, ISIN, code, entity…"
+               aria-label="Search holdings, ISINs, codes or entities"
+               aria-autocomplete="list" aria-controls="desk-search-results" aria-expanded="false"
+               autocomplete="off" spellcheck="false" data-desk-search-input>
+        <div id="desk-search-results" class="desk-search-results" role="listbox" hidden></div>
+        <kbd class="desk-search-hint" aria-hidden="true">/</kbd>
+      </form>
+      <button type="button" class="btn tour-header-btn no-print" data-tour-start title="Product walkthrough">Take the 60-second tour</button>
+      <div class="spacer"></div>
+      
+      <a class="hygiene-pill" href="../review.html" title="3 item(s) need your input">
+        <span>⚠ 3<span class="hp-words"> need review</span></span>
+        <span class="go">→</span>
+      </a>
+      
+      
+      <a class="price-strip is-late" href="../settings.html#prices" title="Every day at 07:30 and 23:15 IST. 23:15: the day&#39;s mutual fund NAVs (AMFI publishes them by about 23:00) and NSE / BSE closing prices; 07:30: catches anything published late. Weekends and holidays keep the last price.">
+        <span class="dot-inline red"></span>NAV 31 Dec 2026<span class="ps-next"> · next today 23:15</span></a>
+      
+      <form method="post" action="../self-hosted.html" data-demo-action="/v2/prefs" class="no-print">
+        <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="next" value="/lookthrough/sources">
+        <input type="hidden" name="privacy" value="1">
+        <button class="btn" type="submit" title="Hide rupee amounts for screen sharing">Hide ₹</button>
+      </form>
+      <details class="v2-pick no-print">
+        <summary class="btn primary">+ Add</summary>
+        <div class="menu wide">
+          <a href="../holdings/new.html">+ New holding</a>
+          <a href="../transactions.html#add">⇄ Record transaction / CSV</a>
+          <a href="../import.html">⇩ Import sheet</a>
+          <a href="../export.xlsx">📊 Export workbook</a>
+        </div>
+      </details>
+      
+      <form method="post" action="../self-hosted.html" data-demo-action="/v2/prefs" class="no-print">
+  <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="next" value="/lookthrough/sources">
+  <input type="hidden" name="detail" value="1">
+  <button class="btn" type="submit" title="Show codes, sources, ratios and the notes under each name">Details</button>
+</form>
+      <a class="avatar" href="../account.html" title="Account &amp; security">D</a>
+    </header>
+    <main class="v2-content v2-record">
+      <div class="demo-ribbon no-print" role="note">
+  <span class="demo-tag">Demo</span>
+  <span>A made-up family portfolio. Names, prices and index levels are simulated, rebuilt 01 Jan 2027. Read-only: changes are not saved.</span>
+  <a class="demo-version" href="https://github.com/quantvero/portfolio-demo/blob/main/CHANGELOG.md" rel="noopener">v1.20.1 · what's new</a>
+  <a href="https://github.com/quantvero/portfolio-demo#self-hosting" rel="noopener">Get the self-hosted version →</a>
+</div>
+      
+        
+      
+      
+      
+      
+      
+
+<div class="page-head">
+  <div><h1>Data &amp; sources</h1>
+    <p>Where the look-through's numbers come from: each equity holding's own portfolio, an estimate, or nothing yet. Problems first. <a href="../v2/exposure__view-summary.html">Look-through →</a></p></div>
+  <div class="actions no-print">
+    <a class="btn" href="../what-if.html" data-what-if-link>What-if</a>
+    <form method="post" action="../self-hosted.html" data-demo-action="/lookthrough/caplists"><input type="hidden" name="csrf_token" value="demo-readonly">
+      <button class="btn" type="submit">Refresh NSE cap lists</button></form>
+    <form method="post" action="../self-hosted.html" data-demo-action="/lookthrough/fetch"><input type="hidden" name="csrf_token" value="demo-readonly">
+      <button class="btn" type="submit" >Fetch latest portfolios</button></form>
+    <form method="post" action="../self-hosted.html" data-demo-action="/lookthrough/run"><input type="hidden" name="csrf_token" value="demo-readonly">
+      <button class="btn primary" type="submit">Run look-through</button></form>
+  </div>
+</div>
+
+
+
+
+
+<div class="grid g-4">
+  <div class="card kpi"><div class="label">Last run</div><div class="value">01 Jan 2027</div>
+    <div class="meta">22:06 IST · the pages read today's holdings: equity ₹11.68 Cr</div></div>
+  <div class="card kpi"><div class="label">Next run</div><div class="value">07 Jan 2027</div>
+    <div class="meta">next on 07 Jan 2027 · <a href="../settings.html#lookthrough">schedule</a></div></div>
+  <div class="card kpi"><div class="label">Portfolios fetched</div><div class="value">01 Jan 2027</div>
+    <div class="meta">02:59 IST · Kuvera's copy of each fund house's monthly file, else the fund house's own</div></div>
+  <div class="card kpi"><div class="label">NSE cap lists</div><div class="value">36 stocks</div>
+    <div class="meta">Nifty 100 / Midcap 150 / Smallcap 250 / Microcap 250, 30 Nov 2026</div></div>
+</div>
+
+<div class="card mt">
+  <div class="card-head"><h2>Look-through holdings</h2>
+    <span class="sub">1 not loaded · 1 estimate · 10 portfolio loaded · 10 listed share · 3 global equity · 10% of the Indian equity classified by estimate · portfolios due: 30 Nov 2026 · click a row for its cap split</span></div>
+  <div class="card-body flush table-wrap">
+    <table class="data compact" id="sources-table" data-filters="src:Source" data-nosubfilter>
+      <thead><tr><th data-find-label="Find holding">Holding</th><th>Entity</th><th class="num">Value</th><th data-nofilter>Source</th><th data-nofilter data-nosort>Cap split</th><th data-nofilter data-nosort>Portfolio</th></tr></thead>
+      <tbody>
+        <tr class="ds-row" data-f-src="Not loaded">
+          <td><a href="../holdings/31.html">NPS Tier I · Scheme E (equity) · Demo Pension Fund</a><span class="sub">NPS (CRA)</span></td>
+          <td>Aditi Varma</td>
+          <td class="num" data-v="1001187.8">₹10.01 L</td>
+          <td><span class="badge red">not loaded</span><span class="sub">no portfolio, no estimate</span></td>
+          <td><span class="muted">—</span></td>
+          <td class="right"><a class="btn sm" href="../holdings/31.html#portfolio">Load</a></td></tr>
+      
+        <tr class="ds-row" data-f-src="Portfolio loaded">
+          <td><a href="../holdings/5.html">Kaveri Nifty 50 Index Fund - Direct Plan - Growth</a><span class="sub">KFintech</span></td>
+          <td>Varma Family Trust</td>
+          <td class="num" data-v="20294494.52479339">₹2.03 Cr</td>
+          <td><span class="badge green">portfolio 30 Nov 2026</span><span class="sub">17 lines · uploaded</span></td>
+          <td><details class="ds-split" data-row-toggle><summary>L 43 · M 32 · S 21</summary>
+            <ul><li>Large 43%, mid 32%, small 21%</li><li>Global 4% · debt / cash 0%</li><li>REIT / InvIT 0% · gold / silver 0% · other 0%</li></ul></details></td>
+          <td class="right"><a class="btn sm" href="../holdings/5.html#portfolio">Replace</a></td></tr>
+      
+        <tr class="ds-row" data-f-src="Portfolio loaded">
+          <td><a href="../holdings/1.html">Aravalli Flexi Cap Fund - Direct Plan - Growth</a><span class="sub">CAMS</span></td>
+          <td>Aditi Varma</td>
+          <td class="num" data-v="16189685.977361541">₹1.62 Cr</td>
+          <td><span class="badge green">portfolio 30 Nov 2026</span><span class="sub">18 lines · uploaded</span></td>
+          <td><details class="ds-split" data-row-toggle><summary>L 41 · M 31 · S 25</summary>
+            <ul><li>Large 41%, mid 31%, small 25%</li><li>Global 3% · debt / cash 0%</li><li>REIT / InvIT 0% · gold / silver 0% · other 0%</li></ul></details></td>
+          <td class="right"><a class="btn sm" href="../holdings/1.html#portfolio">Replace</a></td></tr>
+      
+        <tr class="ds-row" data-f-src="Portfolio loaded">
+          <td><a href="../holdings/2.html">Sahyadri Large Cap Fund - Direct Plan - Growth</a><span class="sub">KFintech</span></td>
+          <td>Rohan Varma</td>
+          <td class="num" data-v="10749742.2967086">₹1.07 Cr</td>
+          <td><span class="badge green">portfolio 30 Nov 2026</span><span class="sub">16 lines · uploaded</span></td>
+          <td><details class="ds-split" data-row-toggle><summary>L 35 · M 28 · S 33</summary>
+            <ul><li>Large 35%, mid 28%, small 33%</li><li>Global 4% · debt / cash 0%</li><li>REIT / InvIT 0% · gold / silver 0% · other 0%</li></ul></details></td>
+          <td class="right"><a class="btn sm" href="../holdings/2.html#portfolio">Replace</a></td></tr>
+      
+        <tr class="ds-row" data-f-src="Estimate">
+          <td><a href="../holdings/11.html">Western Ghats Value Portfolio (PMS)</a><span class="sub">Arcadia Custody</span></td>
+          <td>Rohan Varma</td>
+          <td class="num" data-v="10484010.39">₹1.05 Cr</td>
+          <td><span class="badge amber">estimate</span><span class="sub">its Market-cap field</span></td>
+          <td><details class="ds-split" data-row-toggle><summary>L 42 · M 29 · S 29</summary>
+            <ul><li>Large 42%, mid 29%, small 29%</li><li>Global 0% · debt / cash 0%</li><li>REIT / InvIT 0% · gold / silver 0% · other 0%</li></ul></details></td>
+          <td class="right"><a class="btn sm" href="../holdings/11.html#portfolio">Load</a></td></tr>
+      
+        <tr class="ds-row" data-f-src="Portfolio loaded">
+          <td><a href="../holdings/7.html">Vindhya Value Fund - Direct Plan - Growth</a><span class="sub">CAMS</span></td>
+          <td>Varma Family Trust</td>
+          <td class="num" data-v="7545665.948955201">₹75.46 L</td>
+          <td><span class="badge green">portfolio 30 Nov 2026</span><span class="sub">17 lines · uploaded</span></td>
+          <td><details class="ds-split" data-row-toggle><summary>L 25 · M 35 · S 37</summary>
+            <ul><li>Large 25%, mid 35%, small 37%</li><li>Global 3% · debt / cash 0%</li><li>REIT / InvIT 0% · gold / silver 0% · other 0%</li></ul></details></td>
+          <td class="right"><a class="btn sm" href="../holdings/7.html#portfolio">Replace</a></td></tr>
+      
+        <tr class="ds-row" data-f-src="Portfolio loaded">
+          <td><a href="../holdings/3.html">Konark Mid Cap Fund - Direct Plan - Growth</a><span class="sub">CAMS</span></td>
+          <td>Varma HUF</td>
+          <td class="num" data-v="7145663.425812629">₹71.46 L</td>
+          <td><span class="badge green">portfolio 30 Nov 2026</span><span class="sub">18 lines · uploaded</span></td>
+          <td><details class="ds-split" data-row-toggle><summary>L 19 · M 28 · S 49</summary>
+            <ul><li>Large 19%, mid 28%, small 49%</li><li>Global 3% · debt / cash 0%</li><li>REIT / InvIT 0% · gold / silver 0% · other 0%</li></ul></details></td>
+          <td class="right"><a class="btn sm" href="../holdings/3.html#portfolio">Replace</a></td></tr>
+      
+        <tr class="ds-row" data-f-src="Portfolio loaded">
+          <td><a href="../holdings/9.html">Tapti Focused Equity Fund - Direct Plan - Growth</a><span class="sub">CAMS</span></td>
+          <td>Varma Ventures LLP</td>
+          <td class="num" data-v="5995256.10075082">₹59.95 L</td>
+          <td><span class="badge green">portfolio 30 Nov 2026</span><span class="sub">17 lines · uploaded</span></td>
+          <td><details class="ds-split" data-row-toggle><summary>L 44 · M 26 · S 25</summary>
+            <ul><li>Large 44%, mid 26%, small 25%</li><li>Global 5% · debt / cash 0%</li><li>REIT / InvIT 0% · gold / silver 0% · other 0%</li></ul></details></td>
+          <td class="right"><a class="btn sm" href="../holdings/9.html#portfolio">Replace</a></td></tr>
+      
+        <tr class="ds-row" data-f-src="Global equity">
+          <td><a href="../holdings/23.html">Pacific US Equity Fund of Fund - Direct Plan - Growth</a><span class="sub">CAMS</span></td>
+          <td>Aditi Varma</td>
+          <td class="num" data-v="5342964.176521859">₹53.43 L</td>
+          <td><span class="badge">global equity</span><span class="sub">counted as global, not split</span></td>
+          <td><details class="ds-split" data-row-toggle><summary>Global 100</summary>
+            <ul><li>Large 0%, mid 0%, small 0%</li><li>Global 100% · debt / cash 0%</li><li>REIT / InvIT 0% · gold / silver 0% · other 0%</li></ul></details></td>
+          <td class="right"></td></tr>
+      
+        <tr class="ds-row" data-f-src="Global equity">
+          <td><a href="../holdings/25.html">Atlas World Equity ETF (US listed)</a><span class="sub">Overseas broker</span></td>
+          <td>Rohan Varma</td>
+          <td class="num" data-v="3834947.3028741917">₹38.35 L</td>
+          <td><span class="badge">global equity</span><span class="sub">counted as global, not split</span></td>
+          <td><details class="ds-split" data-row-toggle><summary>Global 100</summary>
+            <ul><li>Large 0%, mid 0%, small 0%</li><li>Global 100% · debt / cash 0%</li><li>REIT / InvIT 0% · gold / silver 0% · other 0%</li></ul></details></td>
+          <td class="right"></td></tr>
+      
+        <tr class="ds-row" data-f-src="Portfolio loaded">
+          <td><a href="../holdings/8.html">Godavari Multi Cap Fund - Direct Plan - Growth</a><span class="sub">KFintech</span></td>
+          <td>Varma HUF</td>
+          <td class="num" data-v="3639794.042476">₹36.40 L</td>
+          <td><span class="badge green">portfolio 30 Nov 2026</span><span class="sub">16 lines · uploaded</span></td>
+          <td><details class="ds-split" data-row-toggle><summary>L 35 · M 33 · S 28</summary>
+            <ul><li>Large 35%, mid 33%, small 28%</li><li>Global 4% · debt / cash 0%</li><li>REIT / InvIT 0% · gold / silver 0% · other 0%</li></ul></details></td>
+          <td class="right"><a class="btn sm" href="../holdings/8.html#portfolio">Replace</a></td></tr>
+      
+        <tr class="ds-row" data-f-src="Listed share">
+          <td><a href="../holdings/37.html">Brahmaputra Consumer Ltd</a><span class="sub">Arcadia Securities</span></td>
+          <td>Rohan Varma</td>
+          <td class="num" data-v="3560836.2420761">₹35.61 L</td>
+          <td><span class="badge">listed share</span><span class="sub">the NSE lists give its market cap</span></td>
+          <td><details class="ds-split" data-row-toggle><summary>L 100 · M 0 · S 0</summary>
+            <ul><li>Large 100%, mid 0%, small 0%</li><li>Global 0% · debt / cash 0%</li><li>REIT / InvIT 0% · gold / silver 0% · other 0%</li></ul></details></td>
+          <td class="right"></td></tr>
+      
+        <tr class="ds-row" data-f-src="Portfolio loaded">
+          <td><a href="../holdings/4.html">Nilgiri Small Cap Fund - Direct Plan - Growth</a><span class="sub">CAMS</span></td>
+          <td>Aditi Varma</td>
+          <td class="num" data-v="3293462.60464458">₹32.93 L</td>
+          <td><span class="badge green">portfolio 30 Nov 2026</span><span class="sub">18 lines · uploaded</span></td>
+          <td><details class="ds-split" data-row-toggle><summary>L 38 · M 16 · S 41</summary>
+            <ul><li>Large 38%, mid 16%, small 41%</li><li>Global 6% · debt / cash 0%</li><li>REIT / InvIT 0% · gold / silver 0% · other 0%</li></ul></details></td>
+          <td class="right"><a class="btn sm" href="../holdings/4.html#portfolio">Replace</a></td></tr>
+      
+        <tr class="ds-row" data-f-src="Listed share">
+          <td><a href="../holdings/33.html">Sahyadri Bank Ltd</a><span class="sub">Arcadia Securities</span></td>
+          <td>Aditi Varma</td>
+          <td class="num" data-v="2722631.4599870997">₹27.23 L</td>
+          <td><span class="badge">listed share</span><span class="sub">the NSE lists give its market cap</span></td>
+          <td><details class="ds-split" data-row-toggle><summary>L 100 · M 0 · S 0</summary>
+            <ul><li>Large 100%, mid 0%, small 0%</li><li>Global 0% · debt / cash 0%</li><li>REIT / InvIT 0% · gold / silver 0% · other 0%</li></ul></details></td>
+          <td class="right"></td></tr>
+      
+        <tr class="ds-row" data-f-src="Global equity">
+          <td><a href="../holdings/24.html">Silk Route Emerging Markets Fund of Fund - Direct Growth</a><span class="sub">KFintech</span></td>
+          <td>Varma HUF</td>
+          <td class="num" data-v="2291025.5784306">₹22.91 L</td>
+          <td><span class="badge">global equity</span><span class="sub">counted as global, not split</span></td>
+          <td><details class="ds-split" data-row-toggle><summary>Global 100</summary>
+            <ul><li>Large 0%, mid 0%, small 0%</li><li>Global 100% · debt / cash 0%</li><li>REIT / InvIT 0% · gold / silver 0% · other 0%</li></ul></details></td>
+          <td class="right"></td></tr>
+      
+        <tr class="ds-row" data-f-src="Listed share">
+          <td><a href="../holdings/34.html">Deccan Infotech Ltd</a><span class="sub">Arcadia Securities</span></td>
+          <td>Rohan Varma</td>
+          <td class="num" data-v="2220123.71016444">₹22.20 L</td>
+          <td><span class="badge">listed share</span><span class="sub">the NSE lists give its market cap</span></td>
+          <td><details class="ds-split" data-row-toggle><summary>L 100 · M 0 · S 0</summary>
+            <ul><li>Large 100%, mid 0%, small 0%</li><li>Global 0% · debt / cash 0%</li><li>REIT / InvIT 0% · gold / silver 0% · other 0%</li></ul></details></td>
+          <td class="right"></td></tr>
+      
+        <tr class="ds-row" data-f-src="Listed share">
+          <td><a href="../holdings/35.html">Indus Valley Power Ltd</a><span class="sub">Arcadia Securities</span></td>
+          <td>Aditi Varma</td>
+          <td class="num" data-v="2204732.5200203597">₹22.05 L</td>
+          <td><span class="badge">listed share</span><span class="sub">the NSE lists give its market cap</span></td>
+          <td><details class="ds-split" data-row-toggle><summary>L 100 · M 0 · S 0</summary>
+            <ul><li>Large 100%, mid 0%, small 0%</li><li>Global 0% · debt / cash 0%</li><li>REIT / InvIT 0% · gold / silver 0% · other 0%</li></ul></details></td>
+          <td class="right"></td></tr>
+      
+        <tr class="ds-row" data-f-src="Listed share">
+          <td><a href="../holdings/36.html">Coromandel Motors Ltd</a><span class="sub">Arcadia Securities</span></td>
+          <td>Varma Ventures LLP</td>
+          <td class="num" data-v="1984858.42874074">₹19.85 L</td>
+          <td><span class="badge">listed share</span><span class="sub">the NSE lists give its market cap</span></td>
+          <td><details class="ds-split" data-row-toggle><summary>L 100 · M 0 · S 0</summary>
+            <ul><li>Large 100%, mid 0%, small 0%</li><li>Global 0% · debt / cash 0%</li><li>REIT / InvIT 0% · gold / silver 0% · other 0%</li></ul></details></td>
+          <td class="right"></td></tr>
+      
+        <tr class="ds-row" data-f-src="Listed share">
+          <td><a href="../holdings/39.html">Kutch Cement Ltd</a><span class="sub">Arcadia Securities</span></td>
+          <td>Aditi Varma</td>
+          <td class="num" data-v="1431327.7795306">₹14.31 L</td>
+          <td><span class="badge">listed share</span><span class="sub">the NSE lists give its market cap</span></td>
+          <td><details class="ds-split" data-row-toggle><summary>L 0 · M 100 · S 0</summary>
+            <ul><li>Large 0%, mid 100%, small 0%</li><li>Global 0% · debt / cash 0%</li><li>REIT / InvIT 0% · gold / silver 0% · other 0%</li></ul></details></td>
+          <td class="right"></td></tr>
+      
+        <tr class="ds-row" data-f-src="Portfolio loaded">
+          <td><a href="../holdings/10.html">Kaveri Nifty Next 50 Index Fund - Direct Plan - Growth</a><span class="sub">KFintech</span></td>
+          <td>Kiara Varma</td>
+          <td class="num" data-v="1163920.7043827001">₹11.64 L</td>
+          <td><span class="badge green">portfolio 30 Nov 2026</span><span class="sub">21 lines · uploaded</span></td>
+          <td><details class="ds-split" data-row-toggle><summary>L 35 · M 35 · S 27</summary>
+            <ul><li>Large 35%, mid 35%, small 27%</li><li>Global 3% · debt / cash 0%</li><li>REIT / InvIT 0% · gold / silver 0% · other 0%</li></ul></details></td>
+          <td class="right"><a class="btn sm" href="../holdings/10.html#portfolio">Replace</a></td></tr>
+      
+        <tr class="ds-row" data-f-src="Portfolio loaded">
+          <td><a href="../holdings/6.html">Ganga ELSS Tax Saver Fund - Direct Plan - Growth</a><span class="sub">CAMS</span></td>
+          <td>Rohan Varma</td>
+          <td class="num" data-v="1135341.5526045999">₹11.35 L</td>
+          <td><span class="badge green">portfolio 30 Nov 2026</span><span class="sub">17 lines · uploaded</span></td>
+          <td><details class="ds-split" data-row-toggle><summary>L 28 · M 32 · S 37</summary>
+            <ul><li>Large 28%, mid 32%, small 37%</li><li>Global 3% · debt / cash 0%</li><li>REIT / InvIT 0% · gold / silver 0% · other 0%</li></ul></details></td>
+          <td class="right"><a class="btn sm" href="../holdings/6.html#portfolio">Replace</a></td></tr>
+      
+        <tr class="ds-row" data-f-src="Listed share">
+          <td><a href="../holdings/38.html">Malabar Pharma Ltd</a><span class="sub">Arcadia Securities</span></td>
+          <td>Varma HUF</td>
+          <td class="num" data-v="772545.87005076">₹7.73 L</td>
+          <td><span class="badge">listed share</span><span class="sub">the NSE lists give its market cap</span></td>
+          <td><details class="ds-split" data-row-toggle><summary>L 0 · M 100 · S 0</summary>
+            <ul><li>Large 0%, mid 100%, small 0%</li><li>Global 0% · debt / cash 0%</li><li>REIT / InvIT 0% · gold / silver 0% · other 0%</li></ul></details></td>
+          <td class="right"></td></tr>
+      
+        <tr class="ds-row" data-f-src="Listed share">
+          <td><a href="../holdings/42.html">Thar Renewable Energy Ltd</a><span class="sub">Arcadia Securities</span></td>
+          <td>Aditi Varma</td>
+          <td class="num" data-v="645446.94120972">₹6.45 L</td>
+          <td><span class="badge">listed share</span><span class="sub">the NSE lists give its market cap</span></td>
+          <td><details class="ds-split" data-row-toggle><summary>L 0 · M 0 · S 100</summary>
+            <ul><li>Large 0%, mid 0%, small 100%</li><li>Global 0% · debt / cash 0%</li><li>REIT / InvIT 0% · gold / silver 0% · other 0%</li></ul></details></td>
+          <td class="right"></td></tr>
+      
+        <tr class="ds-row" data-f-src="Listed share">
+          <td><a href="../holdings/40.html">Vidarbha Steel Ltd</a><span class="sub">Arcadia Securities</span></td>
+          <td>Rohan Varma</td>
+          <td class="num" data-v="601404.49743022">₹6.01 L</td>
+          <td><span class="badge">listed share</span><span class="sub">the NSE lists give its market cap</span></td>
+          <td><details class="ds-split" data-row-toggle><summary>L 0 · M 0 · S 100</summary>
+            <ul><li>Large 0%, mid 0%, small 100%</li><li>Global 0% · debt / cash 0%</li><li>REIT / InvIT 0% · gold / silver 0% · other 0%</li></ul></details></td>
+          <td class="right"></td></tr>
+      
+        <tr class="ds-row" data-f-src="Listed share">
+          <td><a href="../holdings/41.html">Sundarban Chemicals Ltd</a><span class="sub">Arcadia Securities</span></td>
+          <td>Varma Ventures LLP</td>
+          <td class="num" data-v="558879.3421754399">₹5.59 L</td>
+          <td><span class="badge">listed share</span><span class="sub">the NSE lists give its market cap</span></td>
+          <td><details class="ds-split" data-row-toggle><summary>L 0 · M 0 · S 100</summary>
+            <ul><li>Large 0%, mid 0%, small 100%</li><li>Global 0% · debt / cash 0%</li><li>REIT / InvIT 0% · gold / silver 0% · other 0%</li></ul></details></td>
+          <td class="right"></td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+
+
+
+    </main>
+  </div>
+</div>
+
+
+<script src="../static/chart.umd.min.js"></script>
+<script src="../static/demo.js"></script>
+<script src="../static/app.js"></script>
+<script src="../static/driver.js"></script>
+<script src="../static/tour.js"></script>
+</body>
+</html>

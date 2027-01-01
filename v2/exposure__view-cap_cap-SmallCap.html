@@ -1,0 +1,623 @@
+
+<!doctype html>
+<html data-demo-static="1" data-demo-root=".." lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  
+  <title>Look-through &amp; equity exposure · Quantvero Portfolio</title>
+  <link rel="stylesheet" href="../static/app.css">
+  <link rel="stylesheet" href="../static/v2.css">
+  
+  <link rel="stylesheet" href="../static/v3_exec.css">
+  <link rel="stylesheet" href="../static/driver.css">
+  <link rel="stylesheet" href="../static/demo.css">
+  <link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
+</head>
+
+
+
+
+
+<body class="v2 v3 v3-light">
+<div class="v2-shell">
+  
+  <aside class="v2-side">
+    <a class="v2-brand" href="../v3/index.html" data-tour="brand"><span class="mark">Q</span>Quantvero Portfolio</a>
+    
+    <a class="v2-menu-btn no-print" href="#site-menu" role="button" aria-controls="site-menu" aria-expanded="false" data-site-menu-toggle>
+      <svg class="ico-open" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M3 5.5h14M3 10h14M3 14.5h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+      <svg class="ico-close" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+      <span>Menu</span><span class="count" aria-label="3 need review">3</span>
+    </a>
+    <div class="v2-side-menu" id="site-menu" data-site-menu>
+    <nav class="v2-nav" aria-label="Primary">
+      <div class="v2-nav-label">Core desk</div>
+      <a href="../v3/index.html" data-tour="nav-overview" class=""><span class="ico">◔</span>Overview &amp; alpha</a>
+      <a href="portfolio.html" data-tour="nav-holdings" class=""><span class="ico">▦</span>Holdings explorer</a>
+
+      <div class="v2-nav-label">Intelligence</div>
+      
+      
+      <a href="exposure__view-summary.html" class=""><span class="ico">⌬</span>Risk &amp; look-through</a>
+      <div class="v2-subnav">
+        <a href="exposure__view-stock.html" class="on">By stock &amp; sector</a>
+        <a href="exposure__view-overlap.html" class="">Overlap &amp; managers</a>
+        <a href="../allocation.html" class="">Allocation &amp; IPS</a>
+        <a href="advisor.html" class="">Advisor scorecard</a>
+      </div>
+      
+      <a href="../versus-benchmark.html" data-tour="nav-versus" class=""><span class="ico">↗</span>Versus benchmark</a>
+      
+      <a href="../v3/years.html" data-tour="nav-years" class=""><span class="ico">▥</span>Year by year</a>
+      
+      <a href="../review-list.html" data-tour="nav-review-list" class="">
+        <span class="ico">⚑</span>Review list
+        <span class="count" title="2 holding(s) to discuss">2</span>
+      </a>
+      
+      <a href="../what-if.html" data-tour="nav-what-if" class=""><span class="ico">⇄</span>What-if scenario</a>
+
+      <a href="reports.html" data-tour="nav-reports" class=""><span class="ico">▤</span>Tax &amp; reports</a>
+      <div class="v2-subnav">
+        <a href="../tax.html" class="">Tax harvesting</a>
+        
+        <a href="reports/cg_summary.html" class="">Capital gains</a>
+        <a href="reports/xirr.html" class="">XIRR &amp; cashflows</a>
+        <a href="reports/income.html" class="">Income &amp; dividends</a>
+        <a href="payouts.html" class="">Payouts</a>
+        
+        <a href="../v3/index.html#growth">Net worth history</a>
+        <a href="../redemptions.html" class="">Redemptions</a>
+        <a href="alternates.html" class="">Alternates &amp; statements</a>
+      </div>
+
+      <div class="v2-nav-label">Back office</div>
+      <a href="../review.html" data-tour="nav-hygiene" class="">
+        <span class="ico">✓</span>Data hygiene
+        <span class="count" title="3 item(s) need your input">3</span>
+      </a>
+      <div class="v2-subnav">
+        <a href="../transactions.html" class="">Transactions</a>
+        <a href="../import.html" class="">Import &amp; reconcile</a>
+        <a href="../lookthrough/sources.html" class="">Data &amp; sources</a>
+        
+        <a href="advisors.html" class="">Manage advisors</a>
+        
+        
+        <a href="../due-dates.html" class="">Due dates</a>
+        
+        <a href="../settings.html" data-tour="nav-settings" class="">Settings &amp; health</a>
+      </div>
+    </nav>
+    
+    
+    <div class="v2-ticker" data-ticker>
+      
+      <div class="tick" data-tick title="BSE Sensex: 31 Dec 2026">
+        <div><div class="name">BSE Sensex</div><span class="asof">31 Dec 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty 50 TRI: 31 Dec 2026">
+        <div><div class="name">Nifty 50 TRI</div><span class="asof">31 Dec 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty 500 TRI: 31 Dec 2026">
+        <div><div class="name">Nifty 500 TRI</div><span class="asof">31 Dec 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty Midcap 150 TRI: 31 Dec 2026">
+        <div><div class="name">Nifty Midcap 150 TRI</div><span class="asof">31 Dec 2026</span></div>
+        <span class="pill neg">▼ 0.84%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty Smallcap 250 TRI: 31 Dec 2026">
+        <div><div class="name">Nifty Smallcap 250 TRI</div><span class="asof">31 Dec 2026</span></div>
+        <span class="pill neg">▼ 1.82%</span>
+      </div>
+      
+      <div class="nav"><button type="button" data-tick-step="-1" aria-label="Previous index">‹</button><button type="button" data-tick-step="1" aria-label="Next index">›</button></div>
+    </div>
+    
+    <div class="v2-side-foot">
+      <span>Demo viewer</span>
+      <div>
+        <button type="button" class="v2-side-tour" data-tour-start>Take the tour</button>
+        <a href="../account.html">Account</a>
+      </div>
+    </div>
+    <a class="v2-menu-close" href="#" data-site-menu-close>Close menu</a>
+    </div>
+  </aside>
+  <div class="v2-main">
+    <header class="v2-top">
+      <form class="search-box desk-search" method="get" action="portfolio.html" data-demo-action="/v2/portfolio" role="search" data-desk-search>
+        <label class="sr-only" for="desk-search-q">Search your book</label>
+        <input id="desk-search-q" type="search" name="q" value=""
+               placeholder="Search name, ISIN, code, entity…"
+               aria-label="Search holdings, ISINs, codes or entities"
+               aria-autocomplete="list" aria-controls="desk-search-results" aria-expanded="false"
+               autocomplete="off" spellcheck="false" data-desk-search-input>
+        <div id="desk-search-results" class="desk-search-results" role="listbox" hidden></div>
+        <kbd class="desk-search-hint" aria-hidden="true">/</kbd>
+      </form>
+      <button type="button" class="btn tour-header-btn no-print" data-tour-start title="Product walkthrough">Take the 60-second tour</button>
+      <div class="spacer"></div>
+      
+      <a class="hygiene-pill" href="../review.html" title="3 item(s) need your input">
+        <span>⚠ 3<span class="hp-words"> need review</span></span>
+        <span class="go">→</span>
+      </a>
+      
+      
+      <a class="price-strip is-late" href="../settings.html#prices" title="Every day at 07:30 and 23:15 IST. 23:15: the day&#39;s mutual fund NAVs (AMFI publishes them by about 23:00) and NSE / BSE closing prices; 07:30: catches anything published late. Weekends and holidays keep the last price.">
+        <span class="dot-inline red"></span>NAV 31 Dec 2026<span class="ps-next"> · next today 23:15</span></a>
+      
+      <form method="post" action="../self-hosted.html" data-demo-action="/v2/prefs" class="no-print">
+        <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="next" value="/v2/exposure?view=cap&amp;cap=SmallCap">
+        <input type="hidden" name="privacy" value="1">
+        <button class="btn" type="submit" title="Hide rupee amounts for screen sharing">Hide ₹</button>
+      </form>
+      <details class="v2-pick no-print">
+        <summary class="btn primary">+ Add</summary>
+        <div class="menu wide">
+          <a href="../holdings/new.html">+ New holding</a>
+          <a href="../transactions.html#add">⇄ Record transaction / CSV</a>
+          <a href="../import.html">⇩ Import sheet</a>
+          <a href="../export.xlsx">📊 Export workbook</a>
+        </div>
+      </details>
+      
+      <form method="post" action="../self-hosted.html" data-demo-action="/v2/prefs" class="no-print">
+  <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="next" value="/v2/exposure?view=cap&amp;cap=SmallCap">
+  <input type="hidden" name="detail" value="1">
+  <button class="btn" type="submit" title="Show codes, sources, ratios and the notes under each name">Details</button>
+</form>
+      <a class="avatar" href="../account.html" title="Account &amp; security">D</a>
+    </header>
+    <main class="v2-content v2-record">
+      <div class="demo-ribbon no-print" role="note">
+  <span class="demo-tag">Demo</span>
+  <span>A made-up family portfolio. Names, prices and index levels are simulated, rebuilt 01 Jan 2027. Read-only: changes are not saved.</span>
+  <a class="demo-version" href="https://github.com/quantvero/portfolio-demo/blob/main/CHANGELOG.md" rel="noopener">v1.20.1 · what's new</a>
+  <a href="https://github.com/quantvero/portfolio-demo#self-hosting" rel="noopener">Get the self-hosted version →</a>
+</div>
+      
+        
+      
+      
+      
+      
+      
+<div class="v2-head">
+  <div><h1>Look-through &amp; equity exposure</h1><p>What the family owns underneath its stocks, ETFs and mutual funds (each fund's latest portfolio). Worked out from today's holdings: <span class="cb-dates">values 31 Dec 2026 · fund portfolios 30 Nov 2026 · NSE lists 30 Nov 2026</span>.</p></div>
+</div>
+<nav class="tabs" aria-label="Look-through">
+  <a href="exposure__view-stock.html" class="">By stock</a>
+  <a href="exposure__view-sector.html" class="">By sector</a>
+  <a href="exposure__view-cap.html" class="active">By market cap</a>
+  
+  <a href="exposure__view-summary.html" class="">Summary</a>
+  <a href="exposure__view-overlap.html" class="">Overlap</a>
+  <a href="exposure__view-fund-houses.html" class="">Fund houses</a>
+  <a href="exposure__view-managers.html" class="">Managers</a>
+  <a href="exposure__view-active-passive.html" class="">Active vs passive</a>
+</nav>
+
+<p class="muted lt-plan">Next automatic refresh: <strong>07 Jan 2027</strong> (next on 07 Jan 2027). <a href="../settings.html#lookthrough">Change the schedule</a> · <a href="../lookthrough/sources.html">Data &amp; sources</a></p>
+
+
+
+<div class="v2-card flush" id="drill">
+  <div class="v2-card-head"><div><h2>Small cap</h2>
+    <span class="sub">14 holdings · ₹2,76,40,891, 26.24% of Indian equity, 27.2% of large, mid and small cap</span>
+</div>
+    <a class="btn sm no-print" href="exposure__view-cap.html">Close</a></div>
+  
+  <div class="v2-drill-body">
+<div class="cb" data-cb data-cb-total="27640890.66">
+  <div class="cb-bar">
+    <div class="cb-tabs" role="tablist" aria-label="Small cap: breakup">
+      <button type="button" role="tab" id="cb-drill-smallcap-t-fund" aria-controls="cb-drill-smallcap-p-fund" aria-selected="true" data-cb-tab="fund">By fund</button><button type="button" role="tab" id="cb-drill-smallcap-t-stock" aria-controls="cb-drill-smallcap-p-stock" aria-selected="false" tabindex="-1" data-cb-tab="stock">By stock</button>
+    </div>
+    
+    <div class="cb-ents" role="group" aria-label="Entity">
+      <button type="button" class="cb-ent" aria-pressed="true" data-cb-ent="">All</button><button type="button" class="cb-ent" aria-pressed="false" data-cb-ent="Aditi Varma">Aditi Varma</button><button type="button" class="cb-ent" aria-pressed="false" data-cb-ent="Kiara Varma">Kiara Varma</button><button type="button" class="cb-ent" aria-pressed="false" data-cb-ent="Rohan Varma">Rohan Varma</button><button type="button" class="cb-ent" aria-pressed="false" data-cb-ent="Varma Family Trust">Varma Family Trust</button><button type="button" class="cb-ent" aria-pressed="false" data-cb-ent="Varma HUF">Varma HUF</button><button type="button" class="cb-ent" aria-pressed="false" data-cb-ent="Varma Ventures LLP">Varma Ventures LLP</button>
+    </div>
+    
+  </div>
+  
+  
+  <p class="cb-ent-total" data-cb-ent-total="Aditi Varma" hidden><strong>Aditi Varma</strong>: 3 holdings · <strong>₹60.49 L</strong> · 21.9% of small cap</p>
+  
+  <p class="cb-ent-total" data-cb-ent-total="Kiara Varma" hidden><strong>Kiara Varma</strong>: 1 holding · <strong>₹3.13 L</strong> · 1.1% of small cap</p>
+  
+  <p class="cb-ent-total" data-cb-ent-total="Rohan Varma" hidden><strong>Rohan Varma</strong>: 4 holdings · <strong>₹75.85 L</strong> · 27.4% of small cap</p>
+  
+  <p class="cb-ent-total" data-cb-ent-total="Varma Family Trust" hidden><strong>Varma Family Trust</strong>: 2 holdings · <strong>₹71.08 L</strong> · 25.7% of small cap</p>
+  
+  <p class="cb-ent-total" data-cb-ent-total="Varma HUF" hidden><strong>Varma HUF</strong>: 2 holdings · <strong>₹45.34 L</strong> · 16.4% of small cap</p>
+  
+  <p class="cb-ent-total" data-cb-ent-total="Varma Ventures LLP" hidden><strong>Varma Ventures LLP</strong>: 2 holdings · <strong>₹20.52 L</strong> · 7.4% of small cap</p>
+  
+  <div role="tabpanel" id="cb-drill-smallcap-p-fund" aria-labelledby="cb-drill-smallcap-t-fund" data-cb-panel="fund">
+    <div class="table-wrap"><table class="data cb-table" data-nosort data-nofilter>
+      <thead><tr><th>Holding</th><th class="num">Value</th><th class="num" title="The share of its portfolio in small cap">Small cap share</th><th class="num">In small cap</th><th class="num">% of small cap</th></tr></thead>
+      <tbody>
+      
+        <tr data-cb-row data-ent="Varma Family Trust" data-amount="4328815.68">
+          <td><a href="../holdings/5.html">Kaveri Nifty 50 Index Fund - Direct Plan - Growth</a><span class="sub keep">Varma Family Trust · KFintech</span></td>
+          <td class="num">₹2.03 Cr</td><td class="num"><span class="nowrap">21.3%</span></td>
+          <td class="num"><strong><span class="nowrap">₹43.29 L</span></strong></td><td class="num">15.7%</td></tr>
+      
+        <tr data-cb-row data-ent="Aditi Varma" data-amount="4049040.46">
+          <td><a href="../holdings/1.html">Aravalli Flexi Cap Fund - Direct Plan - Growth</a><span class="sub keep">Aditi Varma · CAMS</span></td>
+          <td class="num">₹1.62 Cr</td><td class="num"><span class="nowrap">25.0%</span></td>
+          <td class="num"><strong><span class="nowrap">₹40.49 L</span></strong></td><td class="num">14.6%</td></tr>
+      
+        <tr data-cb-row data-ent="Varma HUF" data-amount="3522097.50">
+          <td><a href="../holdings/3.html">Konark Mid Cap Fund - Direct Plan - Growth</a><span class="sub keep">Varma HUF · CAMS</span></td>
+          <td class="num">₹71.46 L</td><td class="num"><span class="nowrap">49.3%</span></td>
+          <td class="num"><strong><span class="nowrap">₹35.22 L</span></strong></td><td class="num">12.7%</td></tr>
+      
+        <tr data-cb-row data-ent="Rohan Varma" data-amount="3519465.63">
+          <td><a href="../holdings/2.html">Sahyadri Large Cap Fund - Direct Plan - Growth</a><span class="sub keep">Rohan Varma · KFintech</span></td>
+          <td class="num">₹1.07 Cr</td><td class="num"><span class="nowrap">32.7%</span></td>
+          <td class="num"><strong><span class="nowrap">₹35.19 L</span></strong></td><td class="num">12.7%</td></tr>
+      
+        <tr data-cb-row data-ent="Rohan Varma" data-amount="3040363.01">
+          <td><a href="../holdings/11.html">Western Ghats Value Portfolio (PMS)</a><span class="sub keep">Rohan Varma · Arcadia Custody · <span class="cb-est">estimated</span> no portfolio loaded, split used 42 / 29 / 29 from its Market-cap field: MultiCap</span></td>
+          <td class="num">₹1.05 Cr</td><td class="num cb-wrap">about <span class="nowrap">29.0%</span></td>
+          <td class="num cb-wrap"><strong>about <span class="nowrap">₹30.40 L</span></strong></td><td class="num">11.0%</td></tr>
+      
+        <tr data-cb-row data-ent="Varma Family Trust" data-amount="2779545.38">
+          <td><a href="../holdings/7.html">Vindhya Value Fund - Direct Plan - Growth</a><span class="sub keep">Varma Family Trust · CAMS</span></td>
+          <td class="num">₹75.46 L</td><td class="num"><span class="nowrap">36.8%</span></td>
+          <td class="num"><strong><span class="nowrap">₹27.80 L</span></strong></td><td class="num">10.1%</td></tr>
+      
+        <tr data-cb-row data-ent="Varma Ventures LLP" data-amount="1492818.77">
+          <td><a href="../holdings/9.html">Tapti Focused Equity Fund - Direct Plan - Growth</a><span class="sub keep">Varma Ventures LLP · CAMS</span></td>
+          <td class="num">₹59.95 L</td><td class="num"><span class="nowrap">24.9%</span></td>
+          <td class="num"><strong><span class="nowrap">₹14.93 L</span></strong></td><td class="num">5.4%</td></tr>
+      
+        <tr data-cb-row data-ent="Aditi Varma" data-amount="1354601.17">
+          <td><a href="../holdings/4.html">Nilgiri Small Cap Fund - Direct Plan - Growth</a><span class="sub keep">Aditi Varma · CAMS</span></td>
+          <td class="num">₹32.93 L</td><td class="num"><span class="nowrap">41.1%</span></td>
+          <td class="num"><strong><span class="nowrap">₹13.55 L</span></strong></td><td class="num">4.9%</td></tr>
+      
+        <tr data-cb-row data-ent="Varma HUF" data-amount="1012226.72">
+          <td><a href="../holdings/8.html">Godavari Multi Cap Fund - Direct Plan - Growth</a><span class="sub keep">Varma HUF · KFintech</span></td>
+          <td class="num">₹36.40 L</td><td class="num"><span class="nowrap">27.8%</span></td>
+          <td class="num"><strong><span class="nowrap">₹10.12 L</span></strong></td><td class="num">3.7%</td></tr>
+      
+        <tr data-cb-row data-ent="Aditi Varma" data-amount="645446.94">
+          <td><a href="../holdings/42.html">Thar Renewable Energy Ltd</a><span class="sub keep">Aditi Varma · Arcadia Securities</span></td>
+          <td class="num">₹6.45 L</td><td class="num"><span class="nowrap">100.0%</span></td>
+          <td class="num"><strong><span class="nowrap">₹6.45 L</span></strong></td><td class="num">2.3%</td></tr>
+      
+        <tr data-cb-row data-ent="Rohan Varma" data-amount="601404.50" data-cb-extra hidden>
+          <td><a href="../holdings/40.html">Vidarbha Steel Ltd</a><span class="sub keep">Rohan Varma · Arcadia Securities</span></td>
+          <td class="num">₹6.01 L</td><td class="num"><span class="nowrap">100.0%</span></td>
+          <td class="num"><strong><span class="nowrap">₹6.01 L</span></strong></td><td class="num">2.2%</td></tr>
+      
+        <tr data-cb-row data-ent="Varma Ventures LLP" data-amount="558879.34" data-cb-extra hidden>
+          <td><a href="../holdings/41.html">Sundarban Chemicals Ltd</a><span class="sub keep">Varma Ventures LLP · Arcadia Securities</span></td>
+          <td class="num">₹5.59 L</td><td class="num"><span class="nowrap">100.0%</span></td>
+          <td class="num"><strong><span class="nowrap">₹5.59 L</span></strong></td><td class="num">2.0%</td></tr>
+      
+        <tr data-cb-row data-ent="Rohan Varma" data-amount="423440.06" data-cb-extra hidden>
+          <td><a href="../holdings/6.html">Ganga ELSS Tax Saver Fund - Direct Plan - Growth</a><span class="sub keep">Rohan Varma · CAMS</span></td>
+          <td class="num">₹11.35 L</td><td class="num"><span class="nowrap">37.3%</span></td>
+          <td class="num"><strong><span class="nowrap">₹4.23 L</span></strong></td><td class="num">1.5%</td></tr>
+      
+        <tr data-cb-row data-ent="Kiara Varma" data-amount="312745.49" data-cb-extra hidden>
+          <td><a href="../holdings/10.html">Kaveri Nifty Next 50 Index Fund - Direct Plan - Growth</a><span class="sub keep">Kiara Varma · KFintech</span></td>
+          <td class="num">₹11.64 L</td><td class="num"><span class="nowrap">26.9%</span></td>
+          <td class="num"><strong><span class="nowrap">₹3.13 L</span></strong></td><td class="num">1.1%</td></tr>
+      
+      
+        <tr class="cb-more-row" data-cb-more-row><td colspan="3"><button type="button" class="linkish" data-cb-more>4 more holdings</button></td>
+          <td class="num">₹18.96 L</td><td class="num">6.9%</td></tr>
+      
+      
+      </tbody>
+      <tfoot>
+        <tr class="cb-shown" data-cb-shown hidden><th scope="row" colspan="3">Shown: <span data-cb-shown-n></span></th><td class="num" data-cb-shown-v></td><td class="num" data-cb-shown-p></td></tr>
+        <tr><th scope="row" colspan="3">Total, equal to the Small cap row</th><td class="num"><strong>₹2.76 Cr</strong></td><td class="num">100%</td></tr>
+      </tfoot>
+    </table></div>
+  </div>
+  
+  <div role="tabpanel" id="cb-drill-smallcap-p-stock" aria-labelledby="cb-drill-smallcap-t-stock" data-cb-panel="stock" data-cb-by-ent hidden>
+    <div class="table-wrap"><table class="data cb-table" data-nosort data-nofilter>
+      <thead><tr><th>Stock</th><th class="num">Look-through value</th><th class="num">% of small cap</th></tr></thead>
+      <tbody data-cb-stocks="">
+
+  <tr><td><a href="exposure__view-stock_isin-INEZ68D01017.html#drill">Sundarban Chemicals Ltd</a><span class="sub keep">Chemicals · held via 10 holdings</span></td>
+    <td class="num">₹53.12 L</td><td class="num">19.2%</td></tr>
+
+  <tr><td><a href="exposure__view-stock_isin-INEZ69D01015.html#drill">Thar Renewable Energy Ltd</a><span class="sub keep">Power · held via 8 holdings</span></td>
+    <td class="num">₹38.14 L</td><td class="num">13.8%</td></tr>
+
+  <tr><td><a href="exposure__view-stock_isin-INEZ78D01016.html#drill">Sunderbani Textiles Ltd</a><span class="sub keep">Textiles · held via 8 holdings</span></td>
+    <td class="num">₹32.37 L</td><td class="num">11.7%</td></tr>
+
+  <tr><td><a href="exposure__view-stock_isin-INEZ75D01012.html#drill">Chilika Foods Ltd</a><span class="sub keep">Food Products · held via 6 holdings</span></td>
+    <td class="num">₹27.59 L</td><td class="num">10.0%</td></tr>
+
+  <tr><td><a href="exposure__view-stock_isin-INEZ83D01016.html#drill">Rann Realty Ltd</a><span class="sub keep">Realty · held via 7 holdings</span></td>
+    <td class="num">₹27.34 L</td><td class="num">9.9%</td></tr>
+
+  <tr><td><a href="exposure__view-stock_isin-INEZ67D01019.html#drill">Vidarbha Steel Ltd</a><span class="sub keep">Ferrous Metals · held via 7 holdings</span></td>
+    <td class="num">₹27.31 L</td><td class="num">9.9%</td></tr>
+
+  <tr><td><a href="exposure__view-stock_isin-INEZ71D01011.html#drill">Lakshadweep Telecom Ltd</a><span class="sub keep">Telecom · held via 7 holdings</span></td>
+    <td class="num">₹22.08 L</td><td class="num">8.0%</td></tr>
+
+  <tr><td><a href="exposure__view-stock_isin-INEZ15D01018.html#drill">Thar Renewable Energy Ltd</a><span class="sub keep">Power · held via 1 holding</span></td>
+    <td class="num">₹6.45 L</td><td class="num">2.3%</td></tr>
+
+  <tr><td><a href="exposure__view-stock_isin-INEZ13D01013.html#drill">Vidarbha Steel Ltd</a><span class="sub keep">Ferrous Metals · held via 1 holding</span></td>
+    <td class="num">₹6.01 L</td><td class="num">2.2%</td></tr>
+
+  <tr><td><a href="exposure__view-stock_isin-INEZ14D01011.html#drill">Sundarban Chemicals Ltd</a><span class="sub keep">Chemicals · held via 1 holding</span></td>
+    <td class="num">₹5.59 L</td><td class="num">2.0%</td></tr>
+
+
+<tr><td class="muted">No stock list: Western Ghats Value Portfolio (PMS) split by an estimate</td><td class="num">₹30.40 L</td><td class="num">11.0%</td></tr>
+</tbody>
+      <tbody data-cb-stocks="Aditi Varma" hidden>
+
+  <tr><td><a href="../self-hosted.html#drill">Chilika Foods Ltd</a><span class="sub keep">Food Products · held via 2 holdings</span></td>
+    <td class="num">₹13.83 L</td><td class="num">5.0%</td></tr>
+
+  <tr><td><a href="../self-hosted.html#drill">Rann Realty Ltd</a><span class="sub keep">Realty · held via 2 holdings</span></td>
+    <td class="num">₹12.25 L</td><td class="num">4.4%</td></tr>
+
+  <tr><td><a href="../self-hosted.html#drill">Sundarban Chemicals Ltd</a><span class="sub keep">Chemicals · held via 2 holdings</span></td>
+    <td class="num">₹12.08 L</td><td class="num">4.4%</td></tr>
+
+  <tr><td><a href="../self-hosted.html#drill">Vidarbha Steel Ltd</a><span class="sub keep">Ferrous Metals · held via 2 holdings</span></td>
+    <td class="num">₹10.07 L</td><td class="num">3.6%</td></tr>
+
+  <tr><td><a href="../self-hosted.html#drill">Thar Renewable Energy Ltd</a><span class="sub keep">Power · held via 1 holding</span></td>
+    <td class="num">₹6.45 L</td><td class="num">2.3%</td></tr>
+
+  <tr><td><a href="../self-hosted.html#drill">Sunderbani Textiles Ltd</a><span class="sub keep">Textiles · held via 1 holding</span></td>
+    <td class="num">₹1.99 L</td><td class="num">0.7%</td></tr>
+
+  <tr><td><a href="../self-hosted.html#drill">Thar Renewable Energy Ltd</a><span class="sub keep">Power · held via 1 holding</span></td>
+    <td class="num">₹1.95 L</td><td class="num">0.7%</td></tr>
+
+  <tr><td><a href="../self-hosted.html#drill">Lakshadweep Telecom Ltd</a><span class="sub keep">Telecom · held via 1 holding</span></td>
+    <td class="num">₹1.88 L</td><td class="num">0.7%</td></tr>
+
+
+
+</tbody><tbody data-cb-stocks="Kiara Varma" hidden>
+
+  <tr><td><a href="../self-hosted.html#drill">Rann Realty Ltd</a><span class="sub keep">Realty · held via 1 holding</span></td>
+    <td class="num">₹99,050</td><td class="num">0.4%</td></tr>
+
+  <tr><td><a href="../self-hosted.html#drill">Thar Renewable Energy Ltd</a><span class="sub keep">Power · held via 1 holding</span></td>
+    <td class="num">₹72,396</td><td class="num">0.3%</td></tr>
+
+  <tr><td><a href="../self-hosted.html#drill">Sundarban Chemicals Ltd</a><span class="sub keep">Chemicals · held via 1 holding</span></td>
+    <td class="num">₹54,122</td><td class="num">0.2%</td></tr>
+
+  <tr><td><a href="../self-hosted.html#drill">Vidarbha Steel Ltd</a><span class="sub keep">Ferrous Metals · held via 1 holding</span></td>
+    <td class="num">₹35,732</td><td class="num">0.1%</td></tr>
+
+  <tr><td><a href="../self-hosted.html#drill">Lakshadweep Telecom Ltd</a><span class="sub keep">Telecom · held via 1 holding</span></td>
+    <td class="num">₹31,309</td><td class="num">0.1%</td></tr>
+
+  <tr><td><a href="../self-hosted.html#drill">Sunderbani Textiles Ltd</a><span class="sub keep">Textiles · held via 1 holding</span></td>
+    <td class="num">₹20,136</td><td class="num">0.1%</td></tr>
+
+
+
+</tbody><tbody data-cb-stocks="Rohan Varma" hidden>
+
+  <tr><td><a href="../self-hosted.html#drill">Sundarban Chemicals Ltd</a><span class="sub keep">Chemicals · held via 2 holdings</span></td>
+    <td class="num">₹12.61 L</td><td class="num">4.6%</td></tr>
+
+  <tr><td><a href="../self-hosted.html#drill">Lakshadweep Telecom Ltd</a><span class="sub keep">Telecom · held via 2 holdings</span></td>
+    <td class="num">₹10.93 L</td><td class="num">4.0%</td></tr>
+
+  <tr><td><a href="../self-hosted.html#drill">Sunderbani Textiles Ltd</a><span class="sub keep">Textiles · held via 2 holdings</span></td>
+    <td class="num">₹8.82 L</td><td class="num">3.2%</td></tr>
+
+  <tr><td><a href="../self-hosted.html#drill">Vidarbha Steel Ltd</a><span class="sub keep">Ferrous Metals · held via 1 holding</span></td>
+    <td class="num">₹6.01 L</td><td class="num">2.2%</td></tr>
+
+  <tr><td><a href="../self-hosted.html#drill">Rann Realty Ltd</a><span class="sub keep">Realty · held via 2 holdings</span></td>
+    <td class="num">₹3.37 L</td><td class="num">1.2%</td></tr>
+
+  <tr><td><a href="../self-hosted.html#drill">Thar Renewable Energy Ltd</a><span class="sub keep">Power · held via 1 holding</span></td>
+    <td class="num">₹3.01 L</td><td class="num">1.1%</td></tr>
+
+  <tr><td><a href="../self-hosted.html#drill">Chilika Foods Ltd</a><span class="sub keep">Food Products · held via 1 holding</span></td>
+    <td class="num">₹38,711</td><td class="num">0.1%</td></tr>
+
+  <tr><td><a href="../self-hosted.html#drill">Vidarbha Steel Ltd</a><span class="sub keep">Ferrous Metals · held via 1 holding</span></td>
+    <td class="num">₹31,332</td><td class="num">0.1%</td></tr>
+
+
+<tr><td class="muted">No stock list: Western Ghats Value Portfolio (PMS) split by an estimate</td><td class="num">₹30.40 L</td><td class="num">11.0%</td></tr>
+</tbody><tbody data-cb-stocks="Varma Family Trust" hidden>
+
+  <tr><td><a href="../self-hosted.html#drill">Thar Renewable Energy Ltd</a><span class="sub keep">Power · held via 2 holdings</span></td>
+    <td class="num">₹19.77 L</td><td class="num">7.2%</td></tr>
+
+  <tr><td><a href="../self-hosted.html#drill">Sunderbani Textiles Ltd</a><span class="sub keep">Textiles · held via 2 holdings</span></td>
+    <td class="num">₹16.47 L</td><td class="num">6.0%</td></tr>
+
+  <tr><td><a href="../self-hosted.html#drill">Sundarban Chemicals Ltd</a><span class="sub keep">Chemicals · held via 2 holdings</span></td>
+    <td class="num">₹15.03 L</td><td class="num">5.4%</td></tr>
+
+  <tr><td><a href="../self-hosted.html#drill">Vidarbha Steel Ltd</a><span class="sub keep">Ferrous Metals · held via 1 holding</span></td>
+    <td class="num">₹7.69 L</td><td class="num">2.8%</td></tr>
+
+  <tr><td><a href="../self-hosted.html#drill">Lakshadweep Telecom Ltd</a><span class="sub keep">Telecom · held via 1 holding</span></td>
+    <td class="num">₹4.93 L</td><td class="num">1.8%</td></tr>
+
+  <tr><td><a href="../self-hosted.html#drill">Chilika Foods Ltd</a><span class="sub keep">Food Products · held via 1 holding</span></td>
+    <td class="num">₹3.88 L</td><td class="num">1.4%</td></tr>
+
+  <tr><td><a href="../self-hosted.html#drill">Rann Realty Ltd</a><span class="sub keep">Realty · held via 1 holding</span></td>
+    <td class="num">₹3.32 L</td><td class="num">1.2%</td></tr>
+
+
+
+</tbody><tbody data-cb-stocks="Varma HUF" hidden>
+
+  <tr><td><a href="../self-hosted.html#drill">Thar Renewable Energy Ltd</a><span class="sub keep">Power · held via 2 holdings</span></td>
+    <td class="num">₹10.38 L</td><td class="num">3.8%</td></tr>
+
+  <tr><td><a href="../self-hosted.html#drill">Chilika Foods Ltd</a><span class="sub keep">Food Products · held via 2 holdings</span></td>
+    <td class="num">₹9.50 L</td><td class="num">3.4%</td></tr>
+
+  <tr><td><a href="../self-hosted.html#drill">Sundarban Chemicals Ltd</a><span class="sub keep">Chemicals · held via 2 holdings</span></td>
+    <td class="num">₹7.66 L</td><td class="num">2.8%</td></tr>
+
+  <tr><td><a href="../self-hosted.html#drill">Rann Realty Ltd</a><span class="sub keep">Realty · held via 1 holding</span></td>
+    <td class="num">₹7.42 L</td><td class="num">2.7%</td></tr>
+
+  <tr><td><a href="../self-hosted.html#drill">Lakshadweep Telecom Ltd</a><span class="sub keep">Telecom · held via 2 holdings</span></td>
+    <td class="num">₹4.03 L</td><td class="num">1.5%</td></tr>
+
+  <tr><td><a href="../self-hosted.html#drill">Vidarbha Steel Ltd</a><span class="sub keep">Ferrous Metals · held via 1 holding</span></td>
+    <td class="num">₹3.87 L</td><td class="num">1.4%</td></tr>
+
+  <tr><td><a href="../self-hosted.html#drill">Sunderbani Textiles Ltd</a><span class="sub keep">Textiles · held via 1 holding</span></td>
+    <td class="num">₹2.48 L</td><td class="num">0.9%</td></tr>
+
+
+
+</tbody><tbody data-cb-stocks="Varma Ventures LLP" hidden>
+
+  <tr><td><a href="../self-hosted.html#drill">Sundarban Chemicals Ltd</a><span class="sub keep">Chemicals · held via 1 holding</span></td>
+    <td class="num">₹5.59 L</td><td class="num">2.0%</td></tr>
+
+  <tr><td><a href="../self-hosted.html#drill">Sundarban Chemicals Ltd</a><span class="sub keep">Chemicals · held via 1 holding</span></td>
+    <td class="num">₹5.20 L</td><td class="num">1.9%</td></tr>
+
+  <tr><td><a href="../self-hosted.html#drill">Vidarbha Steel Ltd</a><span class="sub keep">Ferrous Metals · held via 1 holding</span></td>
+    <td class="num">₹5.01 L</td><td class="num">1.8%</td></tr>
+
+  <tr><td><a href="../self-hosted.html#drill">Sunderbani Textiles Ltd</a><span class="sub keep">Textiles · held via 1 holding</span></td>
+    <td class="num">₹2.40 L</td><td class="num">0.9%</td></tr>
+
+  <tr><td><a href="../self-hosted.html#drill">Thar Renewable Energy Ltd</a><span class="sub keep">Power · held via 1 holding</span></td>
+    <td class="num">₹2.31 L</td><td class="num">0.8%</td></tr>
+
+
+
+</tbody>
+      <tfoot>
+        
+        <tr class="cb-shown" data-cb-stocks-shown="Aditi Varma" hidden><th scope="row">Shown: 8 stocks of Aditi Varma</th><td class="num">₹60.49 L</td><td class="num">21.9%</td></tr>
+        
+        <tr class="cb-shown" data-cb-stocks-shown="Kiara Varma" hidden><th scope="row">Shown: 6 stocks of Kiara Varma</th><td class="num">₹3.13 L</td><td class="num">1.1%</td></tr>
+        
+        <tr class="cb-shown" data-cb-stocks-shown="Rohan Varma" hidden><th scope="row">Shown: 8 stocks of Rohan Varma and what has no stock list</th><td class="num">₹75.85 L</td><td class="num">27.4%</td></tr>
+        
+        <tr class="cb-shown" data-cb-stocks-shown="Varma Family Trust" hidden><th scope="row">Shown: 7 stocks of Varma Family Trust</th><td class="num">₹71.08 L</td><td class="num">25.7%</td></tr>
+        
+        <tr class="cb-shown" data-cb-stocks-shown="Varma HUF" hidden><th scope="row">Shown: 7 stocks of Varma HUF</th><td class="num">₹45.34 L</td><td class="num">16.4%</td></tr>
+        
+        <tr class="cb-shown" data-cb-stocks-shown="Varma Ventures LLP" hidden><th scope="row">Shown: 5 stocks of Varma Ventures LLP</th><td class="num">₹20.52 L</td><td class="num">7.4%</td></tr>
+        
+        <tr><th scope="row">Total, equal to the Small cap row</th><td class="num"><strong>₹2.76 Cr</strong></td><td class="num">100%</td></tr>
+      </tfoot>
+    </table></div>
+  </div>
+  
+  <p class="cb-rule">Each holding counts its value × the share of its portfolio in small cap.</p>
+</div></div>
+
+</div>
+
+
+
+<div class="v2-card">
+  
+  
+  <div class="v2-card-head"><div><h2>Indian equity exposure by market cap</h2>
+    <span class="sub">Indian equity analysed ₹10.53 Cr of ₹19.56 Cr · 10% of it classified by estimate (fund portfolio not loaded)</span></div>
+    <a class="sub" href="../lookthrough/sources.html">Data &amp; sources →</a></div>
+  <div class="v2-donut">
+    <div class="chart-box"><canvas data-chart="v2donut" data-src="alloc" aria-label="Equity exposure"></canvas></div>
+    
+    <ul class="v2-legend" aria-label="Share of Indian equity"><li class="lh" aria-hidden="true"><span></span><span>Market cap</span><span class="v">% of Indian equity</span></li>
+      <li><span class="sw c0"></span><span>Large cap</span><span class="v">43.1%</span></li><li><span class="sw c1"></span><span>Mid cap</span><span class="v">27.0%</span></li><li><span class="sw c2"></span><span>Small cap</span><span class="v">26.2%</span></li><li><span class="sw c3"></span><span>Global</span><span class="v">2.7%</span></li><li><span class="sw c4"></span><span>Cash, debt &amp; other</span><span class="v">0.0%</span></li><li><span class="sw c5"></span><span>Unclassified / undisclosed</span><span class="v">1.0%</span></li>
+      
+      </ul>
+  </div>
+</div>
+<div class="v2-card flush">
+  <div class="v2-card-head"><div><h2>Market cap-wise details</h2></div></div>
+  <div class="v2-table-wrap">
+    <table class="v2t" id="exp-table">
+      <thead><tr><th>Market cap</th><th class="num">Current value</th><th class="num">% of Indian equity</th><th class="num">% of portfolio</th><th class="num" data-nofilter data-nosort>Inspect</th></tr></thead>
+      <tbody>
+        <tr class="rowlink" data-href="exposure__view-cap_cap-LargeCap.html#drill"><td><a class="name" href="exposure__view-cap_cap-LargeCap.html#drill" title="Which holdings it comes through">Large cap</a></td><td class="num">₹4,53,59,264</td>
+          <td class="num">43.06%</td><td class="num">23.19%</td>
+          <td class="num"><a class="btn sm alloc-peek" href="exposure__view-cap_cap-LargeCap.html#drill" data-alloc-open="/v2/exposure?view=cap&amp;cap=LargeCap" data-alloc-src="/v2/exposure?view=cap&amp;cap=LargeCap&amp;panel=1" aria-haspopup="dialog">Preview</a></td></tr>
+      
+        <tr class="rowlink" data-href="exposure__view-cap_cap-MidCap.html#drill"><td><a class="name" href="exposure__view-cap_cap-MidCap.html#drill" title="Which holdings it comes through">Mid cap</a></td><td class="num">₹2,84,46,935</td>
+          <td class="num">27.00%</td><td class="num">14.54%</td>
+          <td class="num"><a class="btn sm alloc-peek" href="exposure__view-cap_cap-MidCap.html#drill" data-alloc-open="/v2/exposure?view=cap&amp;cap=MidCap" data-alloc-src="/v2/exposure?view=cap&amp;cap=MidCap&amp;panel=1" aria-haspopup="dialog">Preview</a></td></tr>
+      
+        <tr class="rowlink" data-href="exposure__view-cap_cap-SmallCap.html#drill"><td><a class="name" href="exposure__view-cap_cap-SmallCap.html#drill" title="Which holdings it comes through">Small cap</a></td><td class="num">₹2,76,40,891</td>
+          <td class="num">26.24%</td><td class="num">14.13%</td>
+          <td class="num"><a class="btn sm alloc-peek" href="exposure__view-cap_cap-SmallCap.html#drill" data-alloc-open="/v2/exposure?view=cap&amp;cap=SmallCap" data-alloc-src="/v2/exposure?view=cap&amp;cap=SmallCap&amp;panel=1" aria-haspopup="dialog">Preview</a></td></tr>
+      
+        <tr class="rowlink" data-href="exposure__view-cap_cap-Global.html#drill"><td><a class="name" href="exposure__view-cap_cap-Global.html#drill" title="Which holdings it comes through">Global</a><span class="sub">foreign stocks inside the funds</span></td><td class="num">₹28,85,482</td>
+          <td class="num">2.74%</td><td class="num">1.48%</td>
+          <td class="num"><a class="btn sm alloc-peek" href="exposure__view-cap_cap-Global.html#drill" data-alloc-open="/v2/exposure?view=cap&amp;cap=Global" data-alloc-src="/v2/exposure?view=cap&amp;cap=Global&amp;panel=1" aria-haspopup="dialog">Preview</a></td></tr>
+      
+        <tr class="rowlink" data-href="exposure__view-cap_cap-Debt-Cash.html#drill"><td><a class="name" href="exposure__view-cap_cap-Debt-Cash.html#drill" title="Which holdings it comes through">Cash, debt &amp; other</a></td><td class="num">₹7,253</td>
+          <td class="num">0.01%</td><td class="num">0.00%</td>
+          <td class="num"><a class="btn sm alloc-peek" href="exposure__view-cap_cap-Debt-Cash.html#drill" data-alloc-open="/v2/exposure?view=cap&amp;cap=Debt/Cash" data-alloc-src="/v2/exposure?view=cap&amp;cap=Debt/Cash&amp;panel=1" aria-haspopup="dialog">Preview</a></td></tr>
+      
+        <tr class="rowlink" data-href="exposure__view-cap_cap-Unclassified.html#drill"><td><a class="name" href="exposure__view-cap_cap-Unclassified.html#drill" title="Which holdings it comes through">Unclassified / undisclosed</a></td><td class="num">₹10,01,188</td>
+          <td class="num">0.95%</td><td class="num">0.51%</td>
+          <td class="num"><a class="btn sm alloc-peek" href="exposure__view-cap_cap-Unclassified.html#drill" data-alloc-open="/v2/exposure?view=cap&amp;cap=Unclassified" data-alloc-src="/v2/exposure?view=cap&amp;cap=Unclassified&amp;panel=1" aria-haspopup="dialog">Preview</a></td></tr>
+      
+      </tbody>
+      
+      
+      <tfoot><tr><th scope="row">Indian equity analysed</th><td class="num">₹10,53,41,012</td><td class="num">100.00%</td><td class="num">53.85%</td><td></td></tr></tfoot>
+    </table>
+  </div>
+</div>
+
+
+
+
+<dialog class="alloc-drawer" id="alloc-drawer" aria-labelledby="alloc-drawer-h">
+  <div class="hp-in">
+    <header class="hp-head"><h2 id="alloc-drawer-h" data-hp-title>Preview</h2>
+      <form method="dialog" class="hp-x"><button class="btn quiet" type="submit" aria-label="Close">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></form></header>
+    <div class="hp-body" data-hp-body></div>
+  </div>
+</dialog>
+
+    </main>
+  </div>
+</div>
+<script type="application/json" id="chart-data">{"alloc": {"colors": ["#4b6639", "#9bb87f", "#26331d", "#d9a441", "#6f8fb8", "#c96f4a"], "labels": ["Large cap", "Mid cap", "Small cap", "Global", "Cash, debt \u0026 other", "Unclassified / undisclosed"], "links": ["/v2/exposure?view=cap\u0026cap=LargeCap", "/v2/exposure?view=cap\u0026cap=MidCap", "/v2/exposure?view=cap\u0026cap=SmallCap", "/v2/exposure?view=cap\u0026cap=Global", "/v2/exposure?view=cap\u0026cap=Debt/Cash", "/v2/exposure?view=cap\u0026cap=Unclassified"], "values": [45359264, 28446935, 27640891, 2885482, 7253, 1001188]}}</script>
+
+<script src="../static/chart.umd.min.js"></script>
+<script src="../static/demo.js"></script>
+<script src="../static/app.js"></script>
+<script src="../static/driver.js"></script>
+<script src="../static/tour.js"></script>
+</body>
+</html>

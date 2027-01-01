@@ -1,0 +1,306 @@
+
+<!doctype html>
+<html data-demo-static="1" data-demo-root=".." lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  
+  <title>Look-through &amp; equity exposure · Quantvero Portfolio</title>
+  <link rel="stylesheet" href="../static/app.css">
+  <link rel="stylesheet" href="../static/v2.css">
+  
+  <link rel="stylesheet" href="../static/v3_exec.css">
+  <link rel="stylesheet" href="../static/driver.css">
+  <link rel="stylesheet" href="../static/demo.css">
+  <link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
+</head>
+
+
+
+
+
+<body class="v2 v3 v3-light">
+<div class="v2-shell">
+  
+  <aside class="v2-side">
+    <a class="v2-brand" href="../v3/index.html" data-tour="brand"><span class="mark">Q</span>Quantvero Portfolio</a>
+    
+    <a class="v2-menu-btn no-print" href="#site-menu" role="button" aria-controls="site-menu" aria-expanded="false" data-site-menu-toggle>
+      <svg class="ico-open" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M3 5.5h14M3 10h14M3 14.5h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+      <svg class="ico-close" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+      <span>Menu</span><span class="count" aria-label="3 need review">3</span>
+    </a>
+    <div class="v2-side-menu" id="site-menu" data-site-menu>
+    <nav class="v2-nav" aria-label="Primary">
+      <div class="v2-nav-label">Core desk</div>
+      <a href="../v3/index.html" data-tour="nav-overview" class=""><span class="ico">◔</span>Overview &amp; alpha</a>
+      <a href="portfolio.html" data-tour="nav-holdings" class=""><span class="ico">▦</span>Holdings explorer</a>
+
+      <div class="v2-nav-label">Intelligence</div>
+      
+      
+      <a href="exposure__view-summary.html" class=""><span class="ico">⌬</span>Risk &amp; look-through</a>
+      <div class="v2-subnav">
+        <a href="exposure__view-stock.html" class="">By stock &amp; sector</a>
+        <a href="exposure__view-overlap.html" class="on">Overlap &amp; managers</a>
+        <a href="../allocation.html" class="">Allocation &amp; IPS</a>
+        <a href="advisor.html" class="">Advisor scorecard</a>
+      </div>
+      
+      <a href="../versus-benchmark.html" data-tour="nav-versus" class=""><span class="ico">↗</span>Versus benchmark</a>
+      
+      <a href="../v3/years.html" data-tour="nav-years" class=""><span class="ico">▥</span>Year by year</a>
+      
+      <a href="../review-list.html" data-tour="nav-review-list" class="">
+        <span class="ico">⚑</span>Review list
+        <span class="count" title="2 holding(s) to discuss">2</span>
+      </a>
+      
+      <a href="../what-if.html" data-tour="nav-what-if" class=""><span class="ico">⇄</span>What-if scenario</a>
+
+      <a href="reports.html" data-tour="nav-reports" class=""><span class="ico">▤</span>Tax &amp; reports</a>
+      <div class="v2-subnav">
+        <a href="../tax.html" class="">Tax harvesting</a>
+        
+        <a href="reports/cg_summary.html" class="">Capital gains</a>
+        <a href="reports/xirr.html" class="">XIRR &amp; cashflows</a>
+        <a href="reports/income.html" class="">Income &amp; dividends</a>
+        <a href="payouts.html" class="">Payouts</a>
+        
+        <a href="../v3/index.html#growth">Net worth history</a>
+        <a href="../redemptions.html" class="">Redemptions</a>
+        <a href="alternates.html" class="">Alternates &amp; statements</a>
+      </div>
+
+      <div class="v2-nav-label">Back office</div>
+      <a href="../review.html" data-tour="nav-hygiene" class="">
+        <span class="ico">✓</span>Data hygiene
+        <span class="count" title="3 item(s) need your input">3</span>
+      </a>
+      <div class="v2-subnav">
+        <a href="../transactions.html" class="">Transactions</a>
+        <a href="../import.html" class="">Import &amp; reconcile</a>
+        <a href="../lookthrough/sources.html" class="">Data &amp; sources</a>
+        
+        <a href="advisors.html" class="">Manage advisors</a>
+        
+        
+        <a href="../due-dates.html" class="">Due dates</a>
+        
+        <a href="../settings.html" data-tour="nav-settings" class="">Settings &amp; health</a>
+      </div>
+    </nav>
+    
+    
+    <div class="v2-ticker" data-ticker>
+      
+      <div class="tick" data-tick title="BSE Sensex: 31 Dec 2026">
+        <div><div class="name">BSE Sensex</div><span class="asof">31 Dec 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty 50 TRI: 31 Dec 2026">
+        <div><div class="name">Nifty 50 TRI</div><span class="asof">31 Dec 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty 500 TRI: 31 Dec 2026">
+        <div><div class="name">Nifty 500 TRI</div><span class="asof">31 Dec 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty Midcap 150 TRI: 31 Dec 2026">
+        <div><div class="name">Nifty Midcap 150 TRI</div><span class="asof">31 Dec 2026</span></div>
+        <span class="pill neg">▼ 0.84%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty Smallcap 250 TRI: 31 Dec 2026">
+        <div><div class="name">Nifty Smallcap 250 TRI</div><span class="asof">31 Dec 2026</span></div>
+        <span class="pill neg">▼ 1.82%</span>
+      </div>
+      
+      <div class="nav"><button type="button" data-tick-step="-1" aria-label="Previous index">‹</button><button type="button" data-tick-step="1" aria-label="Next index">›</button></div>
+    </div>
+    
+    <div class="v2-side-foot">
+      <span>Demo viewer</span>
+      <div>
+        <button type="button" class="v2-side-tour" data-tour-start>Take the tour</button>
+        <a href="../account.html">Account</a>
+      </div>
+    </div>
+    <a class="v2-menu-close" href="#" data-site-menu-close>Close menu</a>
+    </div>
+  </aside>
+  <div class="v2-main">
+    <header class="v2-top">
+      <form class="search-box desk-search" method="get" action="portfolio.html" data-demo-action="/v2/portfolio" role="search" data-desk-search>
+        <label class="sr-only" for="desk-search-q">Search your book</label>
+        <input id="desk-search-q" type="search" name="q" value=""
+               placeholder="Search name, ISIN, code, entity…"
+               aria-label="Search holdings, ISINs, codes or entities"
+               aria-autocomplete="list" aria-controls="desk-search-results" aria-expanded="false"
+               autocomplete="off" spellcheck="false" data-desk-search-input>
+        <div id="desk-search-results" class="desk-search-results" role="listbox" hidden></div>
+        <kbd class="desk-search-hint" aria-hidden="true">/</kbd>
+      </form>
+      <button type="button" class="btn tour-header-btn no-print" data-tour-start title="Product walkthrough">Take the 60-second tour</button>
+      <div class="spacer"></div>
+      
+      <a class="hygiene-pill" href="../review.html" title="3 item(s) need your input">
+        <span>⚠ 3<span class="hp-words"> need review</span></span>
+        <span class="go">→</span>
+      </a>
+      
+      
+      <a class="price-strip is-late" href="../settings.html#prices" title="Every day at 07:30 and 23:15 IST. 23:15: the day&#39;s mutual fund NAVs (AMFI publishes them by about 23:00) and NSE / BSE closing prices; 07:30: catches anything published late. Weekends and holidays keep the last price.">
+        <span class="dot-inline red"></span>NAV 31 Dec 2026<span class="ps-next"> · next today 23:15</span></a>
+      
+      <form method="post" action="../self-hosted.html" data-demo-action="/v2/prefs" class="no-print">
+        <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="next" value="/v2/exposure?view=overlap&amp;pair=2-7">
+        <input type="hidden" name="privacy" value="1">
+        <button class="btn" type="submit" title="Hide rupee amounts for screen sharing">Hide ₹</button>
+      </form>
+      <details class="v2-pick no-print">
+        <summary class="btn primary">+ Add</summary>
+        <div class="menu wide">
+          <a href="../holdings/new.html">+ New holding</a>
+          <a href="../transactions.html#add">⇄ Record transaction / CSV</a>
+          <a href="../import.html">⇩ Import sheet</a>
+          <a href="../export.xlsx">📊 Export workbook</a>
+        </div>
+      </details>
+      
+      <form method="post" action="../self-hosted.html" data-demo-action="/v2/prefs" class="no-print">
+  <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="next" value="/v2/exposure?view=overlap&amp;pair=2-7">
+  <input type="hidden" name="detail" value="1">
+  <button class="btn" type="submit" title="Show codes, sources, ratios and the notes under each name">Details</button>
+</form>
+      <a class="avatar" href="../account.html" title="Account &amp; security">D</a>
+    </header>
+    <main class="v2-content v2-record">
+      <div class="demo-ribbon no-print" role="note">
+  <span class="demo-tag">Demo</span>
+  <span>A made-up family portfolio. Names, prices and index levels are simulated, rebuilt 01 Jan 2027. Read-only: changes are not saved.</span>
+  <a class="demo-version" href="https://github.com/quantvero/portfolio-demo/blob/main/CHANGELOG.md" rel="noopener">v1.20.1 · what's new</a>
+  <a href="https://github.com/quantvero/portfolio-demo#self-hosting" rel="noopener">Get the self-hosted version →</a>
+</div>
+      
+        
+      
+      
+      
+      
+      
+<div class="v2-head">
+  <div><h1>Look-through &amp; equity exposure</h1><p>What the family owns underneath its stocks, ETFs and mutual funds (each fund's latest portfolio).</p></div>
+</div>
+<nav class="tabs" aria-label="Look-through">
+  <a href="exposure__view-stock.html" class="">By stock</a>
+  <a href="exposure__view-sector.html" class="">By sector</a>
+  <a href="exposure__view-cap.html" class="">By market cap</a>
+  
+  <a href="exposure__view-summary.html" class="">Summary</a>
+  <a href="exposure__view-overlap.html" class="active">Overlap</a>
+  <a href="exposure__view-fund-houses.html" class="">Fund houses</a>
+  <a href="exposure__view-managers.html" class="">Managers</a>
+  <a href="exposure__view-active-passive.html" class="">Active vs passive</a>
+</nav>
+
+<p class="muted lt-plan">Next automatic refresh: <strong>07 Jan 2027</strong> (next on 07 Jan 2027). <a href="../settings.html#lookthrough">Change the schedule</a> · <a href="../lookthrough/sources.html">Data &amp; sources</a></p>
+
+
+
+<div class="lt-mc c2">
+  <div><span>Indices held through 2+ holdings</span><b>0</b></div>
+  <div><span>Value in those holdings</span><b>₹0</b></div>
+</div>
+<div class="v2-grid c2">
+  <div class="v2-card">
+    <div class="v2-card-head"><div><h2>Same index through several products</h2><span class="sub">100% the same stocks within each column</span></div></div>
+    <div class="v2-empty">No index is held through two or more holdings.</div>
+  </div>
+  <div class="v2-card">
+    <div class="v2-card-head"><div><h2>Stocks reached through the most holdings</h2><span class="sub">Number of holdings that hold the stock; its look-through value below</span></div></div>
+    <div class="ltc">
+  <div class="ltc-plot"><div class="ltc-area" aria-hidden="true">
+    
+    <div class="ltc-col" title="Sundarban Chemicals: 10">
+      <span class="ltc-v">10</span><span class="ltc-b k-mid vh100"></span>
+    </div><div class="ltc-col" title="Sahyadri Bank: 10">
+      <span class="ltc-v">10</span><span class="ltc-b k-mid vh100"></span>
+    </div><div class="ltc-col" title="Brahmaputra Consumer: 8">
+      <span class="ltc-v">8</span><span class="ltc-b k-mid vh80"></span>
+    </div><div class="ltc-col" title="Thar Renewable Energy: 8">
+      <span class="ltc-v">8</span><span class="ltc-b k-mid vh80"></span>
+    </div><div class="ltc-col" title="Sunderbani Textiles: 8">
+      <span class="ltc-v">8</span><span class="ltc-b k-mid vh80"></span>
+    </div>
+  </div></div>
+  <div class="ltc-lb"><span><a href="exposure__view-stock_isin-INEZ68D01017.html#drill">Sundarban Chemicals</a><small>₹53.12 L</small><span class="sr-only">: 10</span></span><span><a href="exposure__view-stock_isin-INEZ60D01014.html#drill">Sahyadri Bank</a><small>₹37.05 L</small><span class="sr-only">: 10</span></span><span><a href="exposure__view-stock_isin-INEZ64D01016.html#drill">Brahmaputra Consumer</a><small>₹43.90 L</small><span class="sr-only">: 8</span></span><span><a href="exposure__view-stock_isin-INEZ69D01015.html#drill">Thar Renewable Energy</a><small>₹38.14 L</small><span class="sr-only">: 8</span></span><span><a href="exposure__view-stock_isin-INEZ78D01016.html#drill">Sunderbani Textiles</a><small>₹32.37 L</small><span class="sr-only">: 8</span></span></div>
+</div>
+  </div>
+</div>
+
+<div class="v2-card flush" id="matrix">
+  <div class="v2-card-head"><div><h2>Active funds: share of common stocks</h2>
+    <span class="sub">Each cell adds up, over the stocks both funds hold, the smaller of the two weights (from the loaded portfolios). Darker = more overlap. Click a cell for the shared stocks.</span></div>
+    <a class="btn sm no-print" href="exposure__view-overlap_all-1.html#matrix">Show all 8</a></div>
+  
+  <div class="v2-table-wrap"><table class="v2t lt-matrix" data-nofilter data-nosort>
+    <thead><tr><th scope="col"><span class="sr-only">Fund</span></th><th scope="col">Aravalli Flexi Cap</th><th scope="col">Sahyadri Large Cap</th><th scope="col">Vindhya Value</th><th scope="col">Konark Mid Cap</th></tr></thead>
+    <tbody><tr><th scope="row">Sahyadri Large Cap</th><td class="ov ov4"><a href="exposure__view-overlap_pair-1-2.html#pair" title="Sahyadri Large Cap and Aravalli Flexi Cap: 49.0% in common stocks">49.0%</a></td><td></td><td></td><td></td></tr><tr><th scope="row">Vindhya Value</th><td class="ov ov4"><a href="exposure__view-overlap_pair-1-7.html#pair" title="Vindhya Value and Aravalli Flexi Cap: 44.1% in common stocks">44.1%</a></td><td class="ov ov4 on"><a href="exposure__view-overlap_pair-2-7.html#pair" title="Vindhya Value and Sahyadri Large Cap: 46.1% in common stocks">46.1%</a></td><td></td><td></td></tr><tr><th scope="row">Konark Mid Cap</th><td class="ov ov4"><a href="exposure__view-overlap_pair-1-3.html#pair" title="Konark Mid Cap and Aravalli Flexi Cap: 50.2% in common stocks">50.2%</a></td><td class="ov ov3"><a href="exposure__view-overlap_pair-2-3.html#pair" title="Konark Mid Cap and Sahyadri Large Cap: 36.5% in common stocks">36.5%</a></td><td class="ov ov4"><a href="exposure__view-overlap_pair-3-7.html#pair" title="Konark Mid Cap and Vindhya Value: 45.7% in common stocks">45.7%</a></td><td></td></tr><tr><th scope="row">Tapti Focused Equity</th><td class="ov ov4"><a href="exposure__view-overlap_pair-1-9.html#pair" title="Tapti Focused Equity and Aravalli Flexi Cap: 49.4% in common stocks">49.4%</a></td><td class="ov ov4"><a href="exposure__view-overlap_pair-2-9.html#pair" title="Tapti Focused Equity and Sahyadri Large Cap: 48.5% in common stocks">48.5%</a></td><td class="ov ov4"><a href="exposure__view-overlap_pair-7-9.html#pair" title="Tapti Focused Equity and Vindhya Value: 45.1% in common stocks">45.1%</a></td><td class="ov ov4"><a href="exposure__view-overlap_pair-3-9.html#pair" title="Tapti Focused Equity and Konark Mid Cap: 53.0% in common stocks">53.0%</a></td></tr></tbody>
+  </table></div>
+  <div class="lt-scale" aria-hidden="true">Common stocks: <span class="ov0">under 5%</span><span class="ov1">5%–15%</span><span class="ov2">15%–25%</span><span class="ov3">25%–40%</span><span class="ov4">40%–60%</span><span class="ov5">60%+</span></div>
+  
+  <p class="v2-note lt-links">Not in the matrix, no portfolio loaded: Western Ghats Value Portfolio (PMS), Pacific US Equity FoF, Silk Route Emerging Markets FoF, NPS Tier I · Scheme E (equity) · Demo Pension.</p>
+</div>
+
+<div class="v2-card flush" id="pair">
+  <div class="v2-card-head"><div><h2>Sahyadri Large Cap and Vindhya Value: 46.1% in common</h2>
+    <span class="sub">11 stocks both hold · portfolios of 30 Nov 2026 and 30 Nov 2026</span></div>
+    <a class="btn sm no-print" href="exposure__view-overlap.html#matrix">Close</a></div>
+  
+  <div class="v2-table-wrap"><table class="v2t" id="pair-table">
+    <thead><tr><th>Stock</th><th class="num">% of Sahyadri Large Cap</th><th class="num">% of Vindhya Value</th><th class="num">In common</th></tr></thead>
+    <tbody><tr><td><a class="name" href="exposure__view-stock_isin-INEZ73D01017.html#drill">Garhwal Hotels</a></td>
+      <td class="num">10.64%</td><td class="num">9.28%</td><td class="num">9.28%</td></tr><tr><td><a class="name" href="exposure__view-stock_isin-INEZ71D01011.html#drill">Lakshadweep Telecom</a></td>
+      <td class="num">9.28%</td><td class="num">6.54%</td><td class="num">6.54%</td></tr><tr><td><a class="name" href="exposure__view-stock_isin-INEZ70D01013.html#drill">Konkan Logistics</a></td>
+      <td class="num">6.49%</td><td class="num">8.45%</td><td class="num">6.49%</td></tr><tr><td><a class="name" href="exposure__view-stock_isin-INEZ60D01014.html#drill">Sahyadri Bank</a></td>
+      <td class="num">5.29%</td><td class="num">5.72%</td><td class="num">5.29%</td></tr><tr><td><a class="name" href="exposure__view-stock_isin-INEZ74D01015.html#drill">Bastar Mining</a></td>
+      <td class="num">9.04%</td><td class="num">3.60%</td><td class="num">3.60%</td></tr><tr><td><a class="name" href="exposure__view-stock_isin-INEZ72D01019.html#drill">Narmada Finance</a></td>
+      <td class="num">10.22%</td><td class="num">3.32%</td><td class="num">3.32%</td></tr><tr><td><a class="name" href="exposure__view-stock_isin-INEZ68D01017.html#drill">Sundarban Chemicals</a></td>
+      <td class="num">10.68%</td><td class="num">3.32%</td><td class="num">3.32%</td></tr><tr><td><a class="name" href="exposure__view-stock_isin-INEZ69D01015.html#drill">Thar Renewable Energy</a></td>
+      <td class="num">2.80%</td><td class="num">10.65%</td><td class="num">2.80%</td></tr><tr><td><a class="name" href="exposure__view-stock_isin-INEZ83D01016.html#drill">Rann Realty</a></td>
+      <td class="num">2.24%</td><td class="num">4.40%</td><td class="num">2.24%</td></tr><tr><td><a class="name" href="exposure__view-stock_isin-INEZ78D01016.html#drill">Sunderbani Textiles</a></td>
+      <td class="num">7.74%</td><td class="num">1.74%</td><td class="num">1.74%</td></tr><tr><td><a class="name" href="exposure__view-stock_isin-INEZ62D01010.html#drill">Indus Valley Power</a></td>
+      <td class="num">3.53%</td><td class="num">1.50%</td><td class="num">1.50%</td></tr></tbody>
+  </table></div>
+  
+</div>
+
+
+
+
+<dialog class="alloc-drawer" id="alloc-drawer" aria-labelledby="alloc-drawer-h">
+  <div class="hp-in">
+    <header class="hp-head"><h2 id="alloc-drawer-h" data-hp-title>Preview</h2>
+      <form method="dialog" class="hp-x"><button class="btn quiet" type="submit" aria-label="Close">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></form></header>
+    <div class="hp-body" data-hp-body></div>
+  </div>
+</dialog>
+
+    </main>
+  </div>
+</div>
+
+
+<script src="../static/chart.umd.min.js"></script>
+<script src="../static/demo.js"></script>
+<script src="../static/app.js"></script>
+<script src="../static/driver.js"></script>
+<script src="../static/tour.js"></script>
+</body>
+</html>

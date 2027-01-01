@@ -1,0 +1,751 @@
+<!doctype html>
+<html data-demo-static="1" data-demo-root="." lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  
+  <title>Overview &amp; alpha · Quantvero Portfolio</title>
+  <link rel="stylesheet" href="static/app.css">
+  <link rel="stylesheet" href="static/v2.css">
+  
+  <link rel="stylesheet" href="static/v3_exec.css">
+  <link rel="stylesheet" href="static/driver.css">
+  <link rel="stylesheet" href="static/demo.css">
+  <link rel="icon" href="static/favicon.svg" type="image/svg+xml">
+</head>
+
+
+
+
+
+<body class="v2 v3 v3-light" data-tour-auto="1">
+<div class="v2-shell">
+  
+  <aside class="v2-side">
+    <a class="v2-brand" href="v3/index.html" data-tour="brand"><span class="mark">Q</span>Quantvero Portfolio</a>
+    
+    <a class="v2-menu-btn no-print" href="#site-menu" role="button" aria-controls="site-menu" aria-expanded="false" data-site-menu-toggle>
+      <svg class="ico-open" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M3 5.5h14M3 10h14M3 14.5h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+      <svg class="ico-close" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+      <span>Menu</span><span class="count" aria-label="3 need review">3</span>
+    </a>
+    <div class="v2-side-menu" id="site-menu" data-site-menu>
+    <nav class="v2-nav" aria-label="Primary">
+      <div class="v2-nav-label">Core desk</div>
+      <a href="v3/index.html" data-tour="nav-overview" class="on"><span class="ico">◔</span>Overview &amp; alpha</a>
+      <a href="v2/portfolio.html" data-tour="nav-holdings" class=""><span class="ico">▦</span>Holdings explorer</a>
+
+      <div class="v2-nav-label">Intelligence</div>
+      
+      
+      <a href="v2/exposure__view-summary.html" class=""><span class="ico">⌬</span>Risk &amp; look-through</a>
+      <div class="v2-subnav">
+        <a href="v2/exposure__view-stock.html" class="">By stock &amp; sector</a>
+        <a href="v2/exposure__view-overlap.html" class="">Overlap &amp; managers</a>
+        <a href="allocation.html" class="">Allocation &amp; IPS</a>
+        <a href="v2/advisor.html" class="">Advisor scorecard</a>
+      </div>
+      
+      <a href="versus-benchmark.html" data-tour="nav-versus" class=""><span class="ico">↗</span>Versus benchmark</a>
+      
+      <a href="v3/years.html" data-tour="nav-years" class=""><span class="ico">▥</span>Year by year</a>
+      
+      <a href="review-list.html" data-tour="nav-review-list" class="">
+        <span class="ico">⚑</span>Review list
+        <span class="count" title="2 holding(s) to discuss">2</span>
+      </a>
+      
+      <a href="what-if.html" data-tour="nav-what-if" class=""><span class="ico">⇄</span>What-if scenario</a>
+
+      <a href="v2/reports.html" data-tour="nav-reports" class=""><span class="ico">▤</span>Tax &amp; reports</a>
+      <div class="v2-subnav">
+        <a href="tax.html" class="">Tax harvesting</a>
+        
+        <a href="v2/reports/cg_summary.html" class="">Capital gains</a>
+        <a href="v2/reports/xirr.html" class="">XIRR &amp; cashflows</a>
+        <a href="v2/reports/income.html" class="">Income &amp; dividends</a>
+        <a href="v2/payouts.html" class="">Payouts</a>
+        
+        <a href="v3/index.html#growth">Net worth history</a>
+        <a href="redemptions.html" class="">Redemptions</a>
+        <a href="v2/alternates.html" class="">Alternates &amp; statements</a>
+      </div>
+
+      <div class="v2-nav-label">Back office</div>
+      <a href="review.html" data-tour="nav-hygiene" class="">
+        <span class="ico">✓</span>Data hygiene
+        <span class="count" title="3 item(s) need your input">3</span>
+      </a>
+      <div class="v2-subnav">
+        <a href="transactions.html" class="">Transactions</a>
+        <a href="import.html" class="">Import &amp; reconcile</a>
+        <a href="lookthrough/sources.html" class="">Data &amp; sources</a>
+        
+        <a href="v2/advisors.html" class="">Manage advisors</a>
+        
+        
+        <a href="due-dates.html" class="">Due dates</a>
+        
+        <a href="settings.html" data-tour="nav-settings" class="">Settings &amp; health</a>
+      </div>
+    </nav>
+    
+    
+    <div class="v2-ticker" data-ticker>
+      
+      <div class="tick" data-tick title="BSE Sensex: 31 Dec 2026">
+        <div><div class="name">BSE Sensex</div><span class="asof">31 Dec 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty 50 TRI: 31 Dec 2026">
+        <div><div class="name">Nifty 50 TRI</div><span class="asof">31 Dec 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty 500 TRI: 31 Dec 2026">
+        <div><div class="name">Nifty 500 TRI</div><span class="asof">31 Dec 2026</span></div>
+        <span class="pill neg">▼ 1.30%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty Midcap 150 TRI: 31 Dec 2026">
+        <div><div class="name">Nifty Midcap 150 TRI</div><span class="asof">31 Dec 2026</span></div>
+        <span class="pill neg">▼ 0.84%</span>
+      </div>
+      
+      <div class="tick" data-tick hidden title="Nifty Smallcap 250 TRI: 31 Dec 2026">
+        <div><div class="name">Nifty Smallcap 250 TRI</div><span class="asof">31 Dec 2026</span></div>
+        <span class="pill neg">▼ 1.82%</span>
+      </div>
+      
+      <div class="nav"><button type="button" data-tick-step="-1" aria-label="Previous index">‹</button><button type="button" data-tick-step="1" aria-label="Next index">›</button></div>
+    </div>
+    
+    <div class="v2-side-foot">
+      <span>Demo viewer</span>
+      <div>
+        <button type="button" class="v2-side-tour" data-tour-start>Take the tour</button>
+        <a href="account.html">Account</a>
+      </div>
+    </div>
+    <a class="v2-menu-close" href="#" data-site-menu-close>Close menu</a>
+    </div>
+  </aside>
+  <div class="v2-main">
+    <header class="v2-top">
+      <form class="search-box desk-search" method="get" action="v2/portfolio.html" data-demo-action="/v2/portfolio" role="search" data-desk-search>
+        <label class="sr-only" for="desk-search-q">Search your book</label>
+        <input id="desk-search-q" type="search" name="q" value=""
+               placeholder="Search name, ISIN, code, entity…"
+               aria-label="Search holdings, ISINs, codes or entities"
+               aria-autocomplete="list" aria-controls="desk-search-results" aria-expanded="false"
+               autocomplete="off" spellcheck="false" data-desk-search-input>
+        <div id="desk-search-results" class="desk-search-results" role="listbox" hidden></div>
+        <kbd class="desk-search-hint" aria-hidden="true">/</kbd>
+      </form>
+      <button type="button" class="btn tour-header-btn no-print" data-tour-start title="Product walkthrough">Take the 60-second tour</button>
+      <div class="spacer"></div>
+      
+      <a class="hygiene-pill" href="review.html" title="3 item(s) need your input">
+        <span>⚠ 3<span class="hp-words"> need review</span></span>
+        <span class="go">→</span>
+      </a>
+      
+      
+      <a class="price-strip is-late" href="settings.html#prices" title="Every day at 07:30 and 23:15 IST. 23:15: the day&#39;s mutual fund NAVs (AMFI publishes them by about 23:00) and NSE / BSE closing prices; 07:30: catches anything published late. Weekends and holidays keep the last price.">
+        <span class="dot-inline red"></span>NAV 31 Dec 2026<span class="ps-next"> · next today 23:15</span></a>
+      
+      <form method="post" action="self-hosted.html" data-demo-action="/v2/prefs" class="no-print">
+        <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="next" value="/v3/?cat=Real+estate+%2F+REIT">
+        <input type="hidden" name="privacy" value="1">
+        <button class="btn" type="submit" title="Hide rupee amounts for screen sharing">Hide ₹</button>
+      </form>
+      <details class="v2-pick no-print">
+        <summary class="btn primary">+ Add</summary>
+        <div class="menu wide">
+          <a href="holdings/new.html">+ New holding</a>
+          <a href="transactions.html#add">⇄ Record transaction / CSV</a>
+          <a href="import.html">⇩ Import sheet</a>
+          <a href="export.xlsx">📊 Export workbook</a>
+        </div>
+      </details>
+      
+      
+      <a class="avatar" href="account.html" title="Account &amp; security">D</a>
+    </header>
+    <main class="v2-content">
+      <div class="demo-ribbon no-print" role="note">
+  <span class="demo-tag">Demo</span>
+  <span>A made-up family portfolio. Names, prices and index levels are simulated, rebuilt 01 Jan 2027. Read-only: changes are not saved.</span>
+  <a class="demo-version" href="https://github.com/quantvero/portfolio-demo/blob/main/CHANGELOG.md" rel="noopener">v1.20.1 · what's new</a>
+  <a href="https://github.com/quantvero/portfolio-demo#self-hosting" rel="noopener">Get the self-hosted version →</a>
+</div>
+      
+        
+      
+      
+      
+      
+      
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="fund cockpit" data-fund>
+
+  <div class="cockpit-head">
+    <div class="cockpit-title">
+      <h1>Overview</h1>
+      <span class="fund-sub">Family (all) · Real estate / REIT · All to date · against own benchmarks</span>
+    </div>
+    <div class="no-print">
+
+<nav class="v2-crumb" aria-label="Breadcrumb"><a href="v3/index.html" title="Back to the whole portfolio">←</a>
+  <a href="v3/index.html">Family</a><span>/</span><span class="v2-tag soft">Real estate / REIT</span></nav>
+
+<div class="desk-modes">
+  <nav class="v2-tabs" aria-label="Dashboard">
+    <a href="v3__cat-Real-estate-REIT.html" class="on">Performance</a>
+    <a href="v3/holdings__cat-Real-estate-REIT.html" class="">Holdings</a>
+    <a href="v3/today__cat-Real-estate-REIT.html" class="">Today</a>
+  </nav>
+  
+  <form method="post" action="self-hosted.html" data-demo-action="/v2/prefs" class="v2-seg alts-seg" title="Leave AIF / PE out to see the liquid book clearly">
+    <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="next" value="/v3/?cat=Real+estate+%2F+REIT">
+    <button type="submit" name="alts" value="with" class="on">With alternates</button>
+    <button type="submit" name="alts" value="without" class="">Liquid only</button>
+  </form>
+  
+</div></div>
+  </div>
+
+  
+  <div class="context-ribbon no-print">
+    
+
+<form method="post" action="self-hosted.html" data-demo-action="/scope" class="ctx-group">
+  <input type="hidden" name="csrf_token" value="demo-readonly">
+  <input type="hidden" name="next" value="/v3/?cat=Real+estate+%2F+REIT">
+  <label for="v2-entity">Entity</label>
+  <select id="v2-entity" name="entity" data-autosubmit>
+    <option value="">Family (all)</option>
+    <option value="1" >Aditi Varma</option><option value="5" >Kiara Varma</option><option value="2" >Rohan Varma</option><option value="4" >Varma Family Trust</option><option value="3" >Varma HUF</option><option value="6" >Varma Ventures LLP</option>
+  </select>
+</form>
+
+<form method="get" class="ctx-group" id="rail-cls" data-rail="cls">
+  
+  <input type="hidden" name="period" value="all">
+  <input type="hidden" name="bench" value="AUTO">
+  <input type="hidden" name="view" value="fy">
+  
+  <label for="ctx-cls">Asset class</label>
+  <select id="ctx-cls" name="cls" data-autosubmit title="Narrow the desk to one asset class">
+    <option value="">All asset classes</option>
+    <option value="Indian Equity" >Indian Equity</option><option value="Debt" >Debt</option><option value="Alternate" >Alternate</option><option value="Gold-Silver" >Gold-Silver</option><option value="Global Equity" >Global Equity</option><option value="Cash" >Cash</option><option value="Real Estate" >Real Estate</option><option value="InvIT" >InvIT</option>
+  </select>
+</form>
+<form method="get" class="ctx-group" id="rail-cat" data-rail="cat" >
+  
+  <input type="hidden" name="period" value="all">
+  <input type="hidden" name="bench" value="AUTO">
+  <input type="hidden" name="view" value="fy">
+  
+  <label for="ctx-cat">Category</label>
+  <select id="ctx-cat" name="cat" data-autosubmit title="Narrow the desk to one category">
+    <option value="">All categories</option>
+    <option value="AIF / PMS / private" >AIF / PMS / private</option><option value="Index Funds" >Index Funds</option><option value="Listed stocks &amp; ETFs" >Listed stocks &amp; ETFs</option><option value="Flexi Cap" >Flexi Cap</option><option value="Corporate Bond" >Corporate Bond</option><option value="Indian Equity (other)" >Indian Equity (other)</option><option value="Large Cap" >Large Cap</option><option value="Deposits &amp; bonds" >Deposits &amp; bonds</option><option value="Liquid" >Liquid</option><option value="FoF Overseas" >FoF Overseas</option><option value="Value" >Value</option><option value="Mid Cap" >Mid Cap</option><option value="Gold ETF" >Gold ETF</option><option value="Focused" >Focused</option><option value="Gold &amp; silver (listed)" >Gold &amp; silver (listed)</option><option value="Gilt" >Gilt</option><option value="Debt (other)" >Debt (other)</option><option value="US-listed" >US-listed</option><option value="Multi Cap" >Multi Cap</option><option value="Small Cap" >Small Cap</option><option value="Real estate / REIT" selected>Real estate / REIT</option><option value="InvIT" >InvIT</option><option value="Cash" >Cash</option><option value="ELSS" >ELSS</option>
+  </select>
+</form>
+<span class="pick" hidden>Real estate / REIT</span>
+    <form method="get" class="ctx-group-pair v2-filters">
+      <input type="hidden" name="view" value="fy">
+      <input type="hidden" name="cat" value="Real estate / REIT">
+      <input type="hidden" name="by" value="class">
+      <input type="hidden" name="nw" value="quarter">
+      <input type="hidden" name="tab" value="where" data-tab-input>
+      <input type="hidden" name="chart" value="worth" data-tab-input>
+      <input type="hidden" name="vsb" value="NIFTY50" data-vsb-input disabled>
+      <span class="ctx-group"><label for="pf-period">Period</label>
+      <select id="pf-period" name="period" data-autosubmit>
+        <option value="all" selected>All to date</option><option value="1y" >1 year</option><option value="2y" >2 years</option><option value="3y" >3 years</option>
+        
+        <optgroup label="Months"><option value="mtd" >This month to date (Jan 2027)</option><option value="lm" >Last month (Dec 2026)</option></optgroup>
+        
+        <optgroup label="Calendar years"><option value="cy2027" >2027 to date</option><option value="cy2026" >2026</option><option value="cy2025" >2025</option><option value="cy2024" >2024</option><option value="cy2023" >2023</option></optgroup>
+        
+        <optgroup label="Financial years"><option value="fy2026" >FY 26-27 to date</option><option value="fy2025" >FY 25-26</option><option value="fy2024" >FY 24-25</option><option value="fy2023" >FY 23-24</option></optgroup>
+        
+      </select></span>
+      <span class="ctx-group"><label for="pf-bench">Against</label>
+      <select id="pf-bench" name="bench" data-autosubmit>
+        <option value="AUTO" selected>Each holding's own benchmark</option>
+        <optgroup label="One index"><option value="NIFTY500" >Nifty 500 TRI</option><option value="NIFTY50" >Nifty 50 TRI</option><option value="SENSEX" >BSE Sensex</option><option value="NIFTY100" >Nifty 100 TRI</option><option value="NIFTY200" >Nifty 200 TRI</option><option value="NIFTYNEXT50" >Nifty Next 50 TRI</option><option value="NIFTYBANK" >Nifty Bank TRI</option><option value="LARGEMID250" >Nifty LargeMidcap 250 TRI</option><option value="BSE500" >BSE 500</option><option value="MIDCAP150" >Nifty Midcap 150 TRI</option><option value="SMALLCAP250" >Nifty Smallcap 250 TRI</option><option value="NIFTY200MOM30" >Nifty 200 Momentum 30 TRI</option><option value="MIDCAP150MOM50" >Nifty Midcap150 Momentum 50 TRI</option><option value="NIFTY100LOWVOL30" >Nifty 100 Low Volatility 30 TRI</option><option value="GOLD" >Gold</option><option value="SP500" >S&amp;P 500 in INR</option><option value="NASDAQ100" >Nasdaq 100 in INR</option><option value="EM" >Emerging markets in INR (peer)</option><option value="DEBT" >Corporate bond (peer)</option><option value="GILT" >Gilt (8-13 yr G-Sec)</option><option value="GSEC10Y" >10-year G-Sec</option><option value="BANKPSU" >Banking &amp; PSU debt (peer)</option><option value="CREDIT" >Credit risk debt (peer)</option><option value="HYBRID" >Balanced advantage (peer)</option><option value="LIQUID" >Liquid fund</option></optgroup>
+        
+      </select></span>
+    </form>
+    <details class="v2-pick">
+      <summary title="Any period: its first and last day">Custom dates</summary>
+      <div class="menu v2-filters">
+        <form method="get">
+          <input type="hidden" name="view" value="fy">
+          <input type="hidden" name="cat" value="Real estate / REIT">
+          <label for="pf-from">From</label><input id="pf-from" type="date" name="from" max="2027-01-01" value="" class="w-auto">
+          <label for="pf-to">to</label><input id="pf-to" type="date" name="to" max="2027-01-01" value="2027-01-01" class="w-auto">
+          <button class="btn sm primary" type="submit">Show</button>
+        </form>
+      </div>
+    </details>
+  </div>
+
+  
+
+
+
+
+
+
+  <section class="fund-tiles" aria-label="Headline numbers">
+    <div class="ft">
+      <span class="ft-l">Net worth</span>
+      <span class="ft-v">₹26.02 L</span>
+      <span class="ft-s">1 holding</span>
+    </div>
+    <div class="ft">
+      <span class="ft-l">Money put in (net)</span>
+      <span class="ft-v">₹20.00 L</span>
+      <span class="ft-s">₹20.00 L in · ₹0 out</span>
+    </div>
+    <div class="ft">
+      <span class="ft-l">Total gain</span>
+      <span class="ft-v pos">₹10.45 L</span>
+      <span class="ft-s"><span class="pos">▲ 52.3%</span> since Sep 2023</span>
+    </div>
+    <div class="ft hero" title="Every holding, sold ones too, every rupee in and out on its date. Holdings held today only: 14.83%.">
+      <span class="ft-l">Return a year (XIRR)</span>
+      <span class="ft-v">14.8%</span>
+      <span class="ft-s">all holdings, sold too · held today 14.8%</span>
+      <span class="ft-s">no benchmark comparison yet</span>
+    </div>
+    <div class="ft">
+      <span class="ft-l">Income and payouts</span>
+      <span class="ft-v">₹4.43 L</span>
+      <span class="ft-s">dividends ₹4.43 L</span>
+    </div>
+    
+    <div class="ft">
+      <span class="ft-l">Alternates (TVPI)</span>
+      <span class="ft-v">1.24x</span>
+      <span class="ft-s">paid back 0.12x · still held 1.12x · <a href="v2/alternates.html">3 funds</a></span>
+    </div>
+    
+  </section>
+
+  <div class="fund-row">
+    
+    <section class="fund-card home-growth" aria-labelledby="h-growth" data-growth data-range-on="3y" data-range-default="3y"
+             data-open="" data-end="2027-01-01"
+             data-vsb-on="NIFTY50" data-vsb-default="NIFTY50">
+      <div class="fund-card-head">
+        <h2 class="fund-h2" id="h-growth">How the portfolio has grown</h2>
+        
+        <div class="seg-tabs no-print" role="tablist" aria-label="Chart" data-param="chart">
+          <a role="tab" id="ctab-worth" data-tab="worth" aria-controls="cpanel-worth" aria-selected="true" href="v3__cat-Real-estate-REIT.html">Net worth</a>
+          <a role="tab" id="ctab-index" data-tab="index" aria-controls="cpanel-index" aria-selected="false" href="v3__cat-Real-estate-REIT.html"><span>vs <span data-vs-name>Nifty 50 TRI</span></span></a>
+        </div>
+        
+      </div>
+      
+      <div class="growth-bar no-print">
+        <span class="ft-s" data-growth-span></span>
+        <span class="growth-ranges">
+          
+          <span class="v2-seg" role="group" aria-label="Chart range"><button type="button" data-range="1y" class="" aria-pressed="false">1Y</button><button type="button" data-range="3y" class="on" aria-pressed="true">3Y</button><button type="button" data-range="all" class="" aria-pressed="false">All</button></span>
+        </span>
+      </div>
+      
+      <div id="cpanel-worth" role="tabpanel" aria-labelledby="ctab-worth" >
+        
+        <ul class="mf-legend" aria-hidden="true"><li><span class="sw line"></span>Net worth</li><li><span class="sw dash"></span>Cost of holdings</li><li>month ends, rebuilt from the transactions</li></ul>
+        <div class="chart-box home-chart"><canvas data-chart="networth" data-src="netWorth" data-legend="0" role="img" aria-label="Net worth and the cost of the holdings over time"></canvas></div>
+        
+        
+        
+      </div>
+      
+      <div id="cpanel-index" role="tabpanel" aria-labelledby="ctab-index" hidden>
+        <div class="home-vs-bar">
+          <ul class="mf-legend" aria-hidden="true"><li><span class="sw line"></span>Portfolio</li><li><span class="sw dash"></span><span data-vs-name>Nifty 50 TRI</span></li><li data-vs-start>time-weighted (money in and out taken out), both start at 100</li></ul>
+          
+          <span class="v2-seg no-print" role="group" aria-label="Benchmark"><button type="button" data-vsb="NIFTY50" class="on" aria-pressed="true">Nifty 50 TRI</button><button type="button" data-vsb="NIFTY500" class="" aria-pressed="false">Nifty 500 TRI</button></span>
+          
+        </div>
+        <div class="chart-box home-chart"><canvas data-chart="vsbench" data-src="vsBench" data-legend="0" role="img" aria-label="Portfolio against Nifty 50 TRI, both indexed to 100"></canvas></div>
+      </div>
+      
+      <p class="ft-s growth-short" data-growth-short hidden>This period is shorter than the chart's monthly points, so the chart shows the last three.</p>
+    </section>
+
+    <section class="fund-card fund-side" aria-labelledby="h-vs">
+      <div class="fund-card-head">
+        <div><h2 class="fund-h2" id="h-vs">My return vs the market</h2>
+          <span class="ft-s">XIRR · All to date · same money, same dates in each index</span></div>
+        <details class="v2-pick no-print"><summary>Indices</summary>
+          <form method="post" action="self-hosted.html" data-demo-action="/v2/prefs" class="menu">
+            <input type="hidden" name="csrf_token" value="demo-readonly"><input type="hidden" name="next" value="/v3/?cat=Real+estate+%2F+REIT">
+            <input type="hidden" name="indices_form" value="1">
+            <label><input type="checkbox" name="indices" value="NIFTY500" checked>Nifty 500 TRI</label><label><input type="checkbox" name="indices" value="NIFTY50" checked>Nifty 50 TRI</label><label><input type="checkbox" name="indices" value="SENSEX" checked>BSE Sensex</label><label><input type="checkbox" name="indices" value="NIFTY100" >Nifty 100 TRI</label><label><input type="checkbox" name="indices" value="NIFTY200" >Nifty 200 TRI</label><label><input type="checkbox" name="indices" value="NIFTYNEXT50" >Nifty Next 50 TRI</label><label><input type="checkbox" name="indices" value="NIFTYBANK" >Nifty Bank TRI</label><label><input type="checkbox" name="indices" value="LARGEMID250" >Nifty LargeMidcap 250 TRI</label><label><input type="checkbox" name="indices" value="BSE500" >BSE 500</label><label><input type="checkbox" name="indices" value="MIDCAP150" checked>Nifty Midcap 150 TRI</label><label><input type="checkbox" name="indices" value="SMALLCAP250" checked>Nifty Smallcap 250 TRI</label><label><input type="checkbox" name="indices" value="NIFTY200MOM30" >Nifty 200 Momentum 30 TRI</label><label><input type="checkbox" name="indices" value="MIDCAP150MOM50" >Nifty Midcap150 Momentum 50 TRI</label><label><input type="checkbox" name="indices" value="NIFTY100LOWVOL30" >Nifty 100 Low Volatility 30 TRI</label><label><input type="checkbox" name="indices" value="GOLD" checked>Gold</label><label><input type="checkbox" name="indices" value="SP500" checked>S&amp;P 500 in INR</label><label><input type="checkbox" name="indices" value="NASDAQ100" >Nasdaq 100 in INR</label><label><input type="checkbox" name="indices" value="EM" >Emerging markets in INR (peer)</label><label><input type="checkbox" name="indices" value="DEBT" >Corporate bond (peer)</label><label><input type="checkbox" name="indices" value="GILT" >Gilt (8-13 yr G-Sec)</label><label><input type="checkbox" name="indices" value="GSEC10Y" >10-year G-Sec</label><label><input type="checkbox" name="indices" value="BANKPSU" >Banking &amp; PSU debt (peer)</label><label><input type="checkbox" name="indices" value="CREDIT" >Credit risk debt (peer)</label><label><input type="checkbox" name="indices" value="HYBRID" >Balanced advantage (peer)</label><label><input type="checkbox" name="indices" value="LIQUID" >Liquid fund</label>
+            <button class="btn sm primary mt-sm" type="submit">Show these</button>
+          </form>
+        </details>
+      </div>
+      <div class="zrows home-z">
+        <div class="zrow mine" title="">
+  <span class="lab">My XIRR</span>
+  <div class="zbar"><span class="" data-z="14.829107951472206" data-zmax="18.396351397583867"></span></div>
+  <span class="val pos">+14.8%</span>
+</div>
+        
+          <div class="zrow muted" title="">
+  <span class="lab"><a href="v3__cat-Real-estate-REIT.html">Own benchmarks</a></span>
+  <div class="zbar"></div>
+  <span class="val ">no data</span>
+</div>
+        
+          <div class="zrow" title=" · compared holdings 14.8%">
+  <span class="lab"><a href="self-hosted.html">Nifty 50 TRI</a></span>
+  <div class="zbar"><span class="" data-z="12.151569190672063" data-zmax="18.396351397583867"></span></div>
+  <span class="val pos">+12.2%</span>
+</div>
+        
+          <div class="zrow" title=" · compared holdings 14.8%">
+  <span class="lab"><a href="self-hosted.html">BSE Sensex</a></span>
+  <div class="zbar"><span class="" data-z="12.2644711475905" data-zmax="18.396351397583867"></span></div>
+  <span class="val pos">+12.3%</span>
+</div>
+        
+          <div class="zrow" title=" · compared holdings 14.8%">
+  <span class="lab"><a href="self-hosted.html">Nifty 500 TRI</a></span>
+  <div class="zbar"><span class="" data-z="12.728875842067644" data-zmax="18.396351397583867"></span></div>
+  <span class="val pos">+12.7%</span>
+</div>
+        
+          <div class="zrow" title=" · compared holdings 14.8%">
+  <span class="lab"><a href="self-hosted.html">Nifty Midcap 150 TRI</a></span>
+  <div class="zbar"><span class="" data-z="12.373592756724177" data-zmax="18.396351397583867"></span></div>
+  <span class="val pos">+12.4%</span>
+</div>
+        
+          <div class="zrow" title=" · compared holdings 14.8%">
+  <span class="lab"><a href="self-hosted.html">Nifty Smallcap 250 TRI</a></span>
+  <div class="zbar"><span class="" data-z="12.962543849824772" data-zmax="18.396351397583867"></span></div>
+  <span class="val pos">+13.0%</span>
+</div>
+        
+          <div class="zrow" title=" · compared holdings 14.8%">
+  <span class="lab"><a href="self-hosted.html">S&amp;P 500 in INR</a></span>
+  <div class="zbar"><span class="" data-z="7.9108064118072665" data-zmax="18.396351397583867"></span></div>
+  <span class="val pos">+7.9%</span>
+</div>
+        
+          <div class="zrow" title=" · compared holdings 14.8%">
+  <span class="lab"><a href="self-hosted.html">Gold</a></span>
+  <div class="zbar"><span class="" data-z="18.396351397583867" data-zmax="18.396351397583867"></span></div>
+  <span class="val pos">+18.4%</span>
+</div>
+        
+      </div>
+      <p class="ft-s home-foot">Counts 100% of today's value. <a href="v3__cat-Real-estate-REIT.html#how" data-tab-link="how">What is counted</a></p>
+    </section>
+  </div>
+
+  <div class="fund-row">
+    <section class="fund-card fund-tabs" id="home-detail" aria-label="Breakdown">
+      <div class="ft-tablist" role="tablist" aria-label="Breakdown">
+        <a role="tab" id="tab-where" data-tab="where" aria-controls="panel-where" aria-selected="true" href="v3__cat-Real-estate-REIT.html#home-detail">By asset class</a><a role="tab" id="tab-top" data-tab="top" aria-controls="panel-top" aria-selected="false" href="v3__cat-Real-estate-REIT.html#top">Biggest holdings</a><a role="tab" id="tab-payouts" data-tab="payouts" aria-controls="panel-payouts" aria-selected="false" href="v3__cat-Real-estate-REIT.html#payouts">Payouts (13)</a><a role="tab" id="tab-growth" data-tab="growth" aria-controls="panel-growth" aria-selected="false" href="v3__cat-Real-estate-REIT.html#growth">Net worth by quarter</a><a role="tab" id="tab-how" data-tab="how" aria-controls="panel-how" aria-selected="false" href="v3__cat-Real-estate-REIT.html#how">How it is worked out</a>
+      </div>
+
+      <div class="ft-panel" id="panel-where" role="tabpanel" aria-labelledby="tab-where" >
+        <h3 class="print-only">By asset class</h3>
+        <div class="panel-bar">
+          <span class="v2-seg no-print" role="group" aria-label="Group by"><a href="v3__cat-Real-estate-REIT.html#home-detail" class="on" aria-current="true">Asset class</a><a href="self-hosted.html#home-detail" class="">Category</a><a href="self-hosted.html#home-detail" class="">Portfolio</a><a href="self-hosted.html#home-detail" class="">Custodian</a><a href="self-hosted.html#home-detail" class="">Advisor</a></span>
+          
+          <a class="panel-link" href="self-hosted.html#home-detail">Every column</a>
+        </div>
+        <div class="v2-table-wrap">
+          <table class="v2t home-t" id="t-where" data-nofilter>
+            <thead><tr><th>Asset class</th><th class="num">Weight</th><th class="num">Value</th><th class="num">Net invested</th><th class="num">Total gain</th><th class="num wide-only">Income</th><th class="num">XIRR</th></tr></thead>
+            <tbody>
+              
+              <tr class="rowlink" data-href="v2/portfolio__alloc-Real-Estate.html">
+                <td><a class="name" href="v2/portfolio__alloc-Real-Estate.html">Real Estate</a><span class="sub">1 current</span></td>
+                <td class="num"><span class="wcell">100.0%<svg class="wbar" width="56" height="6" aria-hidden="true" focusable="false"><rect class="wbar-bg" width="100%" height="6" rx="3"/><rect class="wbar-fg" width="100.0%" height="6" rx="3"/></svg></span></td>
+                <td class="num"><strong>₹26.02 L</strong></td>
+                <td class="num">₹20.00 L</td>
+                
+                <td class="num"><span class="pos">₹10.45 L</span><span class="sub"><span class="pos">▲ 52.3%</span></span></td>
+                
+                <td class="num wide-only">₹4.43 L</td>
+                <td class="num pos"><strong>14.8%</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        
+      </div>
+
+      <div class="ft-panel" id="panel-top" role="tabpanel" aria-labelledby="tab-top" hidden>
+        <h3 class="print-only">Biggest holdings</h3>
+        <div class="v2-table-wrap">
+          <table class="v2t home-t" id="t-top" data-nofilter>
+            <thead><tr><th>Holding</th><th class="num">Weight</th><th class="num">Value</th><th class="num">Gain</th><th class="num">XIRR</th></tr></thead>
+            <tbody>
+              
+              <tr class="rowlink" data-href="holdings/29.html">
+                <td><a class="name" href="holdings/29.html">Coastal Office REIT</a><span class="sub">Varma Family Trust · Real Estate</span></td>
+                <td class="num"><span class="wcell">100.0%<svg class="wbar" width="56" height="6" aria-hidden="true" focusable="false"><rect class="wbar-bg" width="100%" height="6" rx="3"/><rect class="wbar-fg" width="100.0%" height="6" rx="3"/></svg></span></td>
+                <td class="num"><strong>₹26.02 L</strong></td>
+                <td class="num"><span class="pos">₹10.45 L</span><span class="sub"><span class="pos">▲ 52.3%</span></span></td>
+                <td class="num pos"><strong>14.8%</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="ft-more no-print"><a href="v2/portfolio.html">Every holding in the explorer</a></p>
+      </div>
+
+      <div class="ft-panel" id="panel-payouts" role="tabpanel" aria-labelledby="tab-payouts" hidden>
+        <h3 class="print-only">Payouts and income</h3>
+        <p class="ft-note">₹1.46 L received in the last 12 months · 13 payments in all</p>
+        
+        <div class="v2-table-wrap">
+          <table class="v2t home-t" id="t-payouts" data-nofilter>
+            <thead><tr><th>Date</th><th>Holding</th><th>Kind</th><th class="num">Amount</th></tr></thead>
+            <tbody>
+              <tr><td>15 Dec 2026</td><td><a href="holdings/29.html">Coastal Office REIT</a></td><td>Dividend or interest</td><td class="num">₹41,536</td></tr>
+            
+              <tr><td>15 Sep 2026</td><td><a href="holdings/29.html">Coastal Office REIT</a></td><td>Dividend or interest</td><td class="num">₹37,177</td></tr>
+            
+              <tr><td>16 Jun 2026</td><td><a href="holdings/29.html">Coastal Office REIT</a></td><td>Dividend or interest</td><td class="num">₹34,269</td></tr>
+            
+              <tr><td>17 Mar 2026</td><td><a href="holdings/29.html">Coastal Office REIT</a></td><td>Dividend or interest</td><td class="num">₹32,971</td></tr>
+            
+              <tr><td>16 Dec 2025</td><td><a href="holdings/29.html">Coastal Office REIT</a></td><td>Dividend or interest</td><td class="num">₹33,894</td></tr>
+            
+              <tr><td>16 Sep 2025</td><td><a href="holdings/29.html">Coastal Office REIT</a></td><td>Dividend or interest</td><td class="num">₹32,866</td></tr>
+            
+              <tr><td>17 Jun 2025</td><td><a href="holdings/29.html">Coastal Office REIT</a></td><td>Dividend or interest</td><td class="num">₹33,618</td></tr>
+            
+              <tr><td>18 Mar 2025</td><td><a href="holdings/29.html">Coastal Office REIT</a></td><td>Dividend or interest</td><td class="num">₹32,420</td></tr>
+            
+              <tr hidden data-clip><td>17 Dec 2024</td><td><a href="holdings/29.html">Coastal Office REIT</a></td><td>Dividend or interest</td><td class="num">₹34,590</td></tr>
+            
+              <tr hidden data-clip><td>17 Sep 2024</td><td><a href="holdings/29.html">Coastal Office REIT</a></td><td>Dividend or interest</td><td class="num">₹36,146</td></tr>
+            
+              <tr hidden data-clip><td>18 Jun 2024</td><td><a href="holdings/29.html">Coastal Office REIT</a></td><td>Dividend or interest</td><td class="num">₹34,176</td></tr>
+            
+              <tr hidden data-clip><td>19 Mar 2024</td><td><a href="holdings/29.html">Coastal Office REIT</a></td><td>Dividend or interest</td><td class="num">₹29,332</td></tr>
+            
+              <tr hidden data-clip><td>19 Dec 2023</td><td><a href="holdings/29.html">Coastal Office REIT</a></td><td>Dividend or interest</td><td class="num">₹30,003</td></tr>
+            </tbody>
+          </table>
+        </div>
+        
+        <p class="ft-more no-print"><a href="v3__cat-Real-estate-REIT.html#payouts" data-show-all="t-payouts">Show all 13</a><a href="v2/payouts.html">Payouts report</a></p>
+      </div>
+
+      
+      
+      <div class="ft-panel" id="panel-growth" role="tabpanel" aria-labelledby="tab-growth" hidden>
+        <h3 class="print-only">Net worth by quarter</h3>
+        <div class="panel-bar">
+          <span class="v2-seg no-print" role="group" aria-label="Each row is a"><a href="self-hosted.html#home-detail" class="">Monthly</a><a href="v3__cat-Real-estate-REIT.html#growth" class="on" aria-current="true">Quarterly</a><a href="self-hosted.html#home-detail" class="">Yearly (FY)</a></span>
+        </div>
+        
+        <div class="v2-table-wrap">
+          <table class="v2t home-t" id="t-growth" data-nofilter>
+            <thead><tr><th>Quarter</th><th class="num">Net worth</th><th class="num">Change</th><th class="num">Net money put in</th><th class="num">Market</th></tr></thead>
+            <tbody>
+              <tr><td>2027-Q1<span class="sub">to 01 Jan 2027</span></td><td class="num"><strong>₹26.02 L</strong></td>
+                <td class="num ">₹0<span class="sub">0.0%</span></td>
+                <td class="num">₹0</td>
+                <td class="num ">₹0</td></tr>
+            
+              <tr><td>2026-Q4<span class="sub">to 31 Dec 2026</span></td><td class="num"><strong>₹26.02 L</strong></td>
+                <td class="num pos">₹50,131<span class="sub">+2.0%</span></td>
+                <td class="num">−₹41,536</td>
+                <td class="num pos">₹91,667</td></tr>
+            
+              <tr><td>2026-Q3<span class="sub">to 30 Sep 2026</span></td><td class="num"><strong>₹25.52 L</strong></td>
+                <td class="num pos">₹2.37 L<span class="sub">+10.2%</span></td>
+                <td class="num">−₹37,177</td>
+                <td class="num pos">₹2.74 L</td></tr>
+            
+              <tr><td>2026-Q2<span class="sub">to 30 Jun 2026</span></td><td class="num"><strong>₹23.15 L</strong></td>
+                <td class="num pos">₹1.02 L<span class="sub">+4.6%</span></td>
+                <td class="num">−₹34,270</td>
+                <td class="num pos">₹1.37 L</td></tr>
+            
+              <tr><td>2026-Q1<span class="sub">to 31 Mar 2026</span></td><td class="num"><strong>₹22.13 L</strong></td>
+                <td class="num neg">−₹54,983<span class="sub">−2.4%</span></td>
+                <td class="num">−₹32,970</td>
+                <td class="num neg">−₹22,013</td></tr>
+            
+              <tr><td>2025-Q4<span class="sub">to 31 Dec 2025</span></td><td class="num"><strong>₹22.68 L</strong></td>
+                <td class="num pos">₹18,073<span class="sub">+0.8%</span></td>
+                <td class="num">−₹33,895</td>
+                <td class="num pos">₹51,968</td></tr>
+            
+              <tr><td>2025-Q3<span class="sub">to 30 Sep 2025</span></td><td class="num"><strong>₹22.50 L</strong></td>
+                <td class="num pos">₹77,314<span class="sub">+3.6%</span></td>
+                <td class="num">−₹32,866</td>
+                <td class="num pos">₹1.10 L</td></tr>
+            
+              <tr><td>2025-Q2<span class="sub">to 30 Jun 2025</span></td><td class="num"><strong>₹21.72 L</strong></td>
+                <td class="num pos">₹20,052<span class="sub">+0.9%</span></td>
+                <td class="num">−₹33,617</td>
+                <td class="num pos">₹53,669</td></tr>
+            
+              <tr hidden data-clip><td>2025-Q1<span class="sub">to 31 Mar 2025</span></td><td class="num"><strong>₹21.52 L</strong></td>
+                <td class="num neg">−₹1.43 L<span class="sub">−6.2%</span></td>
+                <td class="num">−₹32,420</td>
+                <td class="num neg">−₹1.10 L</td></tr>
+            
+              <tr hidden data-clip><td>2024-Q4<span class="sub">to 31 Dec 2024</span></td><td class="num"><strong>₹22.95 L</strong></td>
+                <td class="num neg">−₹1.10 L<span class="sub">−4.6%</span></td>
+                <td class="num">−₹34,590</td>
+                <td class="num neg">−₹75,225</td></tr>
+            
+              <tr hidden data-clip><td>2024-Q3<span class="sub">to 30 Sep 2024</span></td><td class="num"><strong>₹24.05 L</strong></td>
+                <td class="num pos">₹1.20 L<span class="sub">+5.2%</span></td>
+                <td class="num">−₹36,146</td>
+                <td class="num pos">₹1.56 L</td></tr>
+            
+              <tr hidden data-clip><td>2024-Q2<span class="sub">to 30 Jun 2024</span></td><td class="num"><strong>₹22.85 L</strong></td>
+                <td class="num pos">₹2.91 L<span class="sub">+14.6%</span></td>
+                <td class="num">−₹34,176</td>
+                <td class="num pos">₹3.26 L</td></tr>
+            
+              <tr hidden data-clip><td>2024-Q1<span class="sub">to 31 Mar 2024</span></td><td class="num"><strong>₹19.94 L</strong></td>
+                <td class="num neg">−₹16,759<span class="sub">−0.8%</span></td>
+                <td class="num">−₹29,332</td>
+                <td class="num pos">₹12,573</td></tr>
+            
+              <tr hidden data-clip><td>2023-Q4<span class="sub">to 31 Dec 2023</span></td><td class="num"><strong>₹20.10 L</strong></td>
+                <td class="num pos">₹27,466<span class="sub">+1.4%</span></td>
+                <td class="num">−₹30,003</td>
+                <td class="num pos">₹57,469</td></tr>
+            
+              <tr hidden data-clip><td>2023-Q3<span class="sub">to 30 Sep 2023</span></td><td class="num"><strong>₹19.83 L</strong></td>
+                <td class="num ">—</td>
+                <td class="num">—</td>
+                <td class="num ">—</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="ft-more no-print"><a href="v3__cat-Real-estate-REIT.html#growth" data-show-all="t-growth">Show all 15</a></p>
+        
+      </div>
+      
+
+      <div class="ft-panel" id="panel-how" role="tabpanel" aria-labelledby="tab-how" hidden>
+        <h3 class="print-only">How it is worked out</h3>
+        <dl class="fs-dl ft-dl">
+          <dt>Net worth</dt>
+          <dd>₹26.02 L: what the 1 holding held today are worth.</dd>
+          <dt>Money put in (net)</dt>
+          <dd>₹20.00 L put in − ₹0 taken out (sales and capital paid back) = ₹20.00 L.</dd>
+          <dt>Total gain</dt>
+          <dd>Net worth ₹26.02 L + taken out ₹0 + income ₹4.43 L − put in ₹20.00 L = ₹10.45 L (+52.3% of what was put in). Still held: ₹6.02 L unrealised; realised on sales (first in, first out): ₹0.</dd>
+          <dt>Return a year (XIRR)</dt>
+          <dd>14.83% on every holding, sold ones too, counting every rupee in and out on its date (the same holdings as the total gain). On the holdings held today only: 14.83%. Leaving out purchases still to fix on Review (100% of value counted): 14.83%.
+            Against own benchmarks: the holdings that have one (₹0 of today's value) returned —; the same money on the same dates in own benchmarks would have returned —: alpha <span class="pill flat">—</span>.</dd>
+          <dt>Income and payouts</dt>
+          <dd>₹4.43 L received: dividends ₹4.43 L. Dividends, interest and TDS paid in units, less expenses a fund recovered, are income (₹4.43 L); a fund's payouts count as money taken out (inside "taken out" above), so the total gain adds each once.</dd>
+          
+          <dt>Alternates (TVPI)</dt>
+          <dd>(Paid back + value still held) ÷ capital called = 1.24x. Paid back alone (DPI): 0.12x; value still held (RVPI): 1.12x.</dd>
+          
+          <dt>What is counted</dt>
+          <dd>All to date: 1 holding held at any time in it, ₹26.02 L of today's ₹26.02 L.
+            
+            
+            
+            
+            <div class="v2-cov">Left out of the comparison with own benchmarks:<ul><li><strong>₹26.02 L</strong> · no market benchmark (alternates, InvITs, real estate) (1: Coastal Office REIT)</li></ul></div>
+            </dd>
+        </dl>
+      </div>
+    </section>
+
+    
+    <div class="fund-side-stack">
+    
+    
+    <section class="fund-card fund-side home-years" aria-labelledby="h-home-years">
+      <div class="fund-card-head"><h2 class="fund-h2" id="h-home-years">Year by year</h2>
+        <a class="panel-link" href="v3/years__cat-Real-estate-REIT.html">All years</a></div>
+      <div class="yy-one" data-yy data-on="rs">
+        <div class="v2-seg yy-switch no-print" role="group" aria-label="Chart" data-yy-switch><button type="button" data-yy-show="rs" class="on">₹ gain</button><button type="button" data-yy-show="pct">% return</button></div>
+        <div class="chart-box home-chart short yy-pane" data-pane="rs"><canvas data-chart="yybars" data-src="homeYears.rs" role="img" aria-label="Gain in each of the last five years, mine against the benchmark"></canvas></div>
+        <div class="chart-box home-chart short yy-pane" data-pane="pct"><canvas data-chart="yybars" data-src="homeYears.pct" data-pct="1" role="img" aria-label="Return in each of the last five years, mine against the benchmark"></canvas></div>
+      </div>
+      <ul class="mf-legend" aria-hidden="true"><li><span class="sw in"></span>Mine</li><li><span class="sw bench"></span>Own benchmarks</li></ul>
+    </section>
+    
+
+    <section class="fund-card fund-side home-needs" aria-labelledby="h-needs">
+      <h2 class="fund-h2" id="h-needs">Needs you</h2>
+      
+      <div class="needs-box">
+        <strong>3 items need your input</strong>
+        <span class="chips"><a class="badge blue" href="review.html#decisions">3 decisions</a>
+          </span>
+        <a class="btn sm primary" href="review.html">Review and fix</a>
+      </div>
+      
+      
+      <h3 class="needs-h3">Coming up</h3>
+      <ul class="due-list">
+        <li><a href="due-dates.html">Term insurance premium</a><span>21 Jan 2027 · ₹48,000</span></li>
+      
+        <li><a href="due-dates.html">Advance tax instalment</a><span>08 Feb 2027 · ₹4.50 L</span></li>
+      </ul>
+      
+      
+      <dl class="fs-dl">
+        <dt>Latest payout</dt>
+        <dd>₹41,536 · <a href="holdings/29.html">Coastal Office REIT</a> · 15 Dec 2026</dd>
+        
+        <dt>Prices</dt>
+        <dd>NAV 31 Dec 2026 · next today 23:15</dd>
+        
+        <dt>First trade</dt><dd>19 Sep 2023</dd>
+      </dl>
+      <div class="fs-acts no-print"><button class="btn sm" type="button" data-print>Download the report (PDF)</button></div>
+    </section>
+    </div>
+  </div>
+</div>
+
+    </main>
+  </div>
+</div>
+<script type="application/json" id="chart-data">{"homeYears": {"pct": {"bench": [7.35, 21.32, 4.7, 21.72], "benchLabel": "Each holding\u0027s own benchmark", "labels": ["2023", "2024", "2025", "2026"], "links": ["/v3/years?year=cy2023\u0026cat=Real+estate+/+REIT#year", "/v3/years?year=cy2024\u0026cat=Real+estate+/+REIT#year", "/v3/years?year=cy2025\u0026cat=Real+estate+/+REIT#year", "/v3/years?year=cy2026\u0026cat=Real+estate+/+REIT#year"], "mine": [7.35, 21.32, 4.7, 21.72]}, "rs": {"bench": [0.004, 0.0419, 0.0105, 0.0481], "benchLabel": "Each holding\u0027s own benchmark", "catchup": null, "labels": ["2023", "2024", "2025", "2026"], "links": ["/v3/years?year=cy2023\u0026cat=Real+estate+/+REIT#year", "/v3/years?year=cy2024\u0026cat=Real+estate+/+REIT#year", "/v3/years?year=cy2025\u0026cat=Real+estate+/+REIT#year", "/v3/years?year=cy2026\u0026cat=Real+estate+/+REIT#year"], "mine": [0.004, 0.0419, 0.0105, 0.0481]}}, "netWorth": {"estimated": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "estimated_pct_avg": null, "estimated_pct_max": null, "index": [100.0, 102.39, 103.25, 102.9, 98.08, 101.1, 103.55, 104.27, 119.66, 120.48, 130.79, 127.6, 128.71, 129.26, 129.35, 124.65, 116.87, 117.37, 118.67, 122.64, 126.25, 121.6, 123.65, 120.58, 127.81, 130.82, 132.72, 130.75, 130.16, 128.08, 129.49, 130.64, 131.92, 137.52, 142.9, 148.46, 153.86, 160.65, 164.95, 159.34, 159.34], "index_gaps": [], "invested": [2000000, 2000000, 2000000, 2000000, 2000000, 2000000, 2000000, 2000000, 2000000, 2000000, 2000000, 2000000, 2000000, 2000000, 2000000, 2000000, 2000000, 2000000, 2000000, 2000000, 2000000, 2000000, 2000000, 2000000, 2000000, 2000000, 2000000, 2000000, 2000000, 2000000, 2000000, 2000000, 2000000, 2000000, 2000000, 2000000, 2000000, 2000000, 2000000, 2000000, 2000000], "labels": ["2023-09-30", "2023-10-31", "2023-11-30", "2023-12-31", "2024-01-31", "2024-02-29", "2024-03-31", "2024-04-30", "2024-05-31", "2024-06-30", "2024-07-31", "2024-08-31", "2024-09-30", "2024-10-31", "2024-11-30", "2024-12-31", "2025-01-31", "2025-02-28", "2025-03-31", "2025-04-30", "2025-05-31", "2025-06-30", "2025-07-31", "2025-08-31", "2025-09-30", "2025-10-31", "2025-11-30", "2025-12-31", "2026-01-31", "2026-02-28", "2026-03-31", "2026-04-30", "2026-05-31", "2026-06-30", "2026-07-31", "2026-08-31", "2026-09-30", "2026-10-31", "2026-11-30", "2026-12-31", "2027-01-01"], "net_in": [2000000, 2000000, 2000000, 1969997, 1969997, 1969997, 1940665, 1940665, 1940665, 1906489, 1906489, 1906489, 1870343, 1870343, 1870343, 1835753, 1835753, 1835753, 1803333, 1803333, 1803333, 1769716, 1769716, 1769716, 1736850, 1736850, 1736850, 1702955, 1702955, 1702955, 1669985, 1669985, 1669985, 1635715, 1635715, 1635715, 1598538, 1598538, 1598538, 1557002, 1557002], "source": "ledger", "values": [1982873, 2030284, 2047273, 2010339, 1916202, 1975293, 1993580, 2007411, 2303726, 2285078, 2480657, 2420195, 2405000, 2415185, 2416952, 2295185, 2151771, 2161001, 2152345, 2224381, 2289902, 2172397, 2209087, 2154307, 2249711, 2302582, 2336128, 2267784, 2257519, 2221481, 2212801, 2232372, 2254286, 2315049, 2405535, 2499276, 2552230, 2664811, 2736178, 2602361, 2602361]}, "periods": {"bench": [], "benchLabel": "Each holding\u0027s own benchmark", "labels": [], "mine": []}, "vsBench": {"auto": true, "basis": "twr", "bench": [100.0, 107.98, 100.67, 109.07, 104.4, 106.16, 117.89, 126.36, 129.91, 131.47, 135.31, 134.56, 138.13, 137.19, 131.68, 125.91, 128.18, 133.01, 134.68, 138.69, 142.29, 133.76, 130.28, 137.97, 135.17, 141.57, 139.1, 134.55, 137.3, 134.46, 141.36, 142.53, 140.74, 150.4, 154.1, 153.4, 147.61, 152.36, 138.05, 143.05, 143.05], "key": "NIFTY50", "label": "Nifty 50 TRI", "labels": ["2023-09-30", "2023-10-31", "2023-11-30", "2023-12-31", "2024-01-31", "2024-02-29", "2024-03-31", "2024-04-30", "2024-05-31", "2024-06-30", "2024-07-31", "2024-08-31", "2024-09-30", "2024-10-31", "2024-11-30", "2024-12-31", "2025-01-31", "2025-02-28", "2025-03-31", "2025-04-30", "2025-05-31", "2025-06-30", "2025-07-31", "2025-08-31", "2025-09-30", "2025-10-31", "2025-11-30", "2025-12-31", "2026-01-31", "2026-02-28", "2026-03-31", "2026-04-30", "2026-05-31", "2026-06-30", "2026-07-31", "2026-08-31", "2026-09-30", "2026-10-31", "2026-11-30", "2026-12-31", "2027-01-01"], "portfolio": [100.0, 102.39, 103.25, 102.9, 98.08, 101.1, 103.55, 104.27, 119.66, 120.48, 130.79, 127.6, 128.71, 129.26, 129.35, 124.65, 116.87, 117.37, 118.67, 122.64, 126.25, 121.6, 123.65, 120.58, 127.81, 130.82, 132.72, 130.75, 130.16, 128.08, 129.49, 130.64, 131.92, 137.52, 142.9, 148.46, 153.86, 160.65, 164.95, 159.34, 159.34]}, "vsBenches": {"NIFTY50": {"auto": true, "basis": "twr", "bench": [100.0, 107.98, 100.67, 109.07, 104.4, 106.16, 117.89, 126.36, 129.91, 131.47, 135.31, 134.56, 138.13, 137.19, 131.68, 125.91, 128.18, 133.01, 134.68, 138.69, 142.29, 133.76, 130.28, 137.97, 135.17, 141.57, 139.1, 134.55, 137.3, 134.46, 141.36, 142.53, 140.74, 150.4, 154.1, 153.4, 147.61, 152.36, 138.05, 143.05, 143.05], "key": "NIFTY50", "label": "Nifty 50 TRI", "labels": ["2023-09-30", "2023-10-31", "2023-11-30", "2023-12-31", "2024-01-31", "2024-02-29", "2024-03-31", "2024-04-30", "2024-05-31", "2024-06-30", "2024-07-31", "2024-08-31", "2024-09-30", "2024-10-31", "2024-11-30", "2024-12-31", "2025-01-31", "2025-02-28", "2025-03-31", "2025-04-30", "2025-05-31", "2025-06-30", "2025-07-31", "2025-08-31", "2025-09-30", "2025-10-31", "2025-11-30", "2025-12-31", "2026-01-31", "2026-02-28", "2026-03-31", "2026-04-30", "2026-05-31", "2026-06-30", "2026-07-31", "2026-08-31", "2026-09-30", "2026-10-31", "2026-11-30", "2026-12-31", "2027-01-01"], "portfolio": [100.0, 102.39, 103.25, 102.9, 98.08, 101.1, 103.55, 104.27, 119.66, 120.48, 130.79, 127.6, 128.71, 129.26, 129.35, 124.65, 116.87, 117.37, 118.67, 122.64, 126.25, 121.6, 123.65, 120.58, 127.81, 130.82, 132.72, 130.75, 130.16, 128.08, 129.49, 130.64, 131.92, 137.52, 142.9, 148.46, 153.86, 160.65, 164.95, 159.34, 159.34]}, "NIFTY500": {"auto": false, "basis": "twr", "bench": [100.0, 108.02, 100.75, 109.21, 104.58, 106.4, 118.19, 126.74, 130.36, 131.97, 135.9, 135.21, 138.84, 137.96, 132.48, 126.73, 129.07, 133.99, 135.73, 139.83, 143.52, 134.98, 131.52, 139.34, 136.58, 143.11, 140.66, 136.12, 138.98, 136.15, 143.2, 144.44, 142.69, 152.56, 156.37, 155.74, 149.92, 154.82, 140.33, 145.48, 145.48], "key": "NIFTY500", "label": "Nifty 500 TRI", "labels": ["2023-09-30", "2023-10-31", "2023-11-30", "2023-12-31", "2024-01-31", "2024-02-29", "2024-03-31", "2024-04-30", "2024-05-31", "2024-06-30", "2024-07-31", "2024-08-31", "2024-09-30", "2024-10-31", "2024-11-30", "2024-12-31", "2025-01-31", "2025-02-28", "2025-03-31", "2025-04-30", "2025-05-31", "2025-06-30", "2025-07-31", "2025-08-31", "2025-09-30", "2025-10-31", "2025-11-30", "2025-12-31", "2026-01-31", "2026-02-28", "2026-03-31", "2026-04-30", "2026-05-31", "2026-06-30", "2026-07-31", "2026-08-31", "2026-09-30", "2026-10-31", "2026-11-30", "2026-12-31", "2027-01-01"], "portfolio": [100.0, 102.39, 103.25, 102.9, 98.08, 101.1, 103.55, 104.27, 119.66, 120.48, 130.79, 127.6, 128.71, 129.26, 129.35, 124.65, 116.87, 117.37, 118.67, 122.64, 126.25, 121.6, 123.65, 120.58, 127.81, 130.82, 132.72, 130.75, 130.16, 128.08, 129.49, 130.64, 131.92, 137.52, 142.9, 148.46, 153.86, 160.65, 164.95, 159.34, 159.34]}}}</script>
+
+<script src="static/chart.umd.min.js"></script>
+<script src="static/demo.js"></script>
+<script src="static/app.js"></script>
+<script src="static/driver.js"></script>
+<script src="static/tour.js"></script>
+</body>
+</html>
