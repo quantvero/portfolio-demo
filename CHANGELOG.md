@@ -4,6 +4,16 @@ Every update to Quantvero Portfolio, newest first. The live demo always runs the
 
 Versions follow MAJOR.MINOR.PATCH: a new feature raises MINOR, fixes and improvements raise PATCH.
 
+## [1.19.1] - 2027-01-01
+
+### Changed
+
+- Improvements to screens and layout.
+
+### Fixed
+
+- Net worth history no longer says every listed share is held at cost on a past date.
+
 ## [1.19.0] - 2027-01-01
 
 ### Added

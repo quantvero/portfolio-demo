@@ -623,5 +623,17 @@
         "The allocation feed and developer tools stay off unless switched on"
       ]
     }
+  },
+  {
+    "version": "1.19.1",
+    "date": "2027-01-01",
+    "sections": {
+      "changed": [
+        "Improvements to screens and layout."
+      ],
+      "fixed": [
+        "Net worth history no longer says every listed share is held at cost on a past date."
+      ]
+    }
   }
 ]
