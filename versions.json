@@ -651,5 +651,19 @@
         "Prices: calendar year-end closes and sold funds' price history are now fetched"
       ]
     }
+  },
+  {
+    "version": "1.20.1",
+    "date": "2027-01-01",
+    "sections": {
+      "changed": [
+        "Holdings and Today: each asset class wears the same colour as on Year by year.",
+        "Improvements to screens and layout."
+      ],
+      "fixed": [
+        "Year by year: a private fund still valued at cost is no longer compared with a benchmark, so multi-year totals agree with their years.",
+        "Year by year: the table header no longer covers the first row on wide screens."
+      ]
+    }
   }
 ]

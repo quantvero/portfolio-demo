@@ -4,6 +4,18 @@ Every update to Quantvero Portfolio, newest first. The live demo always runs the
 
 Versions follow MAJOR.MINOR.PATCH: a new feature raises MINOR, fixes and improvements raise PATCH.
 
+## [1.20.1] - 2027-01-01
+
+### Changed
+
+- Holdings and Today: each asset class wears the same colour as on Year by year.
+- Improvements to screens and layout.
+
+### Fixed
+
+- Year by year: a private fund still valued at cost is no longer compared with a benchmark, so multi-year totals agree with their years.
+- Year by year: the table header no longer covers the first row on wide screens.
+
 ## [1.20.0] - 2027-01-01
 
 ### Added
