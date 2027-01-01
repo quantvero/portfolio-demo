@@ -4,28 +4,66 @@ Every update to Quantvero Portfolio, newest first. The live demo always runs the
 
 Versions follow MAJOR.MINOR.PATCH: a new feature raises MINOR, fixes and improvements raise PATCH.
 
-## [1.19.2] - 2026-12-21
-
-### Changed
-
-- Sign-in: with the access gate on, a device that opened the access link signs in with the password alone; the link takes the place of the 6-digit code there. PORTFOLIO_LINK_SKIPS_2FA=0 asks for the code again.
-- Improvements to sign-in and security and storage.
-
-## [1.19.1] - 2026-12-21
-
-### Changed
-
-- Improvements to allocation and your own asset classes, screens and layout and storage.
-
-## [1.19.0] - 2026-12-21
+## [1.19.0] - 2027-01-01
 
 ### Added
 
-- Account & security: 'Show QR for a new phone' shows a new authenticator QR code and key after the password, once two-factor sign-in is on. The old app keeps working until a code from the new app confirms the switch; the QR expires after 15 minutes.
+- Allocation: open an asset class to see its sub-categories and holdings, add or rename sub-categories, and count a holding as a sub-category.
+- Allocation: each row shows an inline bar against its target, and a preview panel lists its holdings; sub-categories can have targets; the chart and projections have their own panels.
+- Allocation: add a sub-category straight from an open asset class in the table.
+- Look-through: an Active vs passive tab compares Indian equity in active and passive funds with a family target, showing the drift and the amount to move.
+- Reports: crypto has a tax section of its own
+- A banner shows when a portfolio or Liquid only filter is on
+- Advisory fee: an advised-from date per holding and a check badge on billing gaps
+- Health flags closed holdings with money left and mismatched classes
+- Alternates: each fund shows the date of its latest uploaded statement and when it was uploaded
+- Advisors: an after-fees XIRR column, compared with each holding benchmark by default
+- Allocation: each market-cap row opens the holdings and stocks behind it, with the steps from Indian equity to the split shown under the table
+- Market-cap breakup: the entity filter also works on By stock, listing each entity's own stocks.
+- Overview: the growth chart has 1Y, 3Y, 5Y and All ranges, follows the Period, and compares with Nifty 50 or Nifty 500.
 
 ### Changed
 
-- Improvements to sign-in and security and storage.
+- Equity exposure: clearer column names in a stock's drill-down, a line saying how many holdings it comes through, and separate market cap and held-via filters.
+- NSE's holiday list for the coming year added: SGB payouts due on an NSE holiday are recorded on the next working day.
+- Look-through: Summary, Overlap, Fund houses and Managers tabs with column charts; fund portfolios and refresh buttons moved to a Back office Data and sources page.
+- Tax: a fund's tax class follows its category and portfolio, and can be set by hand
+- Tax: each portfolio is worked out on its own, with surcharge and cess
+- Liquid only leaves out every illiquid holding
+- Transactions: the ledger is paged and the add forms sit in a drawer
+- Old pages redirect to their newer versions
+- Exposure: the stock view shows each stock as a share of Indian equity, with the remainder as its own slice so it adds up to 100%
+- Exposure: the sector and market-cap views are a share of Indian equity too, the same base as the stock view
+- Exposure: market-cap groups read Large cap, Mid cap and Small cap
+- Net worth history opens the full rebuilt growth series
+- A listed share with a full price history is valued on a past date, and an ETF uses the exchange close when its NAV is stale.
+- Improvements to allocation and your own asset classes, benchmark comparisons, command line tools, data feeds, data hygiene, holdings and valuation, look-through, net worth history, price and NAV updates, reading AIF and PMS statements, reading CAS statements, recording transactions, redemptions, reports, returns and XIRR, screens and layout, sign-in and security, spreadsheet import, storage, tax and capital gains, the public demo, versus benchmark and what-if scenario.
+- Internal improvements.
+
+### Fixed
+
+- Allocation: the holdings preview panel now shows its contents in browsers that run an ad blocker.
+- Class totals agree across the overview, allocation and exposure pages
+- Index comparison chart uses a time-weighted index
+- Net worth history is rebuilt from transactions, with estimates marked
+- Pension imports book switches and charges as such
+- Tax: locked pension and tax-saver units are no longer suggested for harvesting
+- Advisor, custodian and fund manager names use one spelling
+- Price feeds: one failing index no longer stops the others
+- Statement imports no longer store account references in transaction notes
+- Tax: a holding with nothing that identifies it shows its tax class as not known, and sold ones can be classed too
+- Performance: a holding with no price on a period boundary is valued at its last earlier price and marked as estimated
+- Totals: the XIRR report, the cash count and the day change use one allocation class and one calculation on every page
+- Look-through and Allocation now work from one live calculation, so both show the same market-cap split
+- Look-through: holdings counted as Indian equity are always included, and a fund without its own portfolio uses the same scheme's portfolio when one is loaded
+- Market-cap breakup: every column of the side panel fits on a narrower window.
+- Look-through: gold has its own line, new listings can be given a market cap, fund-of-funds are read through, and rows open a side panel.
+- A year still running shows the return so far, and each year marks the estimated share at its year end.
+- Net worth history uses the last earlier price when a close is stale, the same way a period does.
+
+### Security
+
+- The allocation feed and developer tools stay off unless switched on
 
 ## [1.18.2] - 2026-12-18
 
