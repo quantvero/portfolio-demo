@@ -635,5 +635,21 @@
         "Net worth history no longer says every listed share is held at cost on a past date."
       ]
     }
+  },
+  {
+    "version": "1.20.0",
+    "date": "2027-01-01",
+    "sections": {
+      "added": [
+        "Year by year: each year's gain in rupees and per cent against the benchmark, by asset class, entity and holding, with a card on the overview"
+      ],
+      "changed": [
+        "Improvements to command line tools, price and NAV updates, returns and XIRR, screens and layout and the public demo."
+      ],
+      "fixed": [
+        "Overview: a past period's breakdown now adds up to its own closing value, and the asset class filter matches the allocation class",
+        "Prices: calendar year-end closes and sold funds' price history are now fetched"
+      ]
+    }
   }
 ]

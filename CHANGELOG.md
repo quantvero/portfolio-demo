@@ -4,6 +4,21 @@ Every update to Quantvero Portfolio, newest first. The live demo always runs the
 
 Versions follow MAJOR.MINOR.PATCH: a new feature raises MINOR, fixes and improvements raise PATCH.
 
+## [1.20.0] - 2027-01-01
+
+### Added
+
+- Year by year: each year's gain in rupees and per cent against the benchmark, by asset class, entity and holding, with a card on the overview
+
+### Changed
+
+- Improvements to command line tools, price and NAV updates, returns and XIRR, screens and layout and the public demo.
+
+### Fixed
+
+- Overview: a past period's breakdown now adds up to its own closing value, and the asset class filter matches the allocation class
+- Prices: calendar year-end closes and sold funds' price history are now fetched
+
 ## [1.19.1] - 2027-01-01
 
 ### Changed
